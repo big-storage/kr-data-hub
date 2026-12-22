@@ -5,7 +5,7 @@
   "updated_at": "2026-12-22T18:40:08+09:00",
   "source_policy": "모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.",
   "schema_version": "1.0",
-  "item_count": 46,
+  "item_count": 45,
   "items": [
     {
       "id": "kepco-quiz-2nd",
@@ -628,19 +628,6 @@
       "benefit_or_price": "투썸플레이스 아메리카노 R 모바일쿠폰 20명",
       "conditions": "참여 조건·정답은 공지 원문 확인",
       "source_url": "https://www.gangnam.go.kr/gangnamlife/2026/html/vol376/member.html",
-      "verified_at": "2026-12-21",
-      "feed_source": "local-quiz-notes"
-    },
-    {
-      "id": "quiznote-d796b615",
-      "title": "타임사모 12월 시계·주얼리 무료 증정 이벤트",
-      "category": "퀴즈/설문",
-      "region": "전국",
-      "summary": "타임사모 12월 시계·주얼리 무료 증정 이벤트 — 경품: 4회차 12/23 세이코 SSB479, 5회차 12/29 베네치아니코 아르세날레 블루·판도라 180934CZ(총 6명)",
-      "deadline_or_schedule": "기간 12/10~12/29·추첨 오후 4시",
-      "benefit_or_price": "4회차 12/23 세이코 SSB479, 5회차 12/29 베네치아니코 아르세날레 블루·판도라 180934CZ(총 6명)",
-      "conditions": "참여 조건·정답은 공지 원문 확인",
-      "source_url": "https://event.timesamo.com/",
       "verified_at": "2026-12-21",
       "feed_source": "local-quiz-notes"
     }

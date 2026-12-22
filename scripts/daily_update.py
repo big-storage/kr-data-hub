@@ -191,6 +191,8 @@ def parse_quiz_notes(text: str, today: str):
         url = m.group(0) if m else ""
         if not url or "tistory.com" in url or "공유 글" in name:
             continue
+        if any(bad in url.lower() for bad in ("timesamo.com",)):
+            continue
         rest = " | ".join(parts[3:])
         if "폼" in name[:4] or name.startswith("("):
             continue

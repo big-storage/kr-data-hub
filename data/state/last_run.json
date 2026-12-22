@@ -1,0 +1,46 @@
+{
+  "checked_at": "2026-12-22T18:40:08+09:00",
+  "date": "2026-12-22",
+  "watch": [
+    {
+      "name": "소비자24 리콜뉴스 (파서: 새 리콜 공고 추출)",
+      "url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "식품안전나라 회수·판매중지 (변화 감지용)",
+      "url": "https://impfood.mfds.go.kr/CFCFF01F01/",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "응급의료포털 달빛어린이병원 (변화 감지용)",
+      "url": "https://www.e-gen.or.kr/moonlight/main.do",
+      "status": "error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+    },
+    {
+      "name": "코스트코 매장 찾기 (변화 감지용)",
+      "url": "https://www.costco.co.kr/store-finder",
+      "status": "ok",
+      "changed": false
+    }
+  ],
+  "added": {
+    "consumer-recalls-safety": 3,
+    "public-events-quizzes": 18
+  },
+  "errors": [],
+  "parsed_local_items": 32,
+  "build": {
+    "returncode": 0,
+    "stdout": " 10 datasets, 236 items, date=2026-12-22\n  childbirth-benefits           18 items  updated=2026-12-22T18:40:00+09:00\n  mart-discounts-holidays       17 items  updated=2026-12-22T18:40:00+09:00\n  public-events-quizzes         46 items  updated=2026-12-22T18:40:08+09:00\n  housing-subscriptions         14 items  updated=2026-12-22T18:40:00+09:00\n  youth-welfare-grants          13 items  updated=2026-12-22T18:40:00+09:00\n  hospital-night-pharmacy       30 items  updated=2026-12-22T18:40:00+09:00\n  popup-festivals               25 items  updated=2026-12-22T18:40:00+09:00\n  telecom-card-promos           32 items  updated=2026-12-22T18:40:00+09:00\n  school-daycare-calendar       15 items  updated=2026-12-22T18:40:00+09:00\n  consumer-recalls-safety       26 items  updated=2026-12-22T18:40:08+09:00",
+    "stderr": ""
+  },
+  "git": {
+    "changed": true,
+    "commit": " create mode 100644 data/state/watch_state.json",
+    "push": "ok"
+  }
+}
