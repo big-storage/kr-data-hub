@@ -1,0 +1,32 @@
+{
+  "watch": [
+    {
+      "name": "소비자24 리콜뉴스 (파서: 새 리콜 공고 추출)",
+      "url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do",
+      "dataset": "consumer-recalls-safety",
+      "parser": "consumer24_recalls"
+    },
+    {
+      "name": "식품안전나라 회수·판매중지 (변화 감지용)",
+      "url": "https://impfood.mfds.go.kr/CFCFF01F01/",
+      "dataset": "consumer-recalls-safety",
+      "parser": null
+    },
+    {
+      "name": "응급의료포털 달빛어린이병원 (변화 감지용)",
+      "url": "https://www.e-gen.or.kr/moonlight/main.do",
+      "dataset": "hospital-night-pharmacy",
+      "parser": null
+    },
+    {
+      "name": "코스트코 매장 찾기 (변화 감지용)",
+      "url": "https://www.costco.co.kr/store-finder",
+      "dataset": "mart-discounts-holidays",
+      "parser": null
+    }
+  ],
+  "local_sources": [
+    "scheduled-actions/📋-오늘의-이벤트-리스트업/notes-{date}.md",
+    "scheduled-actions/🎁-공공기관-퀴즈-자동-응모/notes.md"
+  ]
+}

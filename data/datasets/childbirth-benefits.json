@@ -1,0 +1,295 @@
+{
+  "dataset": "childbirth-benefits",
+  "title": "전국 지자체 출산·육아 지원금·혜택 DB",
+  "short_title": "출산·육아 지원금",
+  "description": "첫만남이용권, 부모급여, 아동수당, 임신·출산 진료비, 서울시 산후조리경비·임산부 교통비와 중랑구·주요 지자체 출산 지원을 공식 안내 기준으로 정리했습니다.",
+  "updated_at": "2026-12-22T18:40:00+09:00",
+  "schema_version": "1.0",
+  "keywords": [
+    "출산지원금",
+    "육아수당",
+    "첫만남이용권",
+    "부모급여",
+    "아동수당",
+    "산후조리비",
+    "중랑구"
+  ],
+  "sources": [
+    {
+      "name": "복지로(보건복지부)",
+      "url": "https://www.bokjiro.go.kr"
+    },
+    {
+      "name": "국민행복카드 — 첫만남 이용권(voucher.go.kr)",
+      "url": "https://www.voucher.go.kr"
+    },
+    {
+      "name": "국민건강보험공단 — 임신·출산 진료비 지원",
+      "url": "https://www.nhis.or.kr"
+    },
+    {
+      "name": "서울시 탄생육아 몽땅정보통",
+      "url": "https://umppa.seoul.go.kr"
+    },
+    {
+      "name": "연합뉴스 — 중랑구 중랑형 출산축하용품 지원(2026-03-05)",
+      "url": "https://www.yna.co.kr/view/AKR20260305100100004"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "중랑형 출산축하용품은 언제 신청하나요?",
+      "a": "2026년 1월 1일 이후 출생아를 둔 가정으로, 출생일 기준 중랑구에 12개월 이상 주민등록을 두고 실제 거주 중이어야 합니다. 출생일로부터 6개월 이내에 신청하며, 동 주민센터에서 출생신고와 함께 신청하거나 중랑구청 홈페이지에서 온라인 신청할 수 있습니다. 10만 포인트로 전용 온라인몰의 육아용품 400여 종 가운데 고를 수 있습니다."
+    },
+    {
+      "q": "부모급여는 언제까지 받나요?",
+      "a": "2026년 기준 0~11개월 월 100만원, 12~23개월 월 50만원입니다. 출생일을 포함한 60일 안에 신청하면 출생한 달부터 소급 지급합니다. 어린이집을 이용하면 0세는 보육료를 뺀 차액 월 41만 6천원, 1세는 차액이 없습니다."
+    },
+    {
+      "q": "아동수당은 몇 살까지 받나요?",
+      "a": "2026년 3월 아동수당법 개정으로 2026년 만 9세 미만에서 2030년 만 13세 미만까지 매년 1세씩 지급 연령이 높아집니다. 2027년생은 만 13세가 되는 달 전까지 156개월분을 받습니다. 월 기본액은 수도권 10만원, 비수도권 10만 5천원, 인구감소지역 11만원, 특별지원 12만원입니다."
+    },
+    {
+      "q": "서울시 산후조리경비는 얼마이고 어디에 쓰나요?",
+      "a": "2026년부터 첫째 100만원, 둘째 120만원, 셋째 이상 150만원(아이별 합산)입니다. 출산일부터 180일 안에 탄생육아 몽땅정보통에서 신청하고, 출산일부터 1년 되는 달 말일까지 서울에서 사용합니다. 산후조리원 기본 이용료에는 쓸 수 없습니다."
+    }
+  ],
+  "items": [
+    {
+      "id": "first-meeting-voucher",
+      "title": "첫만남이용권",
+      "category": "국민지원",
+      "region": "전국",
+      "summary": "출생아에게 국민행복카드 포인트로 일시 지급하는 첫만남 이용권(바우처).",
+      "deadline_or_schedule": "출생일부터 2년이 되는 날까지 사용 · 신청은 출생일부터 1년 안",
+      "benefit_or_price": "첫째 200만원, 둘째 이상 300만원(쌍둥이는 아이별 합산)",
+      "conditions": "2024년 1월 1일 이후 출생아 · 유흥·사행업종 등 일부 업종 제외, 온라인 구매 사용 가능",
+      "source_url": "https://www.voucher.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "국민행복카드(voucher.go.kr)"
+    },
+    {
+      "id": "parent-benefit",
+      "title": "부모급여",
+      "category": "국민지원",
+      "region": "전국",
+      "summary": "만 2세 미만(0~23개월) 모든 아동에게 소득 기준 없이 지급하는 부모급여.",
+      "deadline_or_schedule": "출생일을 포함한 60일 안에 신청하면 출생한 달부터 소급 지급",
+      "benefit_or_price": "0~11개월 월 100만원 · 12~23개월 월 50만원 · 어린이집 이용 시 0세 차액 월 41만 6천원",
+      "conditions": "소득 기준 없음 · 가정 양육은 현금, 어린이집 이용 시 보육료 차액",
+      "source_url": "https://www.bokjiro.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "복지로(보건복지부)"
+    },
+    {
+      "id": "child-allowance",
+      "title": "아동수당",
+      "category": "국민지원",
+      "region": "전국",
+      "summary": "만 13세 미만까지 단계적으로 확대되는 월 아동수당.",
+      "deadline_or_schedule": "매월 25일 지급 · 2026년 만 9세 미만 → 2030년 만 13세 미만까지 매년 1세 확대",
+      "benefit_or_price": "수도권 월 10만원 · 비수도권 10만 5천원 · 인구감소지역 11만원 · 특별지원 12만원(지역화폐 지급 시 +1만원)",
+      "conditions": "2017년 이후 출생아는 만 13세까지 지급 대상 · 2027년생은 156개월분",
+      "source_url": "https://www.bokjiro.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "복지로(보건복지부)"
+    },
+    {
+      "id": "pregnancy-voucher",
+      "title": "임신·출산 진료비 바우처(국민행복카드)",
+      "category": "국민지원",
+      "region": "전국",
+      "summary": "임신 확인 건강보험 가입자·피부양자에게 병원·약국 사용 진료비를 지원.",
+      "deadline_or_schedule": "카드 발급일부터 분만예정일(출산일)로부터 2년까지 사용",
+      "benefit_or_price": "단태아 100만원 · 다태아 태아당 100만원(쌍둥이 200만원) · 분만취약지 30일 이상 거주 시 +20만원",
+      "conditions": "임신이 확인된 건강보험 가입자·피부양자 · 임신 1회당",
+      "source_url": "https://www.nhis.or.kr",
+      "verified_at": "2026-12-22",
+      "host": "국민건강보험공단"
+    },
+    {
+      "id": "seoul-postpartum",
+      "title": "서울형 산후조리경비",
+      "category": "서울시",
+      "region": "서울",
+      "summary": "출산 가정에 산후조리비를 서울사랑상품권 등으로 지원하는 서울시 사업.",
+      "deadline_or_schedule": "출산일부터 180일 안에 신청 · 출산일부터 1년 되는 달 말일까지 서울에서 사용",
+      "benefit_or_price": "첫째 100만원 · 둘째 120만원 · 셋째 이상 150만원(아이별 합산, 쌍태아 첫째 기준 220만원)",
+      "conditions": "2026년 7월 1일부터 신청일 기준 서울 90일 이상 거주 요건 · 산후조리원 기본 이용료에는 사용 불가",
+      "source_url": "https://umppa.seoul.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "서울시 탄생육아 몽땅정보통"
+    },
+    {
+      "id": "seoul-transit",
+      "title": "서울시 임산부 교통비",
+      "category": "서울시",
+      "region": "서울",
+      "summary": "임산부에게 교통비를 지원하는 서울시 사업.",
+      "deadline_or_schedule": "임신 확인 후부터 출산 후 6개월 안에 신청",
+      "benefit_or_price": "첫째 70만원 · 둘째 80만원 · 셋째 이상 100만원",
+      "conditions": "양육자녀 수와 태아 수를 합쳐 출생 순위를 정함 · 임산부 1인당",
+      "source_url": "https://umppa.seoul.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "서울시 탄생육아 몽땅정보통"
+    },
+    {
+      "id": "seoul-housekeeping",
+      "title": "서울형 가사서비스(조건부)",
+      "category": "서울시",
+      "region": "서울",
+      "summary": "맞벌이·다자녀 가정에 가사서비스 바우처를 제공하는 조건부 사업.",
+      "deadline_or_schedule": "2026년 신청 마감 · 2027년 공고 확인 필요",
+      "benefit_or_price": "연 70만원 상당 바우처",
+      "conditions": "기준중위소득 180% 이하 + 12세 이하 자녀가 있는 맞벌이 가정 등",
+      "source_url": "https://umppa.seoul.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "서울시 탄생육아 몽땅정보통"
+    },
+    {
+      "id": "seoul-35-medical",
+      "title": "서울시 35세 이상 임산부 의료비",
+      "category": "서울시",
+      "region": "서울",
+      "summary": "서울 거주 35세 이상 임산부에게 임신 1회당 의료비를 지원.",
+      "deadline_or_schedule": "임신 1회당 · 2027년 출산 예정자는 1992년생부터",
+      "benefit_or_price": "최대 50만원",
+      "conditions": "서울 거주 35세 이상 임산부",
+      "source_url": "https://umppa.seoul.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "서울시 탄생육아 몽땅정보통"
+    },
+    {
+      "id": "jungnang-gift",
+      "title": "중랑형 출산축하용품(10만 포인트)",
+      "category": "지자체",
+      "region": "서울 중랑구",
+      "summary": "중랑구가 출산 가정에 전용 온라인몰 10만 포인트를 지급해 400여 종 육아용품 가운데 고르게 하는 사업.",
+      "deadline_or_schedule": "출생일로부터 6개월 이내 신청 · 거주 12개월 미만이면 12개월이 되는 날부터 6개월 내",
+      "benefit_or_price": "10만 포인트(전용 온라인몰에서 현금처럼 사용, 선택 상품 가정 배송)",
+      "conditions": "2026년 1월 1일 이후 출생아 · 출생일 기준 중랑구 12개월 이상 주민등록·실제 거주 · 출생신고와 함께 동 주민센터 신청 또는 구청 홈페이지 온라인 신청",
+      "source_url": "https://www.yna.co.kr/view/AKR20260305100100004",
+      "verified_at": "2026-12-22",
+      "host": "중랑구청 보육지원과 02-2094-1792",
+      "phone": "02-2094-1792"
+    },
+    {
+      "id": "busan-childbirth",
+      "title": "부산광역시 출산지원금",
+      "category": "지자체",
+      "region": "부산",
+      "summary": "부산시 둘째부터 지급하는 출산지원금.",
+      "deadline_or_schedule": "출생 후 신청 · 현금 1회",
+      "benefit_or_price": "둘째부터 아이 1명당 100만원",
+      "conditions": "부산 거주 · 구·군 지원 별도",
+      "source_url": "https://www.bokjiro.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "부산광역시"
+    },
+    {
+      "id": "daegu-childbirth",
+      "title": "대구광역시 출생축하금",
+      "category": "지자체",
+      "region": "대구",
+      "summary": "대구시 둘째·셋째 이상 출생아에게 지급하는 출생축하금.",
+      "deadline_or_schedule": "출생 후 신청 · 현금 1회",
+      "benefit_or_price": "둘째 100만원 · 셋째 이상 200만원",
+      "conditions": "대구 거주 · 구·군 지원 별도",
+      "source_url": "https://www.bokjiro.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "대구광역시"
+    },
+    {
+      "id": "incheon-cheonsa",
+      "title": "인천시 천사지원금",
+      "category": "지자체",
+      "region": "인천",
+      "summary": "인천시가 1~7세 아이에게 매년 지역화폐로 지급하는 천사지원금.",
+      "deadline_or_schedule": "1~7세 매년 지급(생일 기준 1년 이상 거주)",
+      "benefit_or_price": "매년 120만원 × 7년 = 총 840만원(인천e음 포인트)",
+      "conditions": "인천 거주 · 생일 기준 1년 이상 거주",
+      "source_url": "https://www.bokjiro.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "인천광역시"
+    },
+    {
+      "id": "incheon-transit",
+      "title": "인천시 임산부 교통비",
+      "category": "지자체",
+      "region": "인천",
+      "summary": "인천시 임산부에게 교통비를 지원.",
+      "deadline_or_schedule": "임신 12주~출산 후 90일 신청",
+      "benefit_or_price": "임산부 1인당 50만원",
+      "conditions": "신청일 기준 인천 6개월 이상 거주",
+      "source_url": "https://www.bokjiro.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "인천광역시"
+    },
+    {
+      "id": "gj-saengsang-card",
+      "title": "광주·전남 출생가정 축하 상생카드",
+      "category": "지자체",
+      "region": "광주·전남",
+      "summary": "광주·전남통합특별시가 출생 가정에 지급하는 지역화폐.",
+      "deadline_or_schedule": "첫째는 출생 시 · 둘째부터는 만 1세에 지급",
+      "benefit_or_price": "아이 1명당 50만원",
+      "conditions": "광주·전남 거주",
+      "source_url": "https://www.bokjiro.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "광주·전남통합특별시"
+    },
+    {
+      "id": "daejeon-childcare-allowance",
+      "title": "대전형 양육기본수당",
+      "category": "지자체",
+      "region": "대전",
+      "summary": "대전시가 0~35개월 아이에게 지급하는 양육기본수당.",
+      "deadline_or_schedule": "월 지급 · 0~35개월",
+      "benefit_or_price": "0~23개월 월 15만원 · 24~35개월 월 30만원(아이 1명당 총 720만원)",
+      "conditions": "대전 거주 · 구청 지원 별도",
+      "source_url": "https://www.bokjiro.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "대전광역시"
+    },
+    {
+      "id": "ulsan-postpartum",
+      "title": "울산광역시 산후조리비",
+      "category": "지자체",
+      "region": "울산",
+      "summary": "울산시가 아이 1명당 지급하는 산후조리비.",
+      "deadline_or_schedule": "출생 후 신청 · 현금 1회",
+      "benefit_or_price": "아이 1명당 50만원",
+      "conditions": "울산 거주 · 구·군 지원 별도",
+      "source_url": "https://www.bokjiro.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "울산광역시"
+    },
+    {
+      "id": "sejong-childbirth",
+      "title": "세종특별자치시 출산지원금",
+      "category": "지자체",
+      "region": "세종",
+      "summary": "세종시가 아이 1명당 지역화폐로 지급하는 출산지원금.",
+      "deadline_or_schedule": "출생 후 신청 · 1회",
+      "benefit_or_price": "아이 1명당 120만원(지역화폐 여민전)",
+      "conditions": "세종 거주",
+      "source_url": "https://www.bokjiro.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "세종특별자치시"
+    },
+    {
+      "id": "gyeonggi-postpartum",
+      "title": "경기도 산후조리비",
+      "category": "지자체",
+      "region": "경기",
+      "summary": "경기도가 아이 1명당 지역화폐로 지급하는 산후조리비.",
+      "deadline_or_schedule": "출생 후 12개월 내 신청(경기민원24·주민센터) · 2026-12-31 출생아까지 확정, 2027년생은 미정",
+      "benefit_or_price": "아이 1명당 지역화폐 50만원",
+      "conditions": "경기도 거주 · 2027년생 지급 여부는 도 예산 편성 결과 확인 필요",
+      "source_url": "https://www.bokjiro.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "경기도"
+    }
+  ],
+  "item_count": 18
+}

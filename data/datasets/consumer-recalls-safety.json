@@ -1,0 +1,361 @@
+{
+  "dataset": "consumer-recalls-safety",
+  "title": "식약처·소비자원 제품 리콜·위해정보 요약 DB",
+  "short_title": "리콜·안전",
+  "description": "식품의약품안전처 회수·판매중지 공고, 소비자24 리콜뉴스, 산업통상부·국토교통부 리콜 정보 가운데 2026년 11~12월 최근 공개분을 제품명·업체·바코드·사유와 함께 정리했습니다.",
+  "updated_at": "2026-12-22T18:40:00+09:00",
+  "schema_version": "1.0",
+  "keywords": [
+    "리콜",
+    "회수",
+    "식약처",
+    "소비자원",
+    "식품안전나라",
+    "안전"
+  ],
+  "sources": [
+    {
+      "name": "소비자24 리콜뉴스",
+      "url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do"
+    },
+    {
+      "name": "소비자24 리콜-식품",
+      "url": "https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201"
+    },
+    {
+      "name": "식품안전나라 회수·판매중지",
+      "url": "https://impfood.mfds.go.kr/CFCFF01F01/"
+    },
+    {
+      "name": "CheckEat — 2026년 12월 식품 회수공고 13건",
+      "url": "https://www.checkeat.org/incidents/archive/2026-12/"
+    },
+    {
+      "name": "아토닥터 — 식품 리콜 목록(2026-12-22 기준)",
+      "url": "https://www.atodoctor.com/recalls/food"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "회수 등급 1등급과 3등급은 어떻게 다른가요?",
+      "a": "식품위생법 시행규칙 별표 18의 회수 등급으로, 1등급은 섭취 시 위해가 발생할 우려가 큰 경우, 3등급은 위해가 낮거나 표시 기준 위반 등에 해당하는 경우입니다. 등급과 사유는 식약처 원문을 그대로 따랐습니다."
+    },
+    {
+      "q": "리콜 제품을 이미 샀다면 어떻게 하나요?",
+      "a": "식품안전나라 안내에 따라 구입처에 반품하거나 회수업체에 문의하세요. 적절한 조치가 되지 않으면 소비자24를 통해 피해구제를 신청할 수 있습니다."
+    },
+    {
+      "q": "영유아 제품 리콜은 따로 확인할 수 있나요?",
+      "a": "산업통상부가 2026-12-03 겨울철 유·아동용 섬유제품과 전기매트 등 26개 제품에 리콜명령을 내렸습니다. 제품별 상세 목록은 소비자24 리콜뉴스 원문에서 확인하세요."
+    }
+  ],
+  "items": [
+    {
+      "id": "mfds-20261222-glucose",
+      "title": "개인용혈당측정시스템 부적합 제품 회수",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "식품의약품안전처가 2026-12-22 공개한 개인용혈당측정시스템 부적합 제품 회수 공고.",
+      "deadline_or_schedule": "2026-12-22 공고",
+      "benefit_or_price": "회수·판매중지",
+      "conditions": "식약처 공고 원문에서 제품명·업체·로트 확인",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처"
+    },
+    {
+      "id": "mfds-20261218-weight-food",
+      "title": "알레르기 유발물질 미표시 체중조절용 조제식품 회수",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "알레르기 유발물질 표시가 빠진 체중조절용 조제식품 회수 조치.",
+      "deadline_or_schedule": "2026-12-18 공고",
+      "benefit_or_price": "회수·판매중지",
+      "conditions": "식약처 공고 원문 확인",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처"
+    },
+    {
+      "id": "mfds-20261217-proteinfood",
+      "title": "프로틴 피스타치오 초코",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "지도점검 회수사유 적발로 회수된 프로틴 제품. 리콜등급 1등급.",
+      "deadline_or_schedule": "2026-12-17 공고 · 소비기한 2028-03-10",
+      "benefit_or_price": "1등급 회수",
+      "conditions": "업체 (주)리빙라이프 · 바코드 8800341680334 · 연락처 031-769-8763 · 경기 광주시 곤지암읍",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처",
+      "phone": "031-769-8763"
+    },
+    {
+      "id": "mfds-20261217-bitajang",
+      "title": "비타장아찌",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "정부수거 부적합으로 회수된 장아찌 제품. 리콜등급 3등급.",
+      "deadline_or_schedule": "2026-12-17 공고 · 소비기한 2027-04-30",
+      "benefit_or_price": "3등급 회수",
+      "conditions": "업체 주식회사 일미농수산 · 바코드 8801253121700 · 세종 조치원읍",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처"
+    },
+    {
+      "id": "mfds-20261216-sawpalmetto",
+      "title": "쏘팔메토 스트롱 M",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "정부수거 부적합으로 회수된 건강기능식품. 리콜등급 3등급.",
+      "deadline_or_schedule": "2026-12-16 공고 · 소비기한 2029-05-28",
+      "benefit_or_price": "3등급 회수",
+      "conditions": "업체 네이쳐스바이젠(주) · 바코드 0669416491958 · 서울 강남구",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처"
+    },
+    {
+      "id": "mfds-20261214-seasoned-meat",
+      "title": "알레르기 유발물질 미표시 '양념육' 회수",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "알레르기 유발물질이 표시되지 않은 양념육 회수 조치.",
+      "deadline_or_schedule": "2026-12-14 공고",
+      "benefit_or_price": "회수·판매중지",
+      "conditions": "식약처 공고 원문 확인",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처"
+    },
+    {
+      "id": "mfds-20261211-porkrib",
+      "title": "양념돼지갈비(태광푸드)",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "지도점검에서 회수사유가 적발된 양념돼지갈비. 리콜등급 1등급.",
+      "deadline_or_schedule": "2026-12-11 공고 · 제조일자 2025-12-12~2026-12-09 · 소비기한 제조일부터 1년",
+      "benefit_or_price": "1등급 회수",
+      "conditions": "업체 태광푸드 · 전남광주통합특별시 나주시 건재로 196 · 연락처 1899-0106",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처",
+      "phone": "1899-0106"
+    },
+    {
+      "id": "mfds-20261209-ebalance",
+      "title": "에이밸런스(포항바이오파크)",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "정부수거 부적합으로 회수된 제품. 리콜등급 3등급.",
+      "deadline_or_schedule": "2026-12-09 공고 · 소비기한 2027-05-21",
+      "benefit_or_price": "3등급 회수",
+      "conditions": "업체 포항바이오파크 · 바코드 8809292031349 · 경북 포항시 남구 섬안로 185 · 연락처 054-255-9500",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처",
+      "phone": "054-255-9500"
+    },
+    {
+      "id": "mfds-20261208-kimchistew",
+      "title": "묵은지 김치찌개(오색만찬 푸드랩)",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "자가품질검사 부적합으로 회수된 즉석조리식품. 리콜등급 3등급.",
+      "deadline_or_schedule": "2026-12-08 공고 · 소비기한 2027-11-18",
+      "benefit_or_price": "3등급 회수",
+      "conditions": "업체 (주)오색만찬 푸드랩 · 바코드 8800291930008 · 경기 고양시 일산동구 · 연락처 031-906-0040",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처",
+      "phone": "031-906-0040"
+    },
+    {
+      "id": "mfds-20261207-veggie",
+      "title": "무신고 소분·판매 '과·채가공품' 회수",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "무신고로 소분·판매된 과·채가공품 회수 조치.",
+      "deadline_or_schedule": "2026-12-07 공고",
+      "benefit_or_price": "회수·판매중지",
+      "conditions": "식약처 공고 원문 확인",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처"
+    },
+    {
+      "id": "mfds-20261204-broccolimix",
+      "title": "냉동 브로콜리믹스(Frozen Broccoli mix)",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "지도점검 회수사유 적발로 회수된 냉동 채소 제품. 리콜등급 1등급.",
+      "deadline_or_schedule": "2026-12-04 공고 · 제조일자 2026-03-12~2026-09-22 · 소비기한 제조일부터 36개월",
+      "benefit_or_price": "1등급 회수",
+      "conditions": "업체 조이글로벌 · 바코드 8809802601802 · 전북 익산시 마동",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처"
+    },
+    {
+      "id": "mfds-20261203-yogurt",
+      "title": "마루터 목장 플레인 요거트",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "자가품질검사 부적합으로 회수된 요거트. 리콜등급 3등급.",
+      "deadline_or_schedule": "2026-12-03 공고 · 소비기한 2026-12-25",
+      "benefit_or_price": "3등급 회수",
+      "conditions": "업체 마루터 치즈 · 바코드 8809627100177 · 경기 양평군 개군면",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처"
+    },
+    {
+      "id": "mfds-20261203-doenjang",
+      "title": "천미 조선된장(삼한식품)",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "자가품질검사 부적합으로 회수된 된장. 리콜등급 3등급.",
+      "deadline_or_schedule": "2026-12-03 공고 · 소비기한 2028-04-28",
+      "benefit_or_price": "3등급 회수",
+      "conditions": "업체 삼한식품 · 바코드 8803886720256 · 경기 여주시 가남읍 · 연락처 031-882-2873",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처",
+      "phone": "031-882-2873"
+    },
+    {
+      "id": "mfds-20261203-instantfood",
+      "title": "알레르기 유발물질 미표시 '즉석조리식품' 회수",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "알레르기 유발물질이 표시되지 않은 즉석조리식품 회수 조치.",
+      "deadline_or_schedule": "2026-12-03 공고",
+      "benefit_or_price": "회수·판매중지",
+      "conditions": "식약처 공고 원문 확인",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처"
+    },
+    {
+      "id": "mfds-20261202-beefseaweed",
+      "title": "오직자연만담은 한우미역국(연꽃마을)",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "지도점검 회수사유 적발로 회수된 즉석조리식품. 리콜등급 1등급. 같은 업체 계란북엇국·시래기된장국도 회수.",
+      "deadline_or_schedule": "2026-12-02 공고 · 소비기한 2027-04-01~2028-06-11 등",
+      "benefit_or_price": "1등급 회수",
+      "conditions": "업체 농업회사법인 주식회사 연꽃마을 · 바코드 8809060041440 · 경기 이천시 부발읍 · 연락처 031-634-6242",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처",
+      "phone": "031-634-6242"
+    },
+    {
+      "id": "mfds-20261202-peach-icetea",
+      "title": "복숭아아이스티(대상다이브스)",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "자가품질검사 부적합으로 회수된 음료. 리콜등급 3등급.",
+      "deadline_or_schedule": "2026-12-02 공고 · 소비기한 2028-05-08",
+      "benefit_or_price": "3등급 회수",
+      "conditions": "업체 주식회사 대상다이브스 · 바코드 8801052018362 · 충남 논산시 성동면 · 연락처 041-733-0962",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처",
+      "phone": "041-733-0962"
+    },
+    {
+      "id": "mfds-20261130-hff",
+      "title": "알레르기 미표시 '건강기능식품' 회수",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "알레르기 유발물질 표시가 빠진 건강기능식품 회수 조치.",
+      "deadline_or_schedule": "2026-11-30 공고",
+      "benefit_or_price": "회수·판매중지",
+      "conditions": "식약처 공고 원문 확인",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처"
+    },
+    {
+      "id": "mfds-20261126-flavoroil",
+      "title": "벤조피렌 초과 검출 '향미유' 회수",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "벤조피렌이 기준을 초과해 검출된 향미유 회수 조치.",
+      "deadline_or_schedule": "2026-11-26 공고",
+      "benefit_or_price": "회수·판매중지",
+      "conditions": "식약처 공고 원문 확인",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처"
+    },
+    {
+      "id": "mfds-20261120-meju",
+      "title": "제조일자 없는 '한식메주' 회수",
+      "category": "식약처 회수",
+      "region": "전국",
+      "summary": "제조일자가 표시되지 않은 한식메주 회수 조치.",
+      "deadline_or_schedule": "2026-11-20 공고",
+      "benefit_or_price": "회수·판매중지",
+      "conditions": "식약처 공고 원문 확인",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처"
+    },
+    {
+      "id": "motie-20261203-winter-kids",
+      "title": "겨울철 유·아동용 섬유제품·전기매트 등 26개 제품 리콜명령",
+      "category": "산업통상부",
+      "region": "전국",
+      "summary": "산업통상부가 겨울철 안전 점검 결과 유·아동용 섬유제품, 전기매트 등 26개 제품에 리콜명령.",
+      "deadline_or_schedule": "2026-12-03 공고",
+      "benefit_or_price": "리콜명령(26개 제품)",
+      "conditions": "제품별 상세 목록은 소비자24 리콜뉴스 원문 확인",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do",
+      "verified_at": "2026-12-22",
+      "host": "산업통상부 국가기술표준원"
+    },
+    {
+      "id": "molit-20261203-carkin",
+      "title": "현대·기아 등 자발적 시정조치(리콜)",
+      "category": "국토교통부",
+      "region": "전국",
+      "summary": "국토교통부가 2026-12-03 공개한 현대·기아 등 자동차 제작사의 자발적 시정조치.",
+      "deadline_or_schedule": "2026-12-03 공고",
+      "benefit_or_price": "자발적 리콜",
+      "conditions": "차종·결함 내용은 국토교통부 자동차리콜센터 공고 확인",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do",
+      "verified_at": "2026-12-22",
+      "host": "국토교통부 자동차리콜센터"
+    },
+    {
+      "id": "portal-food-safety",
+      "title": "식품안전나라 회수·판매중지 공식 조회",
+      "category": "조회 포털",
+      "region": "전국",
+      "summary": "식품의약품안전처가 국내 유통 식품의 회수·판매중지 정보를 공개하는 공식 페이지.",
+      "deadline_or_schedule": "수시 공개",
+      "benefit_or_price": "무료 조회",
+      "conditions": "회수 제품은 구입처에 반품, 판매자는 판매 중지 후 회수업체 반품",
+      "source_url": "https://impfood.mfds.go.kr/CFCFF01F01/",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처"
+    },
+    {
+      "id": "portal-consumer24",
+      "title": "소비자24 리콜뉴스·피해구제",
+      "category": "조회 포털",
+      "region": "전국",
+      "summary": "공정거래위원회 소비자24의 리콜뉴스와 피해구제 신청 창구.",
+      "deadline_or_schedule": "수시 공개",
+      "benefit_or_price": "무료 조회·피해구제 신청",
+      "conditions": "리콜 제품 수리·환불 조치가 제대로 되지 않으면 소비자24에서 피해구제 신청",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do",
+      "verified_at": "2026-12-22",
+      "host": "공정거래위원회"
+    }
+  ],
+  "item_count": 23
+}

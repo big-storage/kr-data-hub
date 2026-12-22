@@ -1,0 +1,233 @@
+{
+  "dataset": "youth-welfare-grants",
+  "title": "청년·직장인·소상공인 정부 지원금·정책자금 DB",
+  "short_title": "청년·직장인 지원금",
+  "description": "국민취업지원제도, 국민내일배움카드, 청년미래적금, 청년월세, 근로장려금, 청년도약계좌, 햇살론유스 등 청년·직장인·소상공인 지원 제도의 2026년 12월 기준 금액·조건·신청 상태를 정리했습니다.",
+  "updated_at": "2026-12-22T18:40:00+09:00",
+  "schema_version": "1.0",
+  "keywords": [
+    "청년지원금",
+    "내일배움카드",
+    "청년미래적금",
+    "청년월세",
+    "근로장려금",
+    "청년도약계좌",
+    "소상공인"
+  ],
+  "sources": [
+    {
+      "name": "고용24",
+      "url": "https://www.work24.go.kr"
+    },
+    {
+      "name": "복지로",
+      "url": "https://www.bokjiro.go.kr"
+    },
+    {
+      "name": "홈택스(국세청)",
+      "url": "https://www.hometax.go.kr"
+    },
+    {
+      "name": "온통청년",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyInfoMain"
+    },
+    {
+      "name": "2026 청년지원금 총정리(공식 안내 정리, 2026-10-27 기준)",
+      "url": "https://kjobs.co.kr/guide/youth-support-2026/"
+    },
+    {
+      "name": "청년 지원금 정리 2026(2026-11-12 공식 자료 재확인)",
+      "url": "https://www.checkpick365.com/2026/11/youth-work-support-guide-hub.html"
+    },
+    {
+      "name": "청년 정부지원금 2026(2026-10-26 기준)",
+      "url": "https://govgrant.kr/youth-government-support-guide-2026/"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "2026년 12월 현재 바로 신청할 수 있는 것은 무엇인가요?",
+      "a": "국민취업지원제도 1유형(구직촉진수당 월 60만원×6개월), 국민내일배움카드(5년 300만원~500만원), 청년주택드림청약통장, 햇살론유스는 상시 또는 기간 제한 없이 운영 중입니다. 다만 예산 소진·변동이 있을 수 있어 신청처 공지를 확인하세요."
+    },
+    {
+      "q": "청년미래적금과 청년도약계좌의 차이는요?",
+      "a": "청년도약계좌는 2025년 12월 신규 가입이 종료됐고, 후속 상품인 청년미래적금은 월 최대 50만원·3년 납입에 정부기여금 일반 6%·우대 12%, 이자 비과세입니다. 2026년 1·2차 모집이 끝났고 3차 일정은 확정되지 않았습니다."
+    },
+    {
+      "q": "근로장려금을 아직 못 받았는데 지금 신청할 수 있나요?",
+      "a": "2025년 소득분 정기신청은 5월 1일~6월 1일이었고, 기한 후 신청은 2026년 12월 1일에 마감됐습니다. 다음 정기신청은 2027년 5월(2026년 소득분)이며, 반기 신청자는 2027년 3월에 하반기분을 신청합니다."
+    }
+  ],
+  "items": [
+    {
+      "id": "kua-1type",
+      "title": "국민취업지원제도 1유형(청년특례)",
+      "category": "취업",
+      "region": "전국",
+      "summary": "취업 경험이 없어도 청년이 신청할 수 있는 취업지원·구직촉진수당 제도.",
+      "deadline_or_schedule": "상시 신청 · 고용24·고용센터",
+      "benefit_or_price": "구직촉진수당 월 60만원 × 6개월(총 360만원) · 부양가족 1명당 월 10만원, 최대 40만원 추가",
+      "conditions": "만 15~34세(병역 기간만큼 최대 37세) · 가구 기준중위소득 120% 이하 · 가구 재산 5억원 이하",
+      "source_url": "https://www.work24.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "고용노동부·고용24"
+    },
+    {
+      "id": "naeil-baeum-card",
+      "title": "국민내일배움카드",
+      "category": "직업훈련",
+      "region": "전국",
+      "summary": "직업훈련 수강료를 지원하는 국민내일배움카드.",
+      "deadline_or_schedule": "상시 신청 · 고용24",
+      "benefit_or_price": "5년간 300만원 · 취약계층 등 추가 지원 시 최대 500만원 · 자부담 0~55% · 출석 80% 이상 시 훈련장려금 월 최대 20만원(2026-01-01 이후 개강)",
+      "conditions": "근로자·구직자 등(일부 제한)",
+      "source_url": "https://www.work24.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "고용노동부·고용24"
+    },
+    {
+      "id": "youth-future-savings",
+      "title": "청년미래적금",
+      "category": "자산형성",
+      "region": "전국",
+      "summary": "청년도약계좌의 후속 상품으로, 소상공인도 가입할 수 있는 3년 만기 적금.",
+      "deadline_or_schedule": "2026년 1차(6/22~7/3)·2차(10/7~10/16) 마감 · 3차 일정 미정(2027년 예산 확정 후)",
+      "benefit_or_price": "월 최대 50만원 × 3년 · 정부기여금 일반 6%·우대 12% · 이자소득 비과세",
+      "conditions": "만 19~34세 · 총급여 7,500만원 이하 또는 연매출 3억원 이하 소상공인 · 가구 기준중위소득 200% 이하",
+      "source_url": "https://www.bokjiro.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "금융위원회"
+    },
+    {
+      "id": "youth-monthly-rent",
+      "title": "청년월세 한시 특별지원",
+      "category": "주거",
+      "region": "전국",
+      "summary": "부모와 별도 거주하는 무주택 청년의 월세를 지원하는 한시 사업.",
+      "deadline_or_schedule": "2026년 신청(3/30~5/29) 마감 · 2027년 일정은 국토교통부 공고 확인",
+      "benefit_or_price": "월 최대 20만원 × 최장 24개월(생애 1회, 최대 480만원)",
+      "conditions": "만 19~34세 무주택자 · 청년가구 기준중위소득 60%·원가구 100% 이하 · 청년 재산 1억 2,200만원·원가구 4억 7,000만원 이하",
+      "source_url": "https://www.bokjiro.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "국토교통부·복지로"
+    },
+    {
+      "id": "youth-leap-account",
+      "title": "청년도약계좌",
+      "category": "자산형성",
+      "region": "전국",
+      "summary": "5년 만기 자산형성 계좌로, 신규 가입이 종료됐고 기존 가입자는 청년미래적금으로 갈아탈 수 있음.",
+      "deadline_or_schedule": "2025년 12월 신규 가입 종료 · 기존 가입자 청년미래적금 특별중도해지 후 갈아타기 가능",
+      "benefit_or_price": "월 1,000원~70만원 자유 납입 · 5년 · 정부기여금 3~6% + 이자소득 비과세",
+      "conditions": "만 19~34세 · 개인소득 6,000만원 이하(6,000~7,500만원은 비과세만) · 가구소득 중위 250% 이하",
+      "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyInfoMain",
+      "verified_at": "2026-12-22",
+      "host": "금융위원회·온통청년"
+    },
+    {
+      "id": "youth-tomorrow-savings",
+      "title": "청년내일저축계좌",
+      "category": "자산형성",
+      "region": "전국",
+      "summary": "저소득 청년의 자산형성을 돕는 3년 만기 매칭 저축.",
+      "deadline_or_schedule": "2026년 모집(5/4~5/20) 마감 · 2027년 1분기 공지 예정",
+      "benefit_or_price": "본인 저축 월 10~50만원 시 정부지원 월 10만원(기초·차상위 월 30만원) · 3년",
+      "conditions": "만 15~39세(기초·차상위는 15~39세) · 가구 기준중위소득 50% 이하 · 월 근로·사업소득 10만원 이상",
+      "source_url": "https://www.bokjiro.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "보건복지부·복지로"
+    },
+    {
+      "id": "youth-housing-dream-account",
+      "title": "청년주택드림청약통장",
+      "category": "주거",
+      "region": "전국",
+      "summary": "무주택 청년을 위한 청약통장으로, 가입 1년 이상·납입 1,000만원을 채우면 저리 대출을 받을 수 있음.",
+      "deadline_or_schedule": "상시 가입 · 취급은행",
+      "benefit_or_price": "대출금리 연 2.40~4.15%(2026년 4월 기준)",
+      "conditions": "만 19~34세 · 무주택 · 직전년도 연소득 5,000만원 이하 · 기존 청약통장은 자동 전환이 아니라 직접 전환 신청",
+      "source_url": "https://www.bokjiro.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "국토교통부·취급은행"
+    },
+    {
+      "id": "haetsal-youth",
+      "title": "햇살론유스",
+      "category": "금융",
+      "region": "전국",
+      "summary": "소득이 낮은 청년에게 생활자금을 빌려주는 서민금융 상품.",
+      "deadline_or_schedule": "상시 신청 · 서민금융진흥원 앱",
+      "benefit_or_price": "생애 1,200만원 · 최장 15년",
+      "conditions": "만 19~34세 · 연소득 3,500만원 이하",
+      "source_url": "https://www.kinfa.or.kr",
+      "verified_at": "2026-12-22",
+      "host": "서민금융진흥원"
+    },
+    {
+      "id": "earned-income-tax-credit",
+      "title": "근로장려금",
+      "category": "세금",
+      "region": "전국",
+      "summary": "일하는 저소득 가구에 소득을 보전해 주는 국세청 환급",
+      "deadline_or_schedule": "2025년 소득분 정기신청 2026-05-01~06-01 · 기한 후 신청 2026-12-01 마감 · 다음 정기신청 2027년 5월(2026년 소득분)",
+      "benefit_or_price": "최대 단독 165만원 · 홑벌이 285만원 · 맞벌이 330만원",
+      "conditions": "2025년 본인·배우자 근로·사업·종교인소득 있는 가구 · 2025-06-01 기준 가구원 전원 재산 합계 2억 4,000만원 미만 · 총소득 단독 2,200·홑벌이 3,200·맞벌이 4,400만원 미만",
+      "source_url": "https://www.hometax.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "국세청 홈택스"
+    },
+    {
+      "id": "youth-job-jump-grant",
+      "title": "청년일자리도약장려금",
+      "category": "고용",
+      "region": "전국",
+      "summary": "청년을 정규직으로 채용한 기업에 주는 인건비 지원으로, 비수도권 취업 청년은 근속 인센티브가 있음.",
+      "deadline_or_schedule": "기업이 사전 참여 신청 · 지역 예산 소진 시 조기 마감",
+      "benefit_or_price": "기업 연 최대 720만원(월 60만원) · 비수도권 청년 근속 인센티브 2년간 480·600·720만원",
+      "conditions": "만 15~34세 청년을 정규직 채용해 6개월 이상 고용 유지한 5인 이상 우선지원대상기업 · 청년 본인 신청 불가, 회사 참여 여부 문의",
+      "source_url": "https://www.work24.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "고용노동부·고용24"
+    },
+    {
+      "id": "youth-naeil-chaeum",
+      "title": "청년내일채움공제",
+      "category": "자산형성",
+      "region": "전국",
+      "summary": "중소기업 청년 재직자의 2년 만기 공제. 신규 지원은 중단됐습니다.",
+      "deadline_or_schedule": "2024년부터 신규 지원 중단 · 기존 가입자만 정부지원금 신청 가능",
+      "benefit_or_price": "2년간 청년 400만원+기업 400만원+정부 400만원 적립 → 2년 이상 근속 시 1,200만원",
+      "conditions": "건설업·제조업 5인 이상 50인 미만 중소기업 정규직 청년 등(기존 가입자)",
+      "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyInfoMain",
+      "verified_at": "2026-12-22",
+      "host": "고용노동부·온통청년"
+    },
+    {
+      "id": "minimum-wage-2027",
+      "title": "2027년 최저임금",
+      "category": "노동",
+      "region": "전국",
+      "summary": "2027년 1월 1일부터 적용되는 시간급 최저임금.",
+      "deadline_or_schedule": "2027-01-01 적용 · 2026년은 시급 10,320원",
+      "benefit_or_price": "시급 10,700원 · 월 2,236,300원(주 40시간, 월 209시간 기준)",
+      "conditions": "모든 사업장",
+      "source_url": "https://www.moel.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "고용노동부 고시(2026-08-05)"
+    },
+    {
+      "id": "unemployment-benefit-2026",
+      "title": "실업급여(구직급여) 상한",
+      "category": "노동",
+      "region": "전국",
+      "summary": "2026년 이직자에게 적용되는 구직급여 1일 상한액.",
+      "deadline_or_schedule": "이직 전 18개월 중 피보험 단위기간 180일 이상",
+      "benefit_or_price": "1일 상한 68,100원(2026년 이직자)",
+      "conditions": "비자발적 이직 등 수급 요건 충족 · 고용24 신청",
+      "source_url": "https://www.work24.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "고용노동부"
+    }
+  ],
+  "item_count": 13
+}

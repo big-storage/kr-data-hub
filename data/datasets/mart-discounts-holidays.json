@@ -1,0 +1,294 @@
+{
+  "dataset": "mart-discounts-holidays",
+  "title": "코스트코·대형마트 할인 & 점포별 의무휴업일 DB",
+  "short_title": "마트 할인·휴무일",
+  "description": "코스트코 12월·1월 의무휴업일과 지점별 영업시간, 이마트·홈플러스 12월·1월 휴무일, 코스트코 12월 넷째 주(12/21~12/27) 할인 상품을 공개 자료로 정리했습니다.",
+  "updated_at": "2026-12-22T18:40:00+09:00",
+  "schema_version": "1.0",
+  "keywords": [
+    "코스트코",
+    "이마트",
+    "홈플러스",
+    "의무휴업일",
+    "휴무일",
+    "할인",
+    "상봉점"
+  ],
+  "sources": [
+    {
+      "name": "코스트코 코리아 매장 찾기(영업시간·휴무일)",
+      "url": "https://www.costco.co.kr/store-finder"
+    },
+    {
+      "name": "이마트 휴무일 2027년 1월(emart.kinfo.co.kr, 공식 점포 안내 기준)",
+      "url": "https://emart.kinfo.co.kr/2027-01/"
+    },
+    {
+      "name": "12월 대형마트 휴무일 총정리(kinfo.co.kr)",
+      "url": "https://kinfo.co.kr/entry/12%EC%9B%94-%EB%8C%80%ED%98%95%EB%A7%88%ED%8A%B8-%ED%9C%B4%EB%AC%B4%EC%9D%BC"
+    },
+    {
+      "name": "홈플러스 12월 휴무일·영업시간(ismartopen.com)",
+      "url": "https://ismartopen.com/homeplus"
+    },
+    {
+      "name": "이마트 휴무일 12월·1월(routinelab.net)",
+      "url": "https://routinelab.net/emart-closing-days-december-january-new-year/"
+    },
+    {
+      "name": "코스트코 12월 넷째 주 할인상품(코코메이트)",
+      "url": "https://web.coco-mate.com/deals/weekly"
+    },
+    {
+      "name": "코스트코 12월 넷째 주 할인상품(딩컴딜, 2026-12-21 스냅샷)",
+      "url": "https://deal.dingcom.cc/weekly/2026-12-21"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "12월 25일 크리스마스에 코스트코·이마트·홈플러스는 문을 여나요?",
+      "a": "코스트코 공식 휴무일은 1월 1일, 설날, 추석 당일뿐이라 12월 25일 크리스마스는 정상 영업합니다. 이마트는 12월 25일 충주점 1곳만 휴무이며(12월 휴무일 표 기준), 홈플러스는 12월 25일 휴무 지점이 없습니다. 다만 지점 사정으로 바뀔 수 있으니 방문 전 점포 안내를 확인하세요."
+    },
+    {
+      "q": "코스트코 상봉점은 언제 쉬나요?",
+      "a": "상봉점(서울 중랑구 망우로 336)은 매월 둘째·넷째 일요일이 의무휴무일이라 2026년 12월 27일(일)과 2027년 1월 10일·24일(일)에 쉽니다. 영업시간은 10:00~22:00입니다."
+    },
+    {
+      "q": "1월 1일 신정에 마트는 문을 닫나요?",
+      "a": "코스트코는 1월 1일 전 지점이 쉽니다(전일인 12월 31일은 오후 7시 마감). 이마트는 2026-12-13 기준 1월 휴점일이 올라온 109개 점포 가운데 1월 1일을 휴점일로 잡은 곳이 없었고, 홈플러스도 1월 휴무 예정일 목록에 1월 1일이 없습니다. 단, 지점별 공지로 달라질 수 있어 방문 전 확인이 필요합니다."
+    },
+    {
+      "q": "대형마트 의무휴업일은 왜 지점마다 다른가요?",
+      "a": "유통산업발전법 제12조의2에 따라 시장·군수·구청장이 매월 이틀을 의무휴업일로 지정하고 세부 날짜는 지방자치단체 조례로 정하기 때문입니다. 그래서 같은 이마트·코스트코라도 일요일, 수요일, 월요일 휴무가 섞여 있습니다."
+    }
+  ],
+  "items": [
+    {
+      "id": "costco-2026-12-holidays",
+      "title": "코스트코 2026년 12월 남은 의무휴업일",
+      "category": "의무휴업일",
+      "region": "전국",
+      "summary": "코스트코 코리아 공식 '매장 휴무일 안내' 2026년 12월 표 기준 남은 휴무일.",
+      "deadline_or_schedule": "12/23(수) · 12/27(일) · 12/28(월)",
+      "benefit_or_price": "해당 없음(휴무 안내)",
+      "conditions": "12/23 일산점 1곳 · 12/27 일요일 의무휴무 16개 점+울산점=17개 점(고척·공세·광명·김해·대전·부산·상봉·세종·송도·양재·양평·울산·의정부·천안·청라·평택·하남) · 12/28 대구점·대구 혁신도시점",
+      "source_url": "https://www.costco.co.kr/store-finder",
+      "verified_at": "2026-12-22",
+      "host": "코스트코 코리아",
+      "period": "2026-12-22 확인"
+    },
+    {
+      "id": "costco-2027-01-holidays",
+      "title": "코스트코 2027년 1월 의무휴업일(공식 규칙 계산)",
+      "category": "의무휴업일",
+      "region": "전국",
+      "summary": "2026-12-17 기준 1월 공식 표 게시 전이라 각 지점 안내의 휴무 규칙을 2027년 1월 달력에 대입해 계산한 일정.",
+      "deadline_or_schedule": "1/1 · 1/10 · 1/11 · 1/13 · 1/24 · 1/25 · 1/27",
+      "benefit_or_price": "해당 없음(휴무 안내)",
+      "conditions": "1/1 전 지점 · 1/10 일요일 휴무 16개 점 · 1/11 대구 2개 점 · 1/13 일산·울산 · 1/24 17개 점 · 1/25 대구 2개 점 · 1/27 일산. 1월 공식 표가 새로 게시되면 확인 필요",
+      "source_url": "https://www.costco.co.kr/store-finder",
+      "verified_at": "2026-12-22",
+      "host": "코스트코 코리아",
+      "period": "2027-01 예상(규칙 계산)"
+    },
+    {
+      "id": "costco-holiday-rule",
+      "title": "코스트코 지점별 의무휴무 요일 규칙",
+      "category": "의무휴업일",
+      "region": "전국",
+      "summary": "20개 점 가운데 16곳은 둘째·넷째 일요일, 4곳은 다른 요일에 쉬는 구조.",
+      "deadline_or_schedule": "매월 둘째·넷째 지정 요일",
+      "benefit_or_price": "해당 없음(휴무 안내)",
+      "conditions": "일요일 휴무 16곳 · 일산점 둘째·넷째 수요일 · 대구점·대구 혁신도시점 둘째·넷째 월요일 · 울산점 둘째 수요일+넷째 일요일",
+      "source_url": "https://www.costco.co.kr/store-finder",
+      "verified_at": "2026-12-22",
+      "host": "코스트코 코리아"
+    },
+    {
+      "id": "costco-public-holiday",
+      "title": "코스트코 공휴일 휴무·단축영업",
+      "category": "영업시간",
+      "region": "전국",
+      "summary": "모든 지점 안내에 공통으로 적힌 휴무일과 명절 전날 단축영업.",
+      "deadline_or_schedule": "1/1 · 설날 · 추석 당일 휴무 · 전일은 오후 7시까지 영업(2026-12-31 오후 7시 마감)",
+      "benefit_or_price": "해당 없음(영업 안내)",
+      "conditions": "크리스마스(12/25)는 공식 휴무일 목록에 없어 정상 영업",
+      "source_url": "https://www.costco.co.kr/store-finder",
+      "verified_at": "2026-12-22",
+      "host": "코스트코 코리아"
+    },
+    {
+      "id": "costco-store-hours",
+      "title": "코스트코 20개 점 영업시간 비교",
+      "category": "영업시간",
+      "region": "전국",
+      "summary": "공식 매장 찾기 지점별 영업시간을 오픈·마감 시각별로 정리.",
+      "deadline_or_schedule": "오픈 오전 8시~10시 · 마감 오후 9시~10시",
+      "benefit_or_price": "해당 없음(영업 안내)",
+      "conditions": "오전 8시 오픈: 양재(22시 마감)·광명(21시) · 9시: 송도(22시)·대구(21:30) · 9:30: 대구 혁신도시(22시) · 10시 오픈: 나머지 15곳(평택 21시, 공세·천안 21:30, 그 외 22시)",
+      "source_url": "https://www.costco.co.kr/store-finder",
+      "verified_at": "2026-12-22",
+      "host": "코스트코 코리아",
+      "period": "2026-12-17 확인"
+    },
+    {
+      "id": "costco-sangbong",
+      "title": "코스트코 상봉점(서울 중랑구)",
+      "category": "영업시간",
+      "region": "서울 중랑구",
+      "summary": "중랑구 망우로 336에 있는 코스트코 상봉점 영업시간과 12월 휴무일.",
+      "deadline_or_schedule": "영업 10:00~22:00 · 12/27(일) 휴무 · 12월 25일 정상 영업",
+      "benefit_or_price": "해당 없음(영업 안내)",
+      "conditions": "매월 둘째·넷째 일요일 의무휴무 · 주소 서울특별시 중랑구 망우로 336 (상봉동 81)",
+      "source_url": "https://www.costco.co.kr/store-finder",
+      "verified_at": "2026-12-22",
+      "host": "코스트코 코리아 상봉점",
+      "address": "서울특별시 중랑구 망우로 336 (상봉동 81)"
+    },
+    {
+      "id": "costco-customer-center",
+      "title": "코스트코 고객센터",
+      "category": "문의",
+      "region": "전국",
+      "summary": "지점 휴무·영업시간을 전화로 확인할 수 있는 고객센터.",
+      "deadline_or_schedule": "운영 09:00~21:00 · 1/1·설날·추석 휴무",
+      "benefit_or_price": "전화 상담",
+      "conditions": "대표번호 1899-9900",
+      "source_url": "https://www.costco.co.kr/store-finder",
+      "verified_at": "2026-12-22",
+      "host": "코스트코 코리아",
+      "phone": "1899-9900"
+    },
+    {
+      "id": "emart-2026-12-holidays",
+      "title": "이마트 2026년 12월 휴무일",
+      "category": "의무휴업일",
+      "region": "전국",
+      "summary": "이마트 공식 홈페이지 매장 안내 기준 12월 지점별 의무휴업일 요약.",
+      "deadline_or_schedule": "12/23(수) 36곳 · 12/25(금) 1곳 · 12/27(일) 81곳 · 12/28(월) 11곳(12/22 이후 남은 날짜)",
+      "benefit_or_price": "해당 없음(휴무 안내)",
+      "conditions": "12/27(일)은 서울 24개 점(가든5·구로·마포·명일·목동·묵동·미아·수색·수서·신도림·신월·신촌·여의도·역삼·영등포·왕십리·용산·은평·자양·창동·천호·고덕·하월곡·월계) 포함 81곳 · 12/25는 충북 충주점 1곳",
+      "source_url": "https://kinfo.co.kr/entry/12%EC%9B%94-%EB%8C%80%ED%98%95%EB%A7%88%ED%8A%B8-%ED%9C%B4%EB%AC%B4%EC%9D%BC",
+      "verified_at": "2026-12-22",
+      "host": "이마트 점포 안내 기준 정리"
+    },
+    {
+      "id": "emart-2027-01-holidays",
+      "title": "이마트 2027년 1월 휴무일",
+      "category": "의무휴업일",
+      "region": "전국",
+      "summary": "전국 133곳 가운데 지점별 1월 의무휴업일 분포와 서울 26곳 상세.",
+      "deadline_or_schedule": "1/10(일)·1/24(일) 80곳 · 1/13(수)·1/27(수) 37곳 · 1/11(월)·1/25(월) 11곳 · 그 밖의 날 5곳",
+      "benefit_or_price": "해당 없음(휴무 안내)",
+      "conditions": "서울: 묵동·미아·목동·면목권(명일)·천호 등 24곳 1/10·1/24, 양재점·청계천점 1/13·1/27 · 부산·대구 일부 1/11·1/25 · 제주 3곳 1/8·1/23",
+      "source_url": "https://emart.kinfo.co.kr/2027-01/",
+      "verified_at": "2026-12-22",
+      "host": "이마트 공식 점포 안내 기준(2026-12-22 03:00 갱신)"
+    },
+    {
+      "id": "emart-newyear",
+      "title": "이마트 2027년 1월 1일 영업 여부",
+      "category": "영업시간",
+      "region": "전국",
+      "summary": "이마트 1월 휴점일 목록에서 1월 1일이 휴점일로 잡혀 있는지 확인한 결과.",
+      "deadline_or_schedule": "2027-01-01(금) · 2026-12-13 기준 1월 목록 109개 점포",
+      "benefit_or_price": "해당 없음(영업 안내)",
+      "conditions": "1월 1일을 휴점일로 올린 이마트 점포 없음(노브랜드 1개 점포만 해당) · 1월 휴점일이 아직 안 올라온 18개 점포는 별도 확인 필요",
+      "source_url": "https://routinelab.net/emart-closing-days-december-january-new-year/",
+      "verified_at": "2026-12-22",
+      "host": "이마트 홈페이지 점포찾기 확인 정리"
+    },
+    {
+      "id": "homeplus-2026-12-holidays",
+      "title": "홈플러스 2026년 12월 휴무일",
+      "category": "의무휴업일",
+      "region": "전국",
+      "summary": "홈플러스 전국 100개 지점 12월 휴무일 요약.",
+      "deadline_or_schedule": "12/23(수) 17곳 · 12/26(토) 1곳 · 12/27(일) 40곳 · 12/28(월) 9곳(12/22 이후 남은 날짜)",
+      "benefit_or_price": "해당 없음(휴무 안내)",
+      "conditions": "12/27(일) 40곳에 서울 강동·강서·금천·방학·서울상봉·신도림·영등포·월곡·월드컵·합정점 포함 · 12/25(금) 휴무 지점 없음",
+      "source_url": "https://kinfo.co.kr/entry/12%EC%9B%94-%EB%8C%80%ED%98%95%EB%A7%88%ED%8A%B8-%ED%9C%B4%EB%AC%B4%EC%9D%BC",
+      "verified_at": "2026-12-22",
+      "host": "홈플러스 점포 안내 기준 정리"
+    },
+    {
+      "id": "homeplus-2027-01-holidays",
+      "title": "홈플러스 2027년 1월 휴무 예정일",
+      "category": "의무휴업일",
+      "region": "전국",
+      "summary": "홈플러스 표준 영업시간과 1월 휴무 유형별 일정.",
+      "deadline_or_schedule": "일요일 1/10·1/24(77개점) · 수요일 1/13·1/27 · 월요일 1/11·1/25(평일 휴무 27개점)",
+      "benefit_or_price": "해당 없음(휴무 안내)",
+      "conditions": "표준 영업시간 10:00~24:00, 일부 22시 마감 · 평일 휴무 지점은 매주 일요일 정상 영업",
+      "source_url": "https://ismartopen.com/homeplus",
+      "verified_at": "2026-12-22",
+      "host": "각 마트 공식 점포찾기·지자체 기준(2026-12-22 확인)"
+    },
+    {
+      "id": "homeplus-sangbong",
+      "title": "홈플러스 서울상봉점 휴무일",
+      "category": "의무휴업일",
+      "region": "서울 중랑구",
+      "summary": "중랑구 상봉 일대 홈플러스 서울상봉점의 12월·1월 휴무일.",
+      "deadline_or_schedule": "12/27(일) 휴무 · 2027년 1월 10·24일(일) 휴무",
+      "benefit_or_price": "해당 없음(휴무 안내)",
+      "conditions": "둘째·넷째 일요일 휴무 지점에 포함(12/13, 12/27) · 12월 25일 정상 영업",
+      "source_url": "https://kinfo.co.kr/entry/12%EC%9B%94-%EB%8C%80%ED%98%95%EB%A7%88%ED%8A%B8-%ED%9C%B4%EB%AC%B4%EC%9D%BC",
+      "verified_at": "2026-12-22",
+      "host": "홈플러스 점포 안내 기준 정리"
+    },
+    {
+      "id": "costco-deals-2026-12-w4",
+      "title": "코스트코 12월 넷째 주 매장 할인(12/21~12/27)",
+      "category": "할인",
+      "region": "전국",
+      "summary": "코스트코 매장 정기 할인 상품 가운데 상봉점 등 다수 지점에서 확인된 대표 상품.",
+      "deadline_or_schedule": "2026-12-21~2026-12-27(상품별 종료일 다름)",
+      "benefit_or_price": "부라타 치즈 100g×4 14,490원(정가 18,990) · 커클랜드 자숙새우 50~70 908g 23,990원(정가 25,990) · 모짜렐라 스내킹치즈 680g 14,790원(17,790) · 생새우 11~15 680g 22,990원(25,990) · 브리오슈 트리 260g 6,990원(11,990) · EMMI 이탈리안 티라미수 85g×6 14,990원(18,790)",
+      "conditions": "상봉점 확인 품목: 부라타 치즈·자숙새우 50~70·모짜렐라 스내킹치즈·EMMI 티라미수 · 지점별 재고 차이 가능, 구매 전 매장 가격표 확인",
+      "source_url": "https://web.coco-mate.com/deals/weekly",
+      "verified_at": "2026-12-22",
+      "host": "코코메이트(코스트코 매장 할인 집계)"
+    },
+    {
+      "id": "costco-deals-sangbong-meat",
+      "title": "코스트코 12월 넷째 주 상봉점 식품 할인(육류·해산물)",
+      "category": "할인",
+      "region": "서울 중랑구",
+      "summary": "상봉점에서 확인된 육류·해산물 할인 품목.",
+      "deadline_or_schedule": "2026-12-21~2026-12-27(상품별 종료일 다름)",
+      "benefit_or_price": "하림 동물복지 닭 안심 1.8kg 14,490원(정가 17,990) · 과메기 1PACK 22,390원(정가 27,990) · 어리굴젓 1kg 15,990원(정가 19,990) · 포크립 100g당 2,599원(-5,000원/pack)",
+      "conditions": "상봉점 확인 품목 기준 · 매장 재고에 따라 품절 가능",
+      "source_url": "https://web.coco-mate.com/deals/weekly",
+      "verified_at": "2026-12-22",
+      "host": "코코메이트(코스트코 매장 할인 집계)"
+    },
+    {
+      "id": "costco-online-deals",
+      "title": "코스트코 온라인몰 할인(12/21 스냅샷)",
+      "category": "할인",
+      "region": "전국",
+      "summary": "코스트코 온라인몰에서 12/21(월) 수집된 할인 상품 수와 대표 최저가 갱신 품목.",
+      "deadline_or_schedule": "2026-12-21 수집 스냅샷 · 온라인몰 할인은 매장과 기간·품목이 다름",
+      "benefit_or_price": "진행 중 할인 1,315개 · 할인율 중앙값 18% · 최저가 갱신 예: 킹스다운 센세이션 블루 유로탑 매트리스 라지킹 1,629,000원(-310,000원), 소자그 메시나 1220 가제보 1,999,000원(-300,000원)",
+      "conditions": "12/21 수집 데이터 스냅샷이라 이후 가격은 달라질 수 있음",
+      "source_url": "https://deal.dingcom.cc/weekly/2026-12-21",
+      "verified_at": "2026-12-22",
+      "host": "딩컴딜(코스트코 온라인몰 집계)"
+    },
+    {
+      "id": "retail-law-closing",
+      "title": "대형마트 의무휴업일 제도(유통산업발전법)",
+      "category": "제도",
+      "region": "전국",
+      "summary": "대형마트·준대규모점포 의무휴업일의 법적 근거.",
+      "deadline_or_schedule": "매월 이틀 지정 · 유통산업발전법 제12조의2(2026-03-10 시행 조문 기준)",
+      "benefit_or_price": "해당 없음(제도 안내)",
+      "conditions": "특별자치시장·시장·군수·구청장이 지정하고 세부 사항은 지자체 조례로 정함 · 영업시간 제한(0~10시) 가능",
+      "source_url": "https://www.law.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "국가법령정보센터"
+    }
+  ],
+  "item_count": 17
+}

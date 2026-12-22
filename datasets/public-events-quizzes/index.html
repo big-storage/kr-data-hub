@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>공공기관·지자체 무료 이벤트·퀴즈 마감 피드 — 한국 로컬 데이터 허브</title>
+<meta name="description" content="공공기관·지자체·지역방송이 진행 중인 퀴즈·설문·투표·댓글 이벤트의 마감일, 경품, 참여 조건과 확인된 정답을 정리한 피드입니다. 개인정보는 담지 않습니다.">
+<link rel="canonical" href="https://big-storage.github.io/kr-data-hub/datasets/public-events-quizzes/">
+<meta property="og:title" content="공공기관·지자체 무료 이벤트·퀴즈 마감 피드 — 한국 로컬 데이터 허브">
+<meta property="og:description" content="공공기관·지자체·지역방송이 진행 중인 퀴즈·설문·투표·댓글 이벤트의 마감일, 경품, 참여 조건과 확인된 정답을 정리한 피드입니다. 개인정보는 담지 않습니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://big-storage.github.io/kr-data-hub/datasets/public-events-quizzes/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<style>
+:root{--bg:#f6f7f9;--panel:#ffffff;--ink:#14181f;--sub:#55606f;--line:#dde2e8;--accent:#1558d6;--accent-soft:#e8f0fe;--chip:#eef1f5;--ok:#0b7a4b;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+@media (prefers-color-scheme: dark){:root{--bg:#0f1216;--panel:#171c22;--ink:#e8edf3;--sub:#9aa6b5;--line:#2a323c;--accent:#7fb0ff;--accent-soft:#1c2a42;--chip:#232b35;--ok:#5fd39b;}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",Segoe UI,Roboto,sans-serif;line-height:1.55;font-size:15px;-webkit-text-size-adjust:100%}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+header.top{background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;flex-wrap:wrap}
+.brand{font-weight:700;color:var(--ink);font-size:16px;letter-spacing:-.01em}
+.brand small{color:var(--sub);font-weight:500;margin-left:6px;font-size:12px}
+nav.top a{color:var(--sub);margin-left:14px;font-size:13px;white-space:nowrap}
+nav.top a:hover{color:var(--accent)}
+main{padding:26px 0 60px}
+h1{font-size:28px;line-height:1.25;letter-spacing:-.02em;margin:0 0 8px}
+h2{font-size:19px;letter-spacing:-.01em;margin:34px 0 12px}
+h3{font-size:15px;margin:0 0 4px;letter-spacing:-.01em}
+.lede{color:var(--sub);margin:0 0 18px;max-width:820px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chip{display:inline-block;background:var(--chip);color:var(--sub);border-radius:999px;padding:3px 10px;font-size:12px;white-space:nowrap}
+.chip.ok{color:var(--ok)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card:hover{border-color:var(--accent)}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.card h2{margin:0;font-size:17px}
+.card h2 a{color:var(--ink)}
+.card p{margin:0;color:var(--sub);font-size:13.5px}
+.card .links{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;margin-top:auto;padding-top:6px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-width:120px;flex:1 1 120px}
+.stat b{display:block;font-size:22px;letter-spacing:-.02em}
+.stat span{color:var(--sub);font-size:12px}
+code,pre{font-family:var(--mono);font-size:12.5px}
+pre{background:#0d1117;color:#e6edf3;border-radius:10px;padding:14px 16px;overflow:auto;line-height:1.5;border:1px solid #222b36}
+:root:not(.dark) pre{background:#121821}
+code{background:var(--chip);padding:1px 5px;border-radius:4px}
+pre code{background:none;padding:0}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 10px}
+.toolbar input[type=search]{flex:1 1 240px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar select{padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar .count{color:var(--sub);font-size:12.5px;white-space:nowrap}
+.table-wrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{background:var(--chip);color:var(--sub);font-size:12px;font-weight:600;white-space:nowrap;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td.title{min-width:220px}
+td.title a{font-weight:600}
+td .sub{display:block;color:var(--sub);font-size:12.5px;margin-top:3px}
+td .lab{display:none}
+.badge{display:inline-block;font-size:11.5px;background:var(--chip);color:var(--sub);padding:1px 7px;border-radius:999px;margin-right:4px;white-space:nowrap}
+.answer{display:block;margin-top:5px;color:var(--ok);font-size:12.5px}
+.empty{padding:22px;text-align:center;color:var(--sub)}
+details.faq{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:8px 0}
+details.faq summary{cursor:pointer;font-weight:600}
+details.faq p{margin:8px 0 0;color:var(--sub)}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--sub);font-size:12.5px;background:var(--panel)}
+ul.sources{padding-left:18px;margin:6px 0}
+ul.sources li{margin:3px 0;font-size:13px}
+@media (max-width:760px){
+  h1{font-size:23px}
+  body{font-size:14.5px}
+  table,thead,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  .table-wrap{border:0;background:transparent;overflow:visible}
+  tr{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:6px 2px}
+  td{border:0;padding:6px 14px;display:grid;grid-template-columns:72px 1fr;gap:8px}
+  td.title{min-width:0;border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:4px;display:block}
+  td.title .lab{display:none}
+  td .lab{display:block;color:var(--sub);font-size:11.5px;padding-top:2px}
+  td > .v{min-width:0;overflow-wrap:anywhere}
+  td:empty{display:none}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "공공기관·지자체 무료 이벤트·퀴즈 마감 피드", "description": "공공기관·지자체·지역방송이 진행 중인 퀴즈·설문·투표·댓글 이벤트의 마감일, 경품, 참여 조건과 확인된 정답을 정리한 피드입니다. 개인정보는 담지 않습니다.", "url": "https://big-storage.github.io/kr-data-hub/datasets/public-events-quizzes/", "identifier": "public-events-quizzes", "version": "1.0", "dateModified": "2026-12-22T18:40:00+09:00", "inLanguage": "ko", "isAccessibleForFree": true, "creator": {"@type": "Organization", "name": "한국 로컬 데이터 허브", "url": "https://big-storage.github.io/kr-data-hub/"}, "keywords": ["공공기관 퀴즈", "설문", "투표", "이벤트", "경품", "마감"], "license": "https://big-storage.github.io/kr-data-hub/datasets/public-events-quizzes/#이용-안내", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://big-storage.github.io/kr-data-hub/api/v1/public-events-quizzes.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://big-storage.github.io/kr-data-hub/data/public-events-quizzes.csv"}], "variableMeasured": ["id", "title", "category", "region", "summary", "deadline_or_schedule", "benefit_or_price", "conditions", "source_url", "verified_at"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebAPI", "name": "공공기관·지자체 무료 이벤트·퀴즈 마감 피드 JSON API", "description": "공공기관·지자체·지역방송이 진행 중인 퀴즈·설문·투표·댓글 이벤트의 마감일, 경품, 참여 조건과 확인된 정답을 정리한 피드입니다. 개인정보는 담지 않습니다.", "url": "https://big-storage.github.io/kr-data-hub/api/v1/public-events-quizzes.json", "documentation": "https://big-storage.github.io/kr-data-hub/datasets/public-events-quizzes/", "termsOfService": "https://big-storage.github.io/kr-data-hub/llms.txt", "provider": {"@type": "Organization", "name": "한국 로컬 데이터 허브", "url": "https://big-storage.github.io/kr-data-hub/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "지금 참여할 수 있는 공공기관 이벤트는 어떻게 고르나요?", "acceptedAnswer": {"@type": "Answer", "text": "마감일이 가까운 항목부터 보되, 로그인·본인인증이 필요 없는 항목은 '로그인 불필요'로 표시했습니다. 네이버폼·국민신문고·카카오 채널은 로그인이나 본인인증이 필요할 수 있습니다."}}, {"@type": "Question", "name": "퀴즈 정답은 어떻게 확인했나요?", "acceptedAnswer": {"@type": "Answer", "text": "각 기관의 문제 원문·해설 페이지·공지 글을 대조해 확인한 정답만 answer 필드에 넣었습니다. 확인하지 못한 문제는 정답을 비우고 '확인 불가'로 두었습니다."}}, {"@type": "Question", "name": "마감된 이벤트가 계속 보이나요?", "acceptedAnswer": {"@type": "Answer", "text": "매일 오전 5시 30분 갱신 때 지난 마감 항목은 피드에서 빠지고, 이전 상태는 /api/v1/history/YYYY-MM-DD/ 스냅샷에 남습니다."}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../index.html">한국 로컬 데이터 허브 <small>KR Data Hub</small></a>
+  <nav class="top">
+    <a href="../../index.html#datasets">데이터셋</a>
+    <a href="../../api/v1/manifest.json">manifest.json</a>
+    <a href="../../llms.txt">llms.txt</a>
+    <a href="../../openapi.json">openapi.json</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+<p style="margin:0 0 6px"><a href="../../index.html">← 전체 데이터셋</a></p>
+<h1>공공기관·지자체 무료 이벤트·퀴즈 마감 피드</h1>
+<p class="lede">공공기관·지자체·지역방송이 진행 중인 퀴즈·설문·투표·댓글 이벤트의 마감일, 경품, 참여 조건과 확인된 정답을 정리한 피드입니다. 개인정보는 담지 않습니다.</p>
+<div class="meta-row">
+  <span class="chip">총 28건</span>
+  <span class="chip">갱신 2026-12-22T18:40:00+09:00</span>
+  <span class="chip">schema v1.0</span>
+  <span class="chip">확인일 기준 · 공개 출처만</span>
+</div>
+<div class="panel">
+  <h3>바로 받기</h3>
+  <p style="margin:4px 0 10px;color:var(--sub);font-size:13.5px">
+    JSON API <a href="../../api/v1/public-events-quizzes.json">/api/v1/public-events-quizzes.json</a> ·
+    CSV <a href="../../data/public-events-quizzes.csv">/data/public-events-quizzes.csv</a> ·
+    날짜별 스냅샷 <code>/api/v1/history/YYYY-MM-DD/public-events-quizzes.json</code> ·
+    전체 목록 <a href="../../api/v1/manifest.json">/api/v1/manifest.json</a>
+  </p>
+  <pre><code>curl -s https://big-storage.github.io/kr-data-hub/api/v1/public-events-quizzes.json | python3 -m json.tool | head -40</code></pre>
+</div>
+<h2 id="items">항목 28건</h2>
+<div class="toolbar">
+  <input type="search" id="q" placeholder="제목·지역·요약·조건 검색" aria-label="검색">
+  <select id="fCat" aria-label="분류 필터"><option value="">전체 분류</option><option value="설문">설문</option><option value="이벤트">이벤트</option><option value="퀴즈">퀴즈</option><option value="투표">투표</option></select>
+  <select id="fReg" aria-label="지역 필터"><option value="">전체 지역</option><option value="경기 광명">경기 광명</option><option value="경기 평택">경기 평택</option><option value="경기 화성">경기 화성</option><option value="경남">경남</option><option value="광주">광주</option><option value="광주 광산구">광주 광산구</option><option value="대구">대구</option><option value="부산">부산</option><option value="부산·경남">부산·경남</option><option value="서울">서울</option><option value="서울 강서">서울 강서</option><option value="전국">전국</option><option value="충남 계룡">충남 계룡</option></select>
+  <span class="count" id="cnt">총 28건</span>
+</div>
+<div class="table-wrap">
+<table id="tbl">
+<thead><tr><th>항목</th><th>요약</th><th>기간·일정</th><th>혜택·가격</th><th>조건</th><th>확인일</th></tr></thead>
+<tbody>
+<tr data-q="한국전력공사 「전력을 다해 맞혀라! 전력퀴즈 2차」 퀴즈 전국 한국전력공사가 진행하는 3문항 객관식 전력 퀴즈. kepcoquiz.kr에서 3문항 객관식 → 개인정보 동의 → 휴대전화번호 · 1인 1회 · 로그인 불필요" data-cat="퀴즈" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://kepcoquiz.kr/" rel="nofollow noopener" target="_blank">한국전력공사 「전력을 다해 맞혀라! 전력퀴즈 2차」</a><span class="sub"><span class="badge">퀴즈</span><span class="badge">전국</span></span><span class="sub">한국전력공사</span><span class="answer">정답·핵심: ① Q1 ② 11년 · Q2 ① 약 9분 · Q3 ③ 혁신상 5관왕</span></td><td><span class="lab">요약</span><div class="v">한국전력공사가 진행하는 3문항 객관식 전력 퀴즈.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-01~2026-12-31 23:59 · 발표 2027-01-07 개별 문자</div></td><td><span class="lab">혜택·가격</span><div class="v">투썸플레이스 아메리카노 기프티콘 100명</div></td><td><span class="lab">조건</span><div class="v">kepcoquiz.kr에서 3문항 객관식 → 개인정보 동의 → 휴대전화번호 · 1인 1회 · 로그인 불필요</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="국립한글박물관 《한박웃음》 12월호 ① 소식지 읽고 정답 맞히기 퀴즈 서울 《한박웃음》 2026년 12월호 기사를 읽고 30초 안에 글자판에서 정답을 찾는 행사. 30초 게임 성공 후 구글폼 응모 · 실패해도 재도전 가능 · 로그인 불필요" data-cat="퀴즈" data-reg="서울"><td class="title"><span class="lab">항목</span><a href="https://www.hangeul.go.kr/webzine/202612/sub3_1.html" rel="nofollow noopener" target="_blank">국립한글박물관 《한박웃음》 12월호 ① 소식지 읽고 정답 맞히기</a><span class="sub"><span class="badge">퀴즈</span><span class="badge">서울</span></span><span class="sub">국립한글박물관</span><span class="sub">신청/참여: <a href="https://forms.gle/dsXzNS5kdazQ4SbJ7" rel="nofollow noopener" target="_blank">https://forms.gle/dsXzNS5kdazQ4SbJ7</a></span><span class="answer">정답·핵심: 세벌식 / 공안과 / 컴퓨터</span></td><td><span class="lab">요약</span><div class="v">《한박웃음》 2026년 12월호 기사를 읽고 30초 안에 글자판에서 정답을 찾는 행사.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-04~2026-12-31</div></td><td><span class="lab">혜택·가격</span><div class="v">네이버페이 포인트 5,000원권 20명</div></td><td><span class="lab">조건</span><div class="v">30초 게임 성공 후 구글폼 응모 · 실패해도 재도전 가능 · 로그인 불필요</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="국립한글박물관 《한박웃음》 12월호 ② 뒤집어라, 이달의 장면 퀴즈 서울 60초 안에 4×4 카드 16장(8쌍)을 짝맞추는 행사. 60초 카드 짝맞추기 성공 후 구글폼 응모 · 로그인 불필요" data-cat="퀴즈" data-reg="서울"><td class="title"><span class="lab">항목</span><a href="https://www.hangeul.go.kr/webzine/202612/sub3_2.html" rel="nofollow noopener" target="_blank">국립한글박물관 《한박웃음》 12월호 ② 뒤집어라, 이달의 장면</a><span class="sub"><span class="badge">퀴즈</span><span class="badge">서울</span></span><span class="sub">국립한글박물관</span><span class="sub">신청/참여: <a href="https://forms.gle/oh439xrLYqgJxYjX8" rel="nofollow noopener" target="_blank">https://forms.gle/oh439xrLYqgJxYjX8</a></span></td><td><span class="lab">요약</span><div class="v">60초 안에 4×4 카드 16장(8쌍)을 짝맞추는 행사.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-04~2026-12-31</div></td><td><span class="lab">혜택·가격</span><div class="v">메가MGC커피 모바일 금액권 3,000원권 20명</div></td><td><span class="lab">조건</span><div class="v">60초 카드 짝맞추기 성공 후 구글폼 응모 · 로그인 불필요</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="한국수목원정원관리원 「한수정 사보 2026 가을·겨울호 만족도 조사」 설문 전국 사보 《녹녹, 자연을 두드리다》 vol.07 열람 후 응답하는 약 5분 설문. 누구나 · 구글폼 로그인 불필요 · 약 5분" data-cat="설문" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform" rel="nofollow noopener" target="_blank">한국수목원정원관리원 「한수정 사보 2026 가을·겨울호 만족도 조사」</a><span class="sub"><span class="badge">설문</span><span class="badge">전국</span></span><span class="sub">한국수목원정원관리원</span></td><td><span class="lab">요약</span><div class="v">사보 《녹녹, 자연을 두드리다》 Vol.07 열람 후 응답하는 약 5분 설문.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-15~2027-01-08 · 발표 2027-01-15 개별 연락</div></td><td><span class="lab">혜택·가격</span><div class="v">투썸플레이스 아메리카노 기프티콘 20명</div></td><td><span class="lab">조건</span><div class="v">누구나 · 구글폼 로그인 불필요 · 약 5분</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="채널j 「〈일본여행 다이어리〉 신규 에피소드 방영 기념 이벤트」 이벤트 전국 여행 취향 테스트 후 결과를 확인하고 응모하는 구글폼 이벤트. 구글폼 여행 취향 테스트 → 이름·연락처·주소 입력 · 로그인 불필요" data-cat="이벤트" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://forms.gle/7z6oGNYLKXnraKER7" rel="nofollow noopener" target="_blank">채널J 「〈일본여행 다이어리〉 신규 에피소드 방영 기념 이벤트」</a><span class="sub"><span class="badge">이벤트</span><span class="badge">전국</span></span><span class="sub">채널J</span></td><td><span class="lab">요약</span><div class="v">여행 취향 테스트 후 결과를 확인하고 응모하는 구글폼 이벤트.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-21~2027-01-03 · 발표 2027-01-07</div></td><td><span class="lab">혜택·가격</span><div class="v">출연자 친필 사인 포함 스페셜 기프트 5명</div></td><td><span class="lab">조건</span><div class="v">구글폼 여행 취향 테스트 → 이름·연락처·주소 입력 · 로그인 불필요</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="한국철도공사 「2026년 한국철도 베스트 서비스 국민투표」 투표 전국 2026년 베스트 서비스 10개 가운데 정확히 3개를 고르는 국민투표. 네이버폼 · 10개 중 정확히 3개 선택 · 약 2분 · 로그인 불필요" data-cat="투표" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://form.naver.com/response/1sMoU0ZbSt3" rel="nofollow noopener" target="_blank">한국철도공사 「2026년 한국철도 베스트 서비스 국민투표」</a><span class="sub"><span class="badge">투표</span><span class="badge">전국</span></span><span class="sub">한국철도공사</span><span class="answer">정답·핵심: 3개 선택 예: ② 코레일+ 통합앱 출시 · ⑤ 오구입 승차권 10분 이내 위약금 없이 환불 · ⑧ 수도권 전철 15분 이내 재승차 기본 운임 면제</span></td><td><span class="lab">요약</span><div class="v">2026년 베스트 서비스 10개 가운데 정확히 3개를 고르는 국민투표.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-17~2026-12-31 14:00 · 발표 2027-01-08</div></td><td><span class="lab">혜택·가격</span><div class="v">아메리카노 1잔 500명 추첨</div></td><td><span class="lab">조건</span><div class="v">네이버폼 · 10개 중 정확히 3개 선택 · 약 2분 · 로그인 불필요</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="서울특별시의회 웹진 &lt;서울의회&gt; vol.290 낱말퀴즈 퀴즈 서울 웹진 기사 힌트를 보고 가로·세로 낱말을 채우는 퀴즈. 웹진 이벤트 페이지에서 정답 입력 · 중복 당첨 불가 · 마케팅 동의 없음" data-cat="퀴즈" data-reg="서울"><td class="title"><span class="lab">항목</span><a href="https://webzine.smc.seoul.kr/2026/12/event.html" rel="nofollow noopener" target="_blank">서울특별시의회 웹진 &lt;서울의회&gt; vol.290 낱말퀴즈</a><span class="sub"><span class="badge">퀴즈</span><span class="badge">서울</span></span><span class="sub">서울특별시의회</span><span class="answer">정답·핵심: 가로 ① 시민 ② 상생 협력 ③ 책임 의정 / 세로 ① 알파쉽 ② 기초의원 ③ 도시경쟁력</span></td><td><span class="lab">요약</span><div class="v">웹진 기사 힌트를 보고 가로·세로 낱말을 채우는 퀴즈.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-11-30~2026-12-30 · 발표 &lt;서울의회&gt; 2027년 1월호</div></td><td><span class="lab">혜택·가격</span><div class="v">투썸플레이스 떠먹는 아박+아메리카노 10명</div></td><td><span class="lab">조건</span><div class="v">웹진 이벤트 페이지에서 정답 입력 · 중복 당첨 불가 · 마케팅 동의 없음</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="화성특례시 「2026 화성시 유튜브 채널 운영 만족도 조사」 설문 경기 화성 화성시 공식 유튜브 채널 이용자 만족도 조사. 구글폼 설문 · 마케팅 동의 항목 없음" data-cat="설문" data-reg="경기 화성"><td class="title"><span class="lab">항목</span><a href="https://forms.gle/97qz8w3H4MkKfDMm7" rel="nofollow noopener" target="_blank">화성특례시 「2026 화성시 유튜브 채널 운영 만족도 조사」</a><span class="sub"><span class="badge">설문</span><span class="badge">경기 화성</span></span><span class="sub">화성특례시</span></td><td><span class="lab">요약</span><div class="v">화성시 공식 유튜브 채널 이용자 만족도 조사.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-15~2026-12-23 · 발표 2026-12-25</div></td><td><span class="lab">혜택·가격</span><div class="v">투썸플레이스 아이스 아메리카노 기프티콘 50명</div></td><td><span class="lab">조건</span><div class="v">구글폼 설문 · 마케팅 동의 항목 없음</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="한국청소년활동진흥원 청소년 글로벌 역량강화 사업 수요조사 설문 전국 청소년 글로벌 역량강화 사업의 인지도와 수요를 묻는 네이버폼 설문(8단계 24문항). 일반 국민 누구나 · 1인 1회 · 경품 희망자만 휴대전화 수집·이용 동의(선택)" data-cat="설문" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://form.naver.com/response/FolmPOA1eyh" rel="nofollow noopener" target="_blank">한국청소년활동진흥원 청소년 글로벌 역량강화 사업 수요조사</a><span class="sub"><span class="badge">설문</span><span class="badge">전국</span></span><span class="sub">한국청소년활동진흥원</span></td><td><span class="lab">요약</span><div class="v">청소년 글로벌 역량강화 사업의 인지도와 수요를 묻는 네이버폼 설문(8단계 24문항).</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-17 13:52~2026-12-23 23:59</div></td><td><span class="lab">혜택·가격</span><div class="v">편의점 모바일 기프티콘 5,000원권 100명 추첨</div></td><td><span class="lab">조건</span><div class="v">일반 국민 누구나 · 1인 1회 · 경품 희망자만 휴대전화 수집·이용 동의(선택)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="계룡시 「2027 계룡내컷 2차 시민투표」 투표 충남 계룡 13개 작품 가운데 1개를 고르는 시민투표. 네이버폼 투표(13개 작품 중 선택)" data-cat="투표" data-reg="충남 계룡"><td class="title"><span class="lab">항목</span><a href="https://blog.naver.com/gyeryongcity1/224525091339" rel="nofollow noopener" target="_blank">계룡시 「2027 계룡내컷 2차 시민투표」</a><span class="sub"><span class="badge">투표</span><span class="badge">충남 계룡</span></span><span class="sub">계룡시</span></td><td><span class="lab">요약</span><div class="v">13개 작품 가운데 1개를 고르는 시민투표.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-23 마감</div></td><td><span class="lab">혜택·가격</span><div class="v">1만 원 상당 기프티콘 10명</div></td><td><span class="lab">조건</span><div class="v">네이버폼 투표(13개 작품 중 선택)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="한국철도공사 「공공데이터 만족도 조사」 설문 전국 한국철도공사 공공데이터 이용 만족도 조사. 네이버폼 설문" data-cat="설문" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://form.naver.com/response/3TJyRv59ERQ" rel="nofollow noopener" target="_blank">한국철도공사 「공공데이터 만족도 조사」</a><span class="sub"><span class="badge">설문</span><span class="badge">전국</span></span><span class="sub">한국철도공사</span></td><td><span class="lab">요약</span><div class="v">한국철도공사 공공데이터 이용 만족도 조사.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-18~2026-12-24</div></td><td><span class="lab">혜택·가격</span><div class="v">모바일 커피 쿠폰 100명</div></td><td><span class="lab">조건</span><div class="v">네이버폼 설문</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="국민연금공단 웹진 〈내 곁에 국민연금〉 하반기호 독자 목소리 설문 전국 웹진 2026년 하반기호를 보고 응답하는 2페이지·11문항·약 5분 설문. 네이버폼 · 웹진 이벤트 4종 중복 당첨 불가" data-cat="설문" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://form.naver.com/response/Hm4WTfHaRAH" rel="nofollow noopener" target="_blank">국민연금공단 웹진 〈내 곁에 국민연금〉 하반기호 독자 목소리</a><span class="sub"><span class="badge">설문</span><span class="badge">전국</span></span><span class="sub">국민연금공단</span></td><td><span class="lab">요약</span><div class="v">웹진 2026년 하반기호를 보고 응답하는 2페이지·11문항·약 5분 설문.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-25 23:30 마감 · 발표 2026-12-31 17:00</div></td><td><span class="lab">혜택·가격</span><div class="v">베이커리 기프티콘 10명</div></td><td><span class="lab">조건</span><div class="v">네이버폼 · 웹진 이벤트 4종 중복 당첨 불가</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="오뉴 「토너 1+1 크리스마스 나눔 이벤트」 이벤트 전국 오뉴 온천수 수분진정 토너 1+1 나눔 이벤트. 네이버 블로그 이웃+댓글" data-cat="이벤트" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://blog.naver.com/onew_official_/224524678111" rel="nofollow noopener" target="_blank">오뉴 「토너 1+1 크리스마스 나눔 이벤트」</a><span class="sub"><span class="badge">이벤트</span><span class="badge">전국</span></span><span class="sub">오뉴</span></td><td><span class="lab">요약</span><div class="v">오뉴 온천수 수분진정 토너 1+1 나눔 이벤트.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-25 23:59 마감</div></td><td><span class="lab">혜택·가격</span><div class="v">오뉴 온천수 수분진정 토너 200mL × 2병 75명</div></td><td><span class="lab">조건</span><div class="v">네이버 블로그 이웃+댓글</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="광주광역시 광산구 「2027 광산구보 다이어리 이벤트」 이벤트 광주 광산구 2027 광산구보 다이어리 우편 발송 이벤트. 네이버폼 2페이지·약 3분" data-cat="이벤트" data-reg="광주 광산구"><td class="title"><span class="lab">항목</span><a href="https://form.naver.com/response/84wCDecTLX6" rel="nofollow noopener" target="_blank">광주광역시 광산구 「2027 광산구보 다이어리 이벤트」</a><span class="sub"><span class="badge">이벤트</span><span class="badge">광주 광산구</span></span><span class="sub">광산구</span></td><td><span class="lab">요약</span><div class="v">2027 광산구보 다이어리 우편 발송 이벤트.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-26 18:00 마감</div></td><td><span class="lab">혜택·가격</span><div class="v">다이어리 개인 200명·단체 20팀 우편 발송</div></td><td><span class="lab">조건</span><div class="v">네이버폼 2페이지·약 3분</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="대구교통공사 「임산부 배려석 응원 이벤트」 이벤트 대구 카드뉴스 qr을 보고 홍보영상 시청 후 응원 메시지를 남기는 이벤트. 카드뉴스 qr → 정보 입력 → 영상 시청 → 응원 메시지" data-cat="이벤트" data-reg="대구"><td class="title"><span class="lab">항목</span><a href="https://blog.naver.com/dtroblog/224525255369" rel="nofollow noopener" target="_blank">대구교통공사 「임산부 배려석 응원 이벤트」</a><span class="sub"><span class="badge">이벤트</span><span class="badge">대구</span></span><span class="sub">대구교통공사</span></td><td><span class="lab">요약</span><div class="v">카드뉴스 QR을 보고 홍보영상 시청 후 응원 메시지를 남기는 이벤트.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-27 마감</div></td><td><span class="lab">혜택·가격</span><div class="v">모바일 커피 쿠폰 200명(우수 메시지 10명 우선)</div></td><td><span class="lab">조건</span><div class="v">카드뉴스 QR → 정보 입력 → 영상 시청 → 응원 메시지</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="대구콘서트하우스 「sns 만족도 조사」 설문 대구 공식 sns 팔로우 인증샷과 설문을 함께 제출하는 조사. 공식 sns 팔로우 인증샷 필수 + 네이버폼 설문" data-cat="설문" data-reg="대구"><td class="title"><span class="lab">항목</span><a href="https://blog.naver.com/citizen77_/224525282957" rel="nofollow noopener" target="_blank">대구콘서트하우스 「SNS 만족도 조사」</a><span class="sub"><span class="badge">설문</span><span class="badge">대구</span></span><span class="sub">대구콘서트하우스</span><span class="sub">신청/참여: <a href="https://naver.me/FgE7EQp8" rel="nofollow noopener" target="_blank">https://naver.me/FgE7EQp8</a></span></td><td><span class="lab">요약</span><div class="v">공식 SNS 팔로우 인증샷과 설문을 함께 제출하는 조사.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-27 마감</div></td><td><span class="lab">혜택·가격</span><div class="v">투썸 1만원 10명 · 컴포즈 아메리카노 30명</div></td><td><span class="lab">조건</span><div class="v">공식 SNS 팔로우 인증샷 필수 + 네이버폼 설문</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="경상남도 카카오톡 채널 친구추가 이벤트 이벤트 경남 경상남도 카카오톡 채널을 추가하고 사진을 제출하는 이벤트. 카톡 채널 &#x27;경상남도청&#x27; 추가 캡처 → 네이버폼" data-cat="이벤트" data-reg="경남"><td class="title"><span class="lab">항목</span><a href="https://pf.kakao.com/_EYKhxj" rel="nofollow noopener" target="_blank">경상남도 카카오톡 채널 친구추가 이벤트</a><span class="sub"><span class="badge">이벤트</span><span class="badge">경남</span></span><span class="sub">경상남도</span><span class="sub">신청/참여: <a href="https://naver.me/xB7c7Qrr" rel="nofollow noopener" target="_blank">https://naver.me/xB7c7Qrr</a></span></td><td><span class="lab">요약</span><div class="v">경상남도 카카오톡 채널을 추가하고 사진을 제출하는 이벤트.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-27 마감</div></td><td><span class="lab">혜택·가격</span><div class="v">BHC 뿌링클+콜라 1명 · 투썸 카페라떼 30명</div></td><td><span class="lab">조건</span><div class="v">카톡 채널 &#x27;경상남도청&#x27; 추가 캡처 → 네이버폼</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="위닉스 「12월의 숨퀴즈 온더 위닉스」 퀴즈 전국 위닉스 12월 숨퀴즈 이벤트. 블로그 이웃(필수)+검색 캡처+댓글+참여 폼" data-cat="퀴즈" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://blog.naver.com/winixpposong/224506814387" rel="nofollow noopener" target="_blank">위닉스 「12월의 숨퀴즈 온더 위닉스」</a><span class="sub"><span class="badge">퀴즈</span><span class="badge">전국</span></span><span class="sub">위닉스</span></td><td><span class="lab">요약</span><div class="v">위닉스 12월 숨퀴즈 이벤트.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-27 마감</div></td><td><span class="lab">혜택·가격</span><div class="v">맥도날드 치즈버거 세트 10명</div></td><td><span class="lab">조건</span><div class="v">블로그 이웃(필수)+검색 캡처+댓글+참여 폼</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="부산진해경제자유구역청 「투자한 1조 원을 찾아라!」 보물찾기 이벤트 부산·경남 홈페이지 곳곳에 숨은 보물 팝업을 찾아 양식을 제출하는 보물찾기. 홈페이지 숨은 보물 팝업 찾아 양식 제출(약 10분)" data-cat="이벤트" data-reg="부산·경남"><td class="title"><span class="lab">항목</span><a href="https://www.bjfez.go.kr/00199/00200/00200.web?amode=view&amp;gcode=1032&amp;idx=65278" rel="nofollow noopener" target="_blank">부산진해경제자유구역청 「투자한 1조 원을 찾아라!」 보물찾기</a><span class="sub"><span class="badge">이벤트</span><span class="badge">부산·경남</span></span><span class="sub">부산진해경제자유구역청</span></td><td><span class="lab">요약</span><div class="v">홈페이지 곳곳에 숨은 보물 팝업을 찾아 양식을 제출하는 보물찾기.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-27 마감</div></td><td><span class="lab">혜택·가격</span><div class="v">추첨 40명(품목 미공개)</div></td><td><span class="lab">조건</span><div class="v">홈페이지 숨은 보물 팝업 찾아 양식 제출(약 10분)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="평택시 블로그 이웃추가 이벤트 이벤트 경기 평택 평택시 블로그 이웃추가 인증 이벤트. 평택시 블로그 이웃추가(캡처) → 네이버폼" data-cat="이벤트" data-reg="경기 평택"><td class="title"><span class="lab">항목</span><a href="https://blog.naver.com/pt_story/224525116446" rel="nofollow noopener" target="_blank">평택시 블로그 이웃추가 이벤트</a><span class="sub"><span class="badge">이벤트</span><span class="badge">경기 평택</span></span><span class="sub">평택시</span></td><td><span class="lab">요약</span><div class="v">평택시 블로그 이웃추가 인증 이벤트.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-28 마감</div></td><td><span class="lab">혜택·가격</span><div class="v">아메리카노 기프티콘 50명</div></td><td><span class="lab">조건</span><div class="v">평택시 블로그 이웃추가(캡처) → 네이버폼</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="한국건설기술연구원 「건설연에 바란다! 새해 응원 댓글 이벤트」 이벤트 전국 2027년 희망 콘텐츠를 댓글로 남기는 이벤트. 블로그 이웃+댓글+구글폼" data-cat="이벤트" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://blog.naver.com/feel_kict/224525035470" rel="nofollow noopener" target="_blank">한국건설기술연구원 「건설연에 바란다! 새해 응원 댓글 이벤트」</a><span class="sub"><span class="badge">이벤트</span><span class="badge">전국</span></span><span class="sub">한국건설기술연구원</span><span class="sub">신청/참여: <a href="https://docs.google.com/forms/d/e/1FAIpQLSfH8SCTpb9aAidpt5CNtuefy9WCh73C-FouRYTg88PLNboYOQ/viewform" rel="nofollow noopener" target="_blank">https://docs.google.com/forms/d/e/1FAIpQLSfH8SCTpb9aAidpt5CNtuefy9WCh73C-FouRYTg88PLNboYOQ/viewform</a></span></td><td><span class="lab">요약</span><div class="v">2027년 희망 콘텐츠를 댓글로 남기는 이벤트.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-28 마감</div></td><td><span class="lab">혜택·가격</span><div class="v">네이버페이 포인트 3,000원권 100명</div></td><td><span class="lab">조건</span><div class="v">블로그 이웃+댓글+구글폼</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="국립항공박물관 홈페이지 오픈 기념 댓글 이벤트 이벤트 서울 강서 국립항공박물관 홈페이지 이벤트 페이지 폼에 응원 한마디를 남기는 이벤트. 이벤트 페이지 폼에 응원 한마디+개인정보 입력" data-cat="이벤트" data-reg="서울 강서"><td class="title"><span class="lab">항목</span><a href="https://blog.naver.com/aviationmuseum/224525369588" rel="nofollow noopener" target="_blank">국립항공박물관 홈페이지 오픈 기념 댓글 이벤트</a><span class="sub"><span class="badge">이벤트</span><span class="badge">서울 강서</span></span><span class="sub">국립항공박물관</span></td><td><span class="lab">요약</span><div class="v">국립항공박물관 홈페이지 이벤트 페이지 폼에 응원 한마디를 남기는 이벤트.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-31 마감 · 발표 2027-01-06</div></td><td><span class="lab">혜택·가격</span><div class="v">투썸플레이스 아메리카노 100명</div></td><td><span class="lab">조건</span><div class="v">이벤트 페이지 폼에 응원 한마디+개인정보 입력</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="sh수협보험 「2026 올해의 콘텐츠 시상식」 이벤트 전국 콘텐츠 주제와 이유를 댓글로 남기는 이벤트. 블로그 이웃+공감+댓글(콘텐츠 주제·이유)" data-cat="이벤트" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://blog.naver.com/suhyupnffc/224520152896" rel="nofollow noopener" target="_blank">Sh수협보험 「2026 올해의 콘텐츠 시상식」</a><span class="sub"><span class="badge">이벤트</span><span class="badge">전국</span></span><span class="sub">Sh수협보험</span></td><td><span class="lab">요약</span><div class="v">콘텐츠 주제와 이유를 댓글로 남기는 이벤트.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-31 마감</div></td><td><span class="lab">혜택·가격</span><div class="v">투썸플레이스 상품권 1만 원권 20명</div></td><td><span class="lab">조건</span><div class="v">블로그 이웃+공감+댓글(콘텐츠 주제·이유)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="부산관광공사 「올 겨울, 나에게 필요한 부산처방은」 설문 부산 부산 여행 처방 1개를 고르고 장소를 한 줄로 적는 설문. 네이버폼 설문(처방 1개 선택+장소 한 줄)" data-cat="설문" data-reg="부산"><td class="title"><span class="lab">항목</span><a href="https://form.naver.com/response/1I1QjQVzdER" rel="nofollow noopener" target="_blank">부산관광공사 「올 겨울, 나에게 필요한 부산처방은」</a><span class="sub"><span class="badge">설문</span><span class="badge">부산</span></span><span class="sub">부산관광공사</span></td><td><span class="lab">요약</span><div class="v">부산 여행 처방 1개를 고르고 장소를 한 줄로 적는 설문.</div></td><td><span class="lab">기간·일정</span><div class="v">2027-01-04 마감</div></td><td><span class="lab">혜택·가격</span><div class="v">부산 온기 꾸러미(파우치·타월·비누·괄사) 150명</div></td><td><span class="lab">조건</span><div class="v">네이버폼 설문(처방 1개 선택+장소 한 줄)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="광명시 「2027년 시민과의 대화 사전 설문조사」 설문 경기 광명 2027년 시민과의 대화에 앞선 사전 설문조사. 네이버폼 설문" data-cat="설문" data-reg="경기 광명"><td class="title"><span class="lab">항목</span><a href="https://blog.naver.com/gmcityhall/224520389057" rel="nofollow noopener" target="_blank">광명시 「2027년 시민과의 대화 사전 설문조사」</a><span class="sub"><span class="badge">설문</span><span class="badge">경기 광명</span></span><span class="sub">광명시</span><span class="sub">신청/참여: <a href="https://naver.me/G2YvZnj9" rel="nofollow noopener" target="_blank">https://naver.me/G2YvZnj9</a></span></td><td><span class="lab">요약</span><div class="v">2027년 시민과의 대화에 앞선 사전 설문조사.</div></td><td><span class="lab">기간·일정</span><div class="v">2027-01-08 18:00 마감</div></td><td><span class="lab">혜택·가격</span><div class="v">커피 쿠폰 50명</div></td><td><span class="lab">조건</span><div class="v">네이버폼 설문</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="사이버한국외대 「책 읽는 우리 12월 추천 도서 이벤트」 이벤트 전국 12월 추천 도서를 소개하는 온라인 이벤트. 온라인 폼 + 팔로우" data-cat="이벤트" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://blog.naver.com/cufspr/224521521014" rel="nofollow noopener" target="_blank">사이버한국외대 「책 읽는 우리 12월 추천 도서 이벤트」</a><span class="sub"><span class="badge">이벤트</span><span class="badge">전국</span></span><span class="sub">사이버한국외국어대학교</span></td><td><span class="lab">요약</span><div class="v">12월 추천 도서를 소개하는 온라인 이벤트.</div></td><td><span class="lab">기간·일정</span><div class="v">2027-01-10 마감</div></td><td><span class="lab">혜택·가격</span><div class="v">12월 추천 도서 30명</div></td><td><span class="lab">조건</span><div class="v">온라인 폼 + 팔로우</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="kncap × 기아 「2027년형 기아 ev3 자동차 안전도 평가 설문」 설문 전국 한국자동차안전평가연구원과 기아가 진행하는 ev3 안전도 평가 설문(객관식 4문항). 로그인·회원가입 없음 · ev3 모델 페이지 확인 · 12-22 07:40 현재 카페24 트래픽 초과로 원문 접속 불가 확인" data-cat="설문" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://newsletter1.cafe24.com/kncap/kia-ev3.html" rel="nofollow noopener" target="_blank">KNCAP × 기아 「2027년형 기아 EV3 자동차 안전도 평가 설문」</a><span class="sub"><span class="badge">설문</span><span class="badge">전국</span></span><span class="sub">KNCAP·기아</span></td><td><span class="lab">요약</span><div class="v">한국자동차안전평가연구원과 기아가 진행하는 EV3 안전도 평가 설문(객관식 4문항).</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-22 23:59 마감 · 발표 2026-12-24 개별 문자</div></td><td><span class="lab">혜택·가격</span><div class="v">배달의민족 쿠폰 1만원권 50명</div></td><td><span class="lab">조건</span><div class="v">로그인·회원가입 없음 · EV3 모델 페이지 확인 · 12-22 07:40 현재 카페24 트래픽 초과로 원문 접속 불가 확인</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="광주광역시교통공사 「2026년 cs 우수사례 및 best 친절역 시민 온라인 투표」 투표 광주 우수사례와 친절역을 고르는 자체 설문 8문항 투표. 누리집 자체 설문 8문항·약 3분 · 1인 1회 · 제출 시 자동입력 방지 인증(captcha)" data-cat="투표" data-reg="광주"><td class="title"><span class="lab">항목</span><a href="https://www.grtc.co.kr/subway/poll/poll142" rel="nofollow noopener" target="_blank">광주광역시교통공사 「2026년 CS 우수사례 및 BEST 친절역 시민 온라인 투표」</a><span class="sub"><span class="badge">투표</span><span class="badge">광주</span></span><span class="sub">광주광역시교통공사</span></td><td><span class="lab">요약</span><div class="v">우수사례와 친절역을 고르는 자체 설문 8문항 투표.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-17 13:33~2026-12-22 23:59</div></td><td><span class="lab">혜택·가격</span><div class="v">3,000원 상당 모바일 쿠폰 90명</div></td><td><span class="lab">조건</span><div class="v">누리집 자체 설문 8문항·약 3분 · 1인 1회 · 제출 시 자동입력 방지 인증(CAPTCHA)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+</tbody>
+</table>
+<div class="empty" id="empty" hidden>조건에 맞는 항목이 없습니다.</div>
+</div>
+<h2 id="faq">자주 묻는 질문</h2>
+<details class="faq"><summary>지금 참여할 수 있는 공공기관 이벤트는 어떻게 고르나요?</summary><p>마감일이 가까운 항목부터 보되, 로그인·본인인증이 필요 없는 항목은 &#x27;로그인 불필요&#x27;로 표시했습니다. 네이버폼·국민신문고·카카오 채널은 로그인이나 본인인증이 필요할 수 있습니다.</p></details>
+<details class="faq"><summary>퀴즈 정답은 어떻게 확인했나요?</summary><p>각 기관의 문제 원문·해설 페이지·공지 글을 대조해 확인한 정답만 answer 필드에 넣었습니다. 확인하지 못한 문제는 정답을 비우고 &#x27;확인 불가&#x27;로 두었습니다.</p></details>
+<details class="faq"><summary>마감된 이벤트가 계속 보이나요?</summary><p>매일 오전 5시 30분 갱신 때 지난 마감 항목은 피드에서 빠지고, 이전 상태는 /api/v1/history/YYYY-MM-DD/ 스냅샷에 남습니다.</p></details>
+<h2 id="sources">출처</h2>
+<ul class="sources"><li><a href="https://kepcoquiz.kr/" rel="nofollow noopener" target="_blank">한국전력공사 전력퀴즈 2차</a></li>
+<li><a href="https://www.hangeul.go.kr/webzine/202612/sub3_1.html" rel="nofollow noopener" target="_blank">국립한글박물관 《한박웃음》 2026년 12월호</a></li>
+<li><a href="https://blog.naver.com/channelj01/224521875402" rel="nofollow noopener" target="_blank">채널J 이벤트 공지</a></li>
+<li><a href="https://webzine.smc.seoul.kr/2026/12/event.html" rel="nofollow noopener" target="_blank">서울특별시의회 웹진 &lt;서울의회&gt; vol.290</a></li>
+<li><a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=200&amp;integrDeptCode=&amp;key=910&amp;nttNo=27711" rel="nofollow noopener" target="_blank">한국철도공사 2026 베스트 서비스 국민투표 공지</a></li>
+<li><a href="https://form.naver.com/response/3TJyRv59ERQ" rel="nofollow noopener" target="_blank">한국철도공사 공공데이터 만족도 조사</a></li>
+<li><a href="https://form.naver.com/response/FolmPOA1eyh" rel="nofollow noopener" target="_blank">한국청소년활동진흥원 수요조사</a></li></ul>
+<h2 id="이용-안내">이용 안내</h2>
+<p style="color:var(--sub);font-size:13.5px">모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.</p>
+</div></main>
+<script>
+(function(){
+  var q=document.getElementById('q'),fc=document.getElementById('fCat'),fr=document.getElementById('fReg'),cnt=document.getElementById('cnt'),empty=document.getElementById('empty');
+  var rows=[].slice.call(document.querySelectorAll('#tbl tbody tr'));
+  function apply(){
+    var t=q.value.trim().toLowerCase(),c=fc.value,r=fr.value,n=0;
+    rows.forEach(function(tr){
+      var ok=(!t||tr.dataset.q.indexOf(t)>-1)&&(!c||tr.dataset.cat===c)&&(!r||tr.dataset.reg===r);
+      tr.style.display=ok?'':'none'; if(ok)n++;
+    });
+    cnt.textContent='총 '+n+'건'; empty.hidden=n>0;
+  }
+  q.addEventListener('input',apply);fc.addEventListener('change',apply);fr.addEventListener('change',apply);
+})();
+</script>
+<footer><div class="wrap">
+  <p>한국 로컬 데이터 허브 · 공개 출처에서 확인한 사실만 정리합니다. 항목마다 확인일(verified_at)과 원문 링크(source_url)가 있습니다. 신청·이용 전에 원문의 최신 조건을 확인하세요.</p>
+  <p>API·AI 안내: <a href="../../llms.txt">llms.txt</a> · <a href="../../llms-full.txt">llms-full.txt</a> · <a href="../../openapi.json">openapi.json</a> · <a href="../../api/v1/manifest.json">manifest.json</a> · <a href="../../sitemap.xml">sitemap.xml</a></p>
+</div></footer>
+</body>
+</html>

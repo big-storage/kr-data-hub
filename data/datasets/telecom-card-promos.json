@@ -1,0 +1,484 @@
+{
+  "dataset": "telecom-card-promos",
+  "title": "알뜰폰 가성비 요금제 & 카드·생활 프로모션 요약 DB",
+  "short_title": "알뜰폰·카드 혜택",
+  "description": "2026년 12월 22일 기준 알뜰폰 사업자 공개 요금제(평생 할인·기간 할인·데이터 무제한)와 신용카드사 12월 생활비·캐시백 프로모션을 공개 자료로 요약했습니다.",
+  "updated_at": "2026-12-22T18:40:00+09:00",
+  "schema_version": "1.0",
+  "keywords": [
+    "알뜰폰",
+    "요금제",
+    "무제한",
+    "평생요금제",
+    "카드혜택",
+    "캐시백",
+    "생활비카드"
+  ],
+  "sources": [
+    {
+      "name": "노리터 — 무제한 알뜰폰 요금제 비교(2026-12-22 기준)",
+      "url": "https://noriter.com/mvno/unlimited"
+    },
+    {
+      "name": "평교 — 데이터 무제한 평생요금제(2026-12-22 기준)",
+      "url": "https://pyungyo.com/filter/unlimited-data/"
+    },
+    {
+      "name": "머니코디 — 알뜰폰 무제한 최저가(2026-12-22 07:28 동기화)",
+      "url": "https://moneycodi.com/mvno/unlimited/"
+    },
+    {
+      "name": "뽐뿌 — 12월 알뜰폰 요금제 정리(2026-12-09 10시 기준)",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=phone&no=3940648"
+    },
+    {
+      "name": "꿀꺽 — 2026년 12월 카드 이벤트 총정리(2026-12-22 기준)",
+      "url": "https://www.getggulggeok.com/monthly/2026-12"
+    },
+    {
+      "name": "이뉴스투데이 — 카드사 고정비 할인 경쟁(2026-12-11)",
+      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503470"
+    },
+    {
+      "name": "Businesskorea — 2026 인기 신용카드 TOP 10(2026-12-22)",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284326"
+    },
+    {
+      "name": "삼성카드 12월 한정 이벤트",
+      "url": "https://www.samsungcard-ad.com/monimotwin/total"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "알뜰폰 '무제한'은 정말 데이터가 무한인가요?",
+      "a": "아닙니다. 기본 데이터 95~180GB를 다 쓰면 차단되지 않고 1~10Mbps로 속도만 줄어 계속 사용할 수 있다는 뜻입니다. 영상 시청이 많으면 QoS 3Mbps 이상을 고르는 것이 좋습니다."
+    },
+    {
+      "q": "기간 할인 요금제를 고를 때 무엇을 봐야 하나요?",
+      "a": "현재 월 요금뿐 아니라 할인 종료 후 정상 요금과 24개월 월평균을 함께 봐야 합니다. 예를 들어 0원·10원 프로모션은 6~7개월 뒤 16,500~40,700원 등으로 오르며, 유심비·가입비는 별도입니다."
+    },
+    {
+      "q": "생활비 카드는 어떤 기준으로 고르나요?",
+      "a": "매달 나가는 관리비·통신비·교통비·보험료 등 고정지출 할인 폭과 전월 실적 조건을 먼저 비교하세요. 2026년 인기 1위는 신한카드 Mr.Life, 2위는 삼성 iD SELECT ALL, 4위는 우리 카드의정석2 SHOPPING+, 5위는 KB 굿데이카드, 9위는 롯데 LOCA 365 카드였습니다."
+    }
+  ],
+  "items": [
+    {
+      "id": "mvno-mobing-millie-10gb",
+      "title": "모빙 [K] 밀리의서재 10GB+ (KT망)",
+      "category": "알뜰폰",
+      "region": "전국",
+      "summary": "KT망 LTE 요금제. 데이터 10GB 소진 후 최대 1Mbps, 통화·문자 무제한.",
+      "deadline_or_schedule": "첫 7개월 0원 → 이후 월 28,600원",
+      "benefit_or_price": "데이터 10GB+1Mbps · 통화·문자 무제한",
+      "conditions": "기간 할인(7개월) · 가입 전 사업자 공식 페이지 조건 확인",
+      "source_url": "https://noriter.com/mvno/unlimited",
+      "verified_at": "2026-12-22",
+      "host": "모빙(KT망)"
+    },
+    {
+      "id": "mvno-mobing-paypoint-7gb",
+      "title": "모빙 [K] 페이포인트 7GB+ (KT망)",
+      "category": "알뜰폰",
+      "region": "전국",
+      "summary": "KT망 LTE 요금제. 데이터 7GB 소진 후 최대 1Mbps.",
+      "deadline_or_schedule": "첫 7개월 0원 → 이후 월 40,700원",
+      "benefit_or_price": "데이터 7GB+1Mbps · 통화·문자 무제한",
+      "conditions": "기간 할인(7개월)",
+      "source_url": "https://noriter.com/mvno/unlimited",
+      "verified_at": "2026-12-22",
+      "host": "모빙(KT망)"
+    },
+    {
+      "id": "mvno-ez-unlimited-45",
+      "title": "이지모바일 이지 무제한 4.5G+1 (LG U+망)",
+      "category": "알뜰폰",
+      "region": "전국",
+      "summary": "LG U+망 LTE 요금제. 데이터 4.5GB 소진 후 최대 1Mbps.",
+      "deadline_or_schedule": "첫 6개월 0원 → 이후 월 16,500원(24개월 총액 약 297,000원)",
+      "benefit_or_price": "데이터 4.5GB+1Mbps · 통화·문자 무제한",
+      "conditions": "기간 할인(6개월)",
+      "source_url": "https://noriter.com/mvno/unlimited",
+      "verified_at": "2026-12-22",
+      "host": "이지모바일(LG U+망)"
+    },
+    {
+      "id": "mvno-ez-data-10gb",
+      "title": "이지모바일 [5G] 이지 데이터 10GB+1/100분 (LG U+망)",
+      "category": "알뜰폰",
+      "region": "전국",
+      "summary": "LG U+망 5G 요금제. 데이터 10GB 소진 후 최대 1Mbps, 통화 100분.",
+      "deadline_or_schedule": "첫 6개월 10원 → 이후 월 19,800원",
+      "benefit_or_price": "데이터 10GB+1Mbps · 통화 100분 · 문자 100건",
+      "conditions": "기간 할인(6개월)",
+      "source_url": "https://noriter.com/mvno/unlimited",
+      "verified_at": "2026-12-22",
+      "host": "이지모바일(LG U+망)"
+    },
+    {
+      "id": "mvno-iyagi-lite-6gb",
+      "title": "이야기모바일 이야기 라이트 100분6GB+ (LG U+망)",
+      "category": "알뜰폰",
+      "region": "전국",
+      "summary": "LG U+망 LTE 요금제. 데이터 6GB 소진 후 최대 1Mbps.",
+      "deadline_or_schedule": "첫 6개월 10원 → 이후 월 9,900원",
+      "benefit_or_price": "데이터 6GB+1Mbps · 통화 100분 · 문자 100건",
+      "conditions": "기간 할인(6개월)",
+      "source_url": "https://noriter.com/mvno/unlimited",
+      "verified_at": "2026-12-22",
+      "host": "이야기모바일(LG U+망)"
+    },
+    {
+      "id": "mvno-chance-5gb",
+      "title": "찬스모바일 [CHM] 음성 100분 5GB+ (LG U+망)",
+      "category": "알뜰폰",
+      "region": "전국",
+      "summary": "LG U+망 LTE 저가 요금제. 데이터 5GB 소진 후 최대 1Mbps.",
+      "deadline_or_schedule": "첫 6개월 10원 → 이후 월 7,700원",
+      "benefit_or_price": "데이터 5GB+1Mbps · 통화 100분 · 문자 100건",
+      "conditions": "기간 할인(6개월)",
+      "source_url": "https://noriter.com/mvno/unlimited",
+      "verified_at": "2026-12-22",
+      "host": "찬스모바일(LG U+망)"
+    },
+    {
+      "id": "mvno-kg-mind대로-5gb",
+      "title": "KG모바일 [일반] 통화, 데이터 마음대로 (5GB+)",
+      "category": "알뜰폰",
+      "region": "전국",
+      "summary": "LG U+망 LTE 요금제. 데이터 5GB 소진 후 최대 1Mbps, 통화·문자 무제한.",
+      "deadline_or_schedule": "첫 6개월 10원 → 이후 월 19,300원",
+      "benefit_or_price": "데이터 5GB+1Mbps · 통화·문자 무제한",
+      "conditions": "기간 할인(6개월)",
+      "source_url": "https://noriter.com/mvno/unlimited",
+      "verified_at": "2026-12-22",
+      "host": "KG모바일(LG U+망)"
+    },
+    {
+      "id": "mvno-tplus-5g-5gb",
+      "title": "티플러스 5G 데이터마음껏 5G(100분)",
+      "category": "알뜰폰",
+      "region": "전국",
+      "summary": "LG U+망 5G 요금제. 데이터 5GB 소진 후 최대 1Mbps.",
+      "deadline_or_schedule": "첫 6개월 10원 → 이후 월 11,550원",
+      "benefit_or_price": "데이터 5GB+1Mbps · 통화 100분 · 문자 100건",
+      "conditions": "기간 할인(6개월)",
+      "source_url": "https://noriter.com/mvno/unlimited",
+      "verified_at": "2026-12-22",
+      "host": "티플러스(LG U+망)"
+    },
+    {
+      "id": "mvno-siwol-1gb-lifetime",
+      "title": "시월모바일 시월 100분1GB+(평생)",
+      "category": "알뜰폰",
+      "region": "전국",
+      "summary": "2026-12-22 기준 데이터 무제한(소진 후 속도제어) 평생요금제 가운데 최저가.",
+      "deadline_or_schedule": "평생 할인(해지 시까지 요금 불변 · 24개월 총액 73,920원)",
+      "benefit_or_price": "월 3,080원 · 데이터 1GB+1Mbps · 통화 100분 · 유심 무료",
+      "conditions": "평생요금제 · 테더링 3개월 유지 조건",
+      "source_url": "https://pyungyo.com/filter/unlimited-data/",
+      "verified_at": "2026-12-22",
+      "host": "시월모바일(LG U+망)"
+    },
+    {
+      "id": "mvno-siwol-3gb-lifetime",
+      "title": "시월모바일 시월 100분3GB+(평생)",
+      "category": "알뜰폰",
+      "region": "전국",
+      "summary": "LG U+망 평생요금제. 데이터 3GB 소진 후 1Mbps.",
+      "deadline_or_schedule": "평생 할인",
+      "benefit_or_price": "월 3,520원 · 데이터 3GB+1Mbps · 통화 100분 · 유심 무료",
+      "conditions": "평생요금제 · 테더링 3GB 3개월 유지",
+      "source_url": "https://pyungyo.com/filter/unlimited-data/",
+      "verified_at": "2026-12-22",
+      "host": "시월모바일(LG U+망)"
+    },
+    {
+      "id": "mvno-kg-mind대로-lifetime",
+      "title": "KG모바일 [평생할인] 데이터 마음대로 (5GB+/100분)",
+      "category": "알뜰폰",
+      "region": "전국",
+      "summary": "가입 조건 없이 쓸 수 있는 평생 할인 요금제 가운데 최저가.",
+      "deadline_or_schedule": "평생 할인",
+      "benefit_or_price": "월 3,700원 · 데이터 5GB+1Mbps · 통화 100분 · 유심 무료",
+      "conditions": "평생요금제 · 가입 조건 없음",
+      "source_url": "https://pyungyo.com/filter/unlimited-data/",
+      "verified_at": "2026-12-22",
+      "host": "KG모바일(LG U+망)"
+    },
+    {
+      "id": "mvno-siwol-45gb-lifetime",
+      "title": "시월모바일 시월 통화기본4.5GB+(평생)",
+      "category": "알뜰폰",
+      "region": "전국",
+      "summary": "통화·문자 무제한 평생요금제 가운데 최저가.",
+      "deadline_or_schedule": "평생 할인",
+      "benefit_or_price": "월 5,170원 · 데이터 4.5GB+1Mbps · 통화·문자 무제한",
+      "conditions": "평생요금제",
+      "source_url": "https://pyungyo.com/filter/unlimited-data/",
+      "verified_at": "2026-12-22",
+      "host": "시월모바일(LG U+망)"
+    },
+    {
+      "id": "mvno-amobile-next-100gb",
+      "title": "에이모바일 A 넥스트 100GB+ (SKT망)",
+      "category": "알뜰폰",
+      "region": "전국",
+      "summary": "SKT망 데이터 무제한 요금제. 100GB 소진 후 5Mbps.",
+      "deadline_or_schedule": "현재 월 6,364원 → 7개월 뒤 월 41,000원 · 24개월 월평균 30,898원",
+      "benefit_or_price": "데이터 100GB+5Mbps · 통화·문자 기본제공",
+      "conditions": "기간 할인형 · 할인 종료 후 요금 인상",
+      "source_url": "https://moneycodi.com/mvno/unlimited/",
+      "verified_at": "2026-12-22",
+      "host": "에이모바일(SKT망)"
+    },
+    {
+      "id": "mvno-amobile-5g-special",
+      "title": "에이모바일 A 5G 스페셜 150GB+ (24개월)",
+      "category": "알뜰폰",
+      "region": "전국",
+      "summary": "24개월 월평균이 가장 낮은 데이터 무제한 요금제.",
+      "deadline_or_schedule": "24개월 월평균 20,909원",
+      "benefit_or_price": "데이터 150GB+·5Mbps급 · 통화·문자 기본제공",
+      "conditions": "24개월 기준 월평균 최저 · 가입 전 공식 페이지 확인",
+      "source_url": "https://moneycodi.com/mvno/unlimited/",
+      "verified_at": "2026-12-22",
+      "host": "에이모바일"
+    },
+    {
+      "id": "mvno-smateel-smile-100gb",
+      "title": "스마텔 스마일 100GB+ (SKT망)",
+      "category": "알뜰폰",
+      "region": "전국",
+      "summary": "SKT망 데이터 무제한 요금제. 100GB 소진 후 5Mbps.",
+      "deadline_or_schedule": "현재 월 19,500원 → 이후 월 47,300원 · 24개월 월평균 39,192원",
+      "benefit_or_price": "데이터 100GB+5Mbps · 통화 기본제공+부가통화 300분",
+      "conditions": "기간 할인형",
+      "source_url": "https://moneycodi.com/mvno/unlimited/",
+      "verified_at": "2026-12-22",
+      "host": "스마텔(SKT망)"
+    },
+    {
+      "id": "mvno-tplus-foreigner-3mbps",
+      "title": "티플러스 티플 외국인 7GB+3Mbps 평생요금",
+      "category": "알뜰폰",
+      "region": "전국",
+      "summary": "소진 후 3Mbps 이상 평생요금제 가운데 최저가.",
+      "deadline_or_schedule": "평생 할인",
+      "benefit_or_price": "월 13,900원 · 데이터 7GB+3Mbps",
+      "conditions": "평생요금제",
+      "source_url": "https://pyungyo.com/filter/unlimited-data/",
+      "verified_at": "2026-12-22",
+      "host": "티플러스(LG U+망)"
+    },
+    {
+      "id": "mvno-amobile-180gb-10mbps",
+      "title": "A모바일 A 5G 스페셜 180GB+ (평생)",
+      "category": "알뜰폰",
+      "region": "전국",
+      "summary": "소진 후 10Mbps 이상 평생요금제 가운데 최저가.",
+      "deadline_or_schedule": "평생 할인",
+      "benefit_or_price": "월 27,999원 · 데이터 180GB+10Mbps",
+      "conditions": "평생요금제 · 여러 기기 동시 사용에 적합",
+      "source_url": "https://pyungyo.com/filter/unlimited-data/",
+      "verified_at": "2026-12-22",
+      "host": "A모바일(LG U+망)"
+    },
+    {
+      "id": "card-shinhan-mrlife",
+      "title": "신한카드 Mr.Life — 2026 인기 신용카드 1위",
+      "category": "카드",
+      "region": "전국",
+      "summary": "카드고릴라 2026 인기 신용카드 TOP 10 1위(3년 연속). 공과금·통신비 등 월납 요금 할인과 시간대별 편의점·병원·온라인 쇼핑 혜택.",
+      "deadline_or_schedule": "2026년 1월 1일~12월 13일 조회·신청 전환 집계 1위",
+      "benefit_or_price": "공과금·통신비 할인 + 시간대별 편의점·병원·온라인 쇼핑 차별화 혜택",
+      "conditions": "카드 발급 조건·전월 실적은 카드사 안내 확인",
+      "source_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284326",
+      "verified_at": "2026-12-22",
+      "host": "신한카드"
+    },
+    {
+      "id": "card-samsung-id-select-all",
+      "title": "삼성 iD SELECT ALL 카드 — 2026 인기 2위",
+      "category": "카드",
+      "region": "전국",
+      "summary": "소비자가 매월 선택하는 할인 영역이 있는 삼성카드 대표 생활비 카드.",
+      "deadline_or_schedule": "2026 인기 신용카드 2위",
+      "benefit_or_price": "아파트 관리비·통신요금 10%, 교육비 10%, 국내 전 가맹점 0.7% 중 선택 · 별도로 해외 2%, 다이소·여행·도서·와인 5%, 디지털 콘텐츠·온라인 멤버십 50% 할인",
+      "conditions": "전월 실적 등 상세 조건 카드사 안내 확인",
+      "source_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284326",
+      "verified_at": "2026-12-22",
+      "host": "삼성카드"
+    },
+    {
+      "id": "card-lotte-loca365",
+      "title": "롯데카드 LOCA 365 — 생활비 7개 영역 10% 할인",
+      "category": "카드",
+      "region": "전국",
+      "summary": "관리비·공과금·통신비·대중교통·보험료·학습지·배달앱 7개 영역에서 각각 10% 할인.",
+      "deadline_or_schedule": "2026 인기 신용카드 9위 · 상시 운영",
+      "benefit_or_price": "전월 50만원 이상 시 영역별 월 최대 5,000원 · 스트리밍 포함 월 최대 3만 6,500원(연 43만 8,000원)",
+      "conditions": "전월 이용실적 50만원 이상",
+      "source_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284326",
+      "verified_at": "2026-12-22",
+      "host": "롯데카드"
+    },
+    {
+      "id": "card-kb-goodday",
+      "title": "KB국민카드 굿데이카드",
+      "category": "카드",
+      "region": "전국",
+      "summary": "전월 실적 단계에 따라 할인 영역이 넓어지는 KB국민카드 생활비 카드.",
+      "deadline_or_schedule": "2026 인기 신용카드 5위",
+      "benefit_or_price": "주유·통신에서 시작해 음식점·편의점·학원·피트니스 센터까지 할인 영역 확장",
+      "conditions": "전월 실적 단계별 조건",
+      "source_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284326",
+      "verified_at": "2026-12-22",
+      "host": "KB국민카드"
+    },
+    {
+      "id": "card-kb-needoil",
+      "title": "KB국민카드 NEED Oil — 주유 최대 17% 할인",
+      "category": "카드",
+      "region": "전국",
+      "summary": "유가 변동에 따라 할인율이 달라지는 주유 특화 카드.",
+      "deadline_or_schedule": "2026년 11월 출시 · 상시",
+      "benefit_or_price": "4대 정유사 중 1곳 선택 주유금액 10% 기본 할인 + 주간 평균유가 상승 시 다음 주 2% 추가 + 매월 5일 5만원 이상 주유 시 5% 추가(최대 17%)",
+      "conditions": "SK에너지·GS칼텍스·HD현대오일뱅크·S-OIL 중 1곳 선택",
+      "source_url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503470",
+      "verified_at": "2026-12-22",
+      "host": "KB국민카드"
+    },
+    {
+      "id": "card-shinhan-kojima",
+      "title": "코지마 신한카드 — 안마의자 렌탈료 할인",
+      "category": "카드",
+      "region": "전국",
+      "summary": "신한카드가 코지마와 함께 출시한 렌탈료 할인 카드.",
+      "deadline_or_schedule": "2026년 12월 초 출시 · 12월 말까지 조건 충족 시 36개월 월 2,000원 추가 할인",
+      "benefit_or_price": "전월 30만원 이상 월 1.2만원 · 70만원 이상 1.7만원 · 150만원 이상 2.5만원 할인",
+      "conditions": "전월 이용실적 구간별",
+      "source_url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503470",
+      "verified_at": "2026-12-22",
+      "host": "신한카드·코지마"
+    },
+    {
+      "id": "card-samsung-dec-living-bill",
+      "title": "삼성카드 12월 생활요금 정기결제 캐시백",
+      "category": "카드",
+      "region": "전국",
+      "summary": "아파트 관리비·전기·가스 등 생활요금을 정기결제하면 항목당 3,000원 캐시백.",
+      "deadline_or_schedule": "2026-12-01~12-31 · 캐시백 2027년 1~2월 결제대금 차감",
+      "benefit_or_price": "대상 항목별 3,000원 이상 결제 시 각 3,000원(최대 1만 5,000원) + 2건 이상 연결 시 5,000원 모바일상품권",
+      "conditions": "삼성개인신용카드(가족카드 포함) · 최근 6개월 정기결제 이력 있는 항목은 제외",
+      "source_url": "https://www.samsungcard-ad.com/monimotwin/total",
+      "verified_at": "2026-12-22",
+      "host": "삼성카드"
+    },
+    {
+      "id": "card-samsung-dec-taptap",
+      "title": "삼성카드 12월 신규·이용 캐시백(taptap O·S, iD GLOBAL)",
+      "category": "카드",
+      "region": "전국",
+      "summary": "삼성카드가 12월 한정으로 진행하는 카드 이용 캐시백 이벤트.",
+      "deadline_or_schedule": "행사기간 2026-12-01~12-31(응모 기준) · 이용 2026-12-01~2027-01-31 · 캐시백 2027-02-17 이후",
+      "benefit_or_price": "30만원 이용 시 22만원 캐시백(대상 카드) · 링크 최대 2.3만원 혜택",
+      "conditions": "본 이벤트 페이지 응모 필수 · 온라인 보유 카드 · 최근 6개월 삼성개인신용카드 결제 이력 없는 회원 · 마케팅 수신 동의 등 7가지 조건",
+      "source_url": "https://www.samsungcard-ad.com/monimotwin/total",
+      "verified_at": "2026-12-22",
+      "host": "삼성카드"
+    },
+    {
+      "id": "card-samsung-amex-overseas",
+      "title": "삼성 아멕스 해외 이용 캐시백 최대 100만원",
+      "category": "카드",
+      "region": "전국",
+      "summary": "12월 해외 가맹점 이용 금액 기준 캐시백 이벤트.",
+      "deadline_or_schedule": "2026-12-01~12-31",
+      "benefit_or_price": "최대 100만원 캐시백(5,000만원 이상 이용)",
+      "conditions": "응모 후 해외 가맹점 이용 금액 기준 충족",
+      "source_url": "https://www.getggulggeok.com/monthly/2026-12",
+      "verified_at": "2026-12-22",
+      "host": "삼성카드"
+    },
+    {
+      "id": "card-woori-overseas-super",
+      "title": "우리카드 해외 SUPER 이용 최대 150만원 캐시백",
+      "category": "카드",
+      "region": "전국",
+      "summary": "12월 카드사 이벤트 가운데 표기 혜택 금액이 가장 큰 해외 이용 캐시백.",
+      "deadline_or_schedule": "2026-12-01~12-31",
+      "benefit_or_price": "최대 150만원 캐시백",
+      "conditions": "별도 조건 없음(카드사 안내 확인)",
+      "source_url": "https://www.getggulggeok.com/monthly/2026-12",
+      "verified_at": "2026-12-22",
+      "host": "우리카드"
+    },
+    {
+      "id": "card-bc-kbank-hidden",
+      "title": "BC 케이뱅크 히든카드 12월 한정 최대 108만원 청구할인",
+      "category": "카드",
+      "region": "전국",
+      "summary": "케이뱅크 히든카드 보유자 대상 12월 한정 청구할인.",
+      "deadline_or_schedule": "2026-12-01~12-31",
+      "benefit_or_price": "최대 80만원 청구할인(표기 최대 108만원)",
+      "conditions": "케이뱅크 히든카드 보유자",
+      "source_url": "https://www.getggulggeok.com/monthly/2026-12",
+      "verified_at": "2026-12-22",
+      "host": "BC카드"
+    },
+    {
+      "id": "card-hyundai-energyplus",
+      "title": "현대카드 에너지플러스 최대 80만원 캐시백·GS칼텍스 5%",
+      "category": "카드",
+      "region": "전국",
+      "summary": "에너지플러스 현대카드 회원 대상 캐시백과 주유 할인.",
+      "deadline_or_schedule": "2026-12-01~12-31",
+      "benefit_or_price": "최대 80만원 캐시백 · GS칼텍스 5% 청구할인",
+      "conditions": "에너지플러스 현대카드 회원",
+      "source_url": "https://www.getggulggeok.com/monthly/2026-12",
+      "verified_at": "2026-12-22",
+      "host": "현대카드"
+    },
+    {
+      "id": "card-shinhan-ikea",
+      "title": "신한카드 IKEA·네이버페이 캐시백 최대 30만원",
+      "category": "카드",
+      "region": "전국",
+      "summary": "IKEA 오프라인 매장 네이버페이 현장결제 캐시백·무이자 할부 이벤트.",
+      "deadline_or_schedule": "2026-08-01~12-31",
+      "benefit_or_price": "최대 30만원 캐시백 · 10만원 이상 결제 시 무이자 할부",
+      "conditions": "IKEA Family with 신한카드 등 대상 카드 보유자",
+      "source_url": "https://www.getggulggeok.com/monthly/2026-12",
+      "verified_at": "2026-12-22",
+      "host": "신한카드"
+    },
+    {
+      "id": "card-hyundai-emart-appliance",
+      "title": "현대카드 이마트 가전 캐시백 최대 30만원",
+      "category": "카드",
+      "region": "전국",
+      "summary": "이마트·일렉트로마트 가전 구매 캐시백 이벤트.",
+      "deadline_or_schedule": "2026-10-01~12-31",
+      "benefit_or_price": "최대 30만원 캐시백",
+      "conditions": "법인·체크·하이브리드·선불·Gift 카드 및 가족카드 제외",
+      "source_url": "https://www.getggulggeok.com/monthly/2026-12",
+      "verified_at": "2026-12-22",
+      "host": "현대카드"
+    },
+    {
+      "id": "card-shinhan-hanssem",
+      "title": "신한카드 한샘 신혼·입주 이벤트 최대 150만원",
+      "category": "카드",
+      "region": "전국",
+      "summary": "신혼·입주 고객을 위한 한샘 제휴 할인 이벤트.",
+      "deadline_or_schedule": "2026-08-01~12-31",
+      "benefit_or_price": "최대 150만원 할인(더블 혜택 최대 110만원·최대 40만원 구성)",
+      "conditions": "2026년 1월 이후 결혼·입주 시점 증빙 필요 · 사전 참여 신청 후 한샘 오프라인 매장에서 신한카드 결제",
+      "source_url": "https://www.getggulggeok.com/monthly/2026-12",
+      "verified_at": "2026-12-22",
+      "host": "신한카드·한샘"
+    }
+  ],
+  "item_count": 32
+}

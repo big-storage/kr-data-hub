@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>전국 지자체 출산·육아 지원금·혜택 DB — 한국 로컬 데이터 허브</title>
+<meta name="description" content="첫만남이용권, 부모급여, 아동수당, 임신·출산 진료비, 서울시 산후조리경비·임산부 교통비와 중랑구·주요 지자체 출산 지원을 공식 안내 기준으로 정리했습니다.">
+<link rel="canonical" href="https://big-storage.github.io/kr-data-hub/datasets/childbirth-benefits/">
+<meta property="og:title" content="전국 지자체 출산·육아 지원금·혜택 DB — 한국 로컬 데이터 허브">
+<meta property="og:description" content="첫만남이용권, 부모급여, 아동수당, 임신·출산 진료비, 서울시 산후조리경비·임산부 교통비와 중랑구·주요 지자체 출산 지원을 공식 안내 기준으로 정리했습니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://big-storage.github.io/kr-data-hub/datasets/childbirth-benefits/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<style>
+:root{--bg:#f6f7f9;--panel:#ffffff;--ink:#14181f;--sub:#55606f;--line:#dde2e8;--accent:#1558d6;--accent-soft:#e8f0fe;--chip:#eef1f5;--ok:#0b7a4b;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+@media (prefers-color-scheme: dark){:root{--bg:#0f1216;--panel:#171c22;--ink:#e8edf3;--sub:#9aa6b5;--line:#2a323c;--accent:#7fb0ff;--accent-soft:#1c2a42;--chip:#232b35;--ok:#5fd39b;}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",Segoe UI,Roboto,sans-serif;line-height:1.55;font-size:15px;-webkit-text-size-adjust:100%}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+header.top{background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;flex-wrap:wrap}
+.brand{font-weight:700;color:var(--ink);font-size:16px;letter-spacing:-.01em}
+.brand small{color:var(--sub);font-weight:500;margin-left:6px;font-size:12px}
+nav.top a{color:var(--sub);margin-left:14px;font-size:13px;white-space:nowrap}
+nav.top a:hover{color:var(--accent)}
+main{padding:26px 0 60px}
+h1{font-size:28px;line-height:1.25;letter-spacing:-.02em;margin:0 0 8px}
+h2{font-size:19px;letter-spacing:-.01em;margin:34px 0 12px}
+h3{font-size:15px;margin:0 0 4px;letter-spacing:-.01em}
+.lede{color:var(--sub);margin:0 0 18px;max-width:820px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chip{display:inline-block;background:var(--chip);color:var(--sub);border-radius:999px;padding:3px 10px;font-size:12px;white-space:nowrap}
+.chip.ok{color:var(--ok)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card:hover{border-color:var(--accent)}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.card h2{margin:0;font-size:17px}
+.card h2 a{color:var(--ink)}
+.card p{margin:0;color:var(--sub);font-size:13.5px}
+.card .links{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;margin-top:auto;padding-top:6px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-width:120px;flex:1 1 120px}
+.stat b{display:block;font-size:22px;letter-spacing:-.02em}
+.stat span{color:var(--sub);font-size:12px}
+code,pre{font-family:var(--mono);font-size:12.5px}
+pre{background:#0d1117;color:#e6edf3;border-radius:10px;padding:14px 16px;overflow:auto;line-height:1.5;border:1px solid #222b36}
+:root:not(.dark) pre{background:#121821}
+code{background:var(--chip);padding:1px 5px;border-radius:4px}
+pre code{background:none;padding:0}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 10px}
+.toolbar input[type=search]{flex:1 1 240px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar select{padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar .count{color:var(--sub);font-size:12.5px;white-space:nowrap}
+.table-wrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{background:var(--chip);color:var(--sub);font-size:12px;font-weight:600;white-space:nowrap;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td.title{min-width:220px}
+td.title a{font-weight:600}
+td .sub{display:block;color:var(--sub);font-size:12.5px;margin-top:3px}
+td .lab{display:none}
+.badge{display:inline-block;font-size:11.5px;background:var(--chip);color:var(--sub);padding:1px 7px;border-radius:999px;margin-right:4px;white-space:nowrap}
+.answer{display:block;margin-top:5px;color:var(--ok);font-size:12.5px}
+.empty{padding:22px;text-align:center;color:var(--sub)}
+details.faq{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:8px 0}
+details.faq summary{cursor:pointer;font-weight:600}
+details.faq p{margin:8px 0 0;color:var(--sub)}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--sub);font-size:12.5px;background:var(--panel)}
+ul.sources{padding-left:18px;margin:6px 0}
+ul.sources li{margin:3px 0;font-size:13px}
+@media (max-width:760px){
+  h1{font-size:23px}
+  body{font-size:14.5px}
+  table,thead,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  .table-wrap{border:0;background:transparent;overflow:visible}
+  tr{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:6px 2px}
+  td{border:0;padding:6px 14px;display:grid;grid-template-columns:72px 1fr;gap:8px}
+  td.title{min-width:0;border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:4px;display:block}
+  td.title .lab{display:none}
+  td .lab{display:block;color:var(--sub);font-size:11.5px;padding-top:2px}
+  td > .v{min-width:0;overflow-wrap:anywhere}
+  td:empty{display:none}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "전국 지자체 출산·육아 지원금·혜택 DB", "description": "첫만남이용권, 부모급여, 아동수당, 임신·출산 진료비, 서울시 산후조리경비·임산부 교통비와 중랑구·주요 지자체 출산 지원을 공식 안내 기준으로 정리했습니다.", "url": "https://big-storage.github.io/kr-data-hub/datasets/childbirth-benefits/", "identifier": "childbirth-benefits", "version": "1.0", "dateModified": "2026-12-22T18:40:00+09:00", "inLanguage": "ko", "isAccessibleForFree": true, "creator": {"@type": "Organization", "name": "한국 로컬 데이터 허브", "url": "https://big-storage.github.io/kr-data-hub/"}, "keywords": ["출산지원금", "육아수당", "첫만남이용권", "부모급여", "아동수당", "산후조리비", "중랑구"], "license": "https://big-storage.github.io/kr-data-hub/datasets/childbirth-benefits/#이용-안내", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://big-storage.github.io/kr-data-hub/api/v1/childbirth-benefits.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://big-storage.github.io/kr-data-hub/data/childbirth-benefits.csv"}], "variableMeasured": ["id", "title", "category", "region", "summary", "deadline_or_schedule", "benefit_or_price", "conditions", "source_url", "verified_at"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebAPI", "name": "전국 지자체 출산·육아 지원금·혜택 DB JSON API", "description": "첫만남이용권, 부모급여, 아동수당, 임신·출산 진료비, 서울시 산후조리경비·임산부 교통비와 중랑구·주요 지자체 출산 지원을 공식 안내 기준으로 정리했습니다.", "url": "https://big-storage.github.io/kr-data-hub/api/v1/childbirth-benefits.json", "documentation": "https://big-storage.github.io/kr-data-hub/datasets/childbirth-benefits/", "termsOfService": "https://big-storage.github.io/kr-data-hub/llms.txt", "provider": {"@type": "Organization", "name": "한국 로컬 데이터 허브", "url": "https://big-storage.github.io/kr-data-hub/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "중랑형 출산축하용품은 언제 신청하나요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년 1월 1일 이후 출생아를 둔 가정으로, 출생일 기준 중랑구에 12개월 이상 주민등록을 두고 실제 거주 중이어야 합니다. 출생일로부터 6개월 이내에 신청하며, 동 주민센터에서 출생신고와 함께 신청하거나 중랑구청 홈페이지에서 온라인 신청할 수 있습니다. 10만 포인트로 전용 온라인몰의 육아용품 400여 종 가운데 고를 수 있습니다."}}, {"@type": "Question", "name": "부모급여는 언제까지 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년 기준 0~11개월 월 100만원, 12~23개월 월 50만원입니다. 출생일을 포함한 60일 안에 신청하면 출생한 달부터 소급 지급합니다. 어린이집을 이용하면 0세는 보육료를 뺀 차액 월 41만 6천원, 1세는 차액이 없습니다."}}, {"@type": "Question", "name": "아동수당은 몇 살까지 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년 3월 아동수당법 개정으로 2026년 만 9세 미만에서 2030년 만 13세 미만까지 매년 1세씩 지급 연령이 높아집니다. 2027년생은 만 13세가 되는 달 전까지 156개월분을 받습니다. 월 기본액은 수도권 10만원, 비수도권 10만 5천원, 인구감소지역 11만원, 특별지원 12만원입니다."}}, {"@type": "Question", "name": "서울시 산후조리경비는 얼마이고 어디에 쓰나요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년부터 첫째 100만원, 둘째 120만원, 셋째 이상 150만원(아이별 합산)입니다. 출산일부터 180일 안에 탄생육아 몽땅정보통에서 신청하고, 출산일부터 1년 되는 달 말일까지 서울에서 사용합니다. 산후조리원 기본 이용료에는 쓸 수 없습니다."}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../index.html">한국 로컬 데이터 허브 <small>KR Data Hub</small></a>
+  <nav class="top">
+    <a href="../../index.html#datasets">데이터셋</a>
+    <a href="../../api/v1/manifest.json">manifest.json</a>
+    <a href="../../llms.txt">llms.txt</a>
+    <a href="../../openapi.json">openapi.json</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+<p style="margin:0 0 6px"><a href="../../index.html">← 전체 데이터셋</a></p>
+<h1>전국 지자체 출산·육아 지원금·혜택 DB</h1>
+<p class="lede">첫만남이용권, 부모급여, 아동수당, 임신·출산 진료비, 서울시 산후조리경비·임산부 교통비와 중랑구·주요 지자체 출산 지원을 공식 안내 기준으로 정리했습니다.</p>
+<div class="meta-row">
+  <span class="chip">총 18건</span>
+  <span class="chip">갱신 2026-12-22T18:40:00+09:00</span>
+  <span class="chip">schema v1.0</span>
+  <span class="chip">확인일 기준 · 공개 출처만</span>
+</div>
+<div class="panel">
+  <h3>바로 받기</h3>
+  <p style="margin:4px 0 10px;color:var(--sub);font-size:13.5px">
+    JSON API <a href="../../api/v1/childbirth-benefits.json">/api/v1/childbirth-benefits.json</a> ·
+    CSV <a href="../../data/childbirth-benefits.csv">/data/childbirth-benefits.csv</a> ·
+    날짜별 스냅샷 <code>/api/v1/history/YYYY-MM-DD/childbirth-benefits.json</code> ·
+    전체 목록 <a href="../../api/v1/manifest.json">/api/v1/manifest.json</a>
+  </p>
+  <pre><code>curl -s https://big-storage.github.io/kr-data-hub/api/v1/childbirth-benefits.json | python3 -m json.tool | head -40</code></pre>
+</div>
+<h2 id="items">항목 18건</h2>
+<div class="toolbar">
+  <input type="search" id="q" placeholder="제목·지역·요약·조건 검색" aria-label="검색">
+  <select id="fCat" aria-label="분류 필터"><option value="">전체 분류</option><option value="국민지원">국민지원</option><option value="서울시">서울시</option><option value="지자체">지자체</option></select>
+  <select id="fReg" aria-label="지역 필터"><option value="">전체 지역</option><option value="경기">경기</option><option value="광주·전남">광주·전남</option><option value="대구">대구</option><option value="대전">대전</option><option value="부산">부산</option><option value="서울">서울</option><option value="서울 중랑구">서울 중랑구</option><option value="세종">세종</option><option value="울산">울산</option><option value="인천">인천</option><option value="전국">전국</option></select>
+  <span class="count" id="cnt">총 18건</span>
+</div>
+<div class="table-wrap">
+<table id="tbl">
+<thead><tr><th>항목</th><th>요약</th><th>기간·일정</th><th>혜택·가격</th><th>조건</th><th>확인일</th></tr></thead>
+<tbody>
+<tr data-q="첫만남이용권 국민지원 전국 출생아에게 국민행복카드 포인트로 일시 지급하는 첫만남 이용권(바우처). 2024년 1월 1일 이후 출생아 · 유흥·사행업종 등 일부 업종 제외, 온라인 구매 사용 가능" data-cat="국민지원" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.voucher.go.kr" rel="nofollow noopener" target="_blank">첫만남이용권</a><span class="sub"><span class="badge">국민지원</span><span class="badge">전국</span></span><span class="sub">국민행복카드(voucher.go.kr)</span></td><td><span class="lab">요약</span><div class="v">출생아에게 국민행복카드 포인트로 일시 지급하는 첫만남 이용권(바우처).</div></td><td><span class="lab">기간·일정</span><div class="v">출생일부터 2년이 되는 날까지 사용 · 신청은 출생일부터 1년 안</div></td><td><span class="lab">혜택·가격</span><div class="v">첫째 200만원, 둘째 이상 300만원(쌍둥이는 아이별 합산)</div></td><td><span class="lab">조건</span><div class="v">2024년 1월 1일 이후 출생아 · 유흥·사행업종 등 일부 업종 제외, 온라인 구매 사용 가능</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="부모급여 국민지원 전국 만 2세 미만(0~23개월) 모든 아동에게 소득 기준 없이 지급하는 부모급여. 소득 기준 없음 · 가정 양육은 현금, 어린이집 이용 시 보육료 차액" data-cat="국민지원" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.bokjiro.go.kr" rel="nofollow noopener" target="_blank">부모급여</a><span class="sub"><span class="badge">국민지원</span><span class="badge">전국</span></span><span class="sub">복지로(보건복지부)</span></td><td><span class="lab">요약</span><div class="v">만 2세 미만(0~23개월) 모든 아동에게 소득 기준 없이 지급하는 부모급여.</div></td><td><span class="lab">기간·일정</span><div class="v">출생일을 포함한 60일 안에 신청하면 출생한 달부터 소급 지급</div></td><td><span class="lab">혜택·가격</span><div class="v">0~11개월 월 100만원 · 12~23개월 월 50만원 · 어린이집 이용 시 0세 차액 월 41만 6천원</div></td><td><span class="lab">조건</span><div class="v">소득 기준 없음 · 가정 양육은 현금, 어린이집 이용 시 보육료 차액</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="아동수당 국민지원 전국 만 13세 미만까지 단계적으로 확대되는 월 아동수당. 2017년 이후 출생아는 만 13세까지 지급 대상 · 2027년생은 156개월분" data-cat="국민지원" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.bokjiro.go.kr" rel="nofollow noopener" target="_blank">아동수당</a><span class="sub"><span class="badge">국민지원</span><span class="badge">전국</span></span><span class="sub">복지로(보건복지부)</span></td><td><span class="lab">요약</span><div class="v">만 13세 미만까지 단계적으로 확대되는 월 아동수당.</div></td><td><span class="lab">기간·일정</span><div class="v">매월 25일 지급 · 2026년 만 9세 미만 → 2030년 만 13세 미만까지 매년 1세 확대</div></td><td><span class="lab">혜택·가격</span><div class="v">수도권 월 10만원 · 비수도권 10만 5천원 · 인구감소지역 11만원 · 특별지원 12만원(지역화폐 지급 시 +1만원)</div></td><td><span class="lab">조건</span><div class="v">2017년 이후 출생아는 만 13세까지 지급 대상 · 2027년생은 156개월분</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="임신·출산 진료비 바우처(국민행복카드) 국민지원 전국 임신 확인 건강보험 가입자·피부양자에게 병원·약국 사용 진료비를 지원. 임신이 확인된 건강보험 가입자·피부양자 · 임신 1회당" data-cat="국민지원" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.nhis.or.kr" rel="nofollow noopener" target="_blank">임신·출산 진료비 바우처(국민행복카드)</a><span class="sub"><span class="badge">국민지원</span><span class="badge">전국</span></span><span class="sub">국민건강보험공단</span></td><td><span class="lab">요약</span><div class="v">임신 확인 건강보험 가입자·피부양자에게 병원·약국 사용 진료비를 지원.</div></td><td><span class="lab">기간·일정</span><div class="v">카드 발급일부터 분만예정일(출산일)로부터 2년까지 사용</div></td><td><span class="lab">혜택·가격</span><div class="v">단태아 100만원 · 다태아 태아당 100만원(쌍둥이 200만원) · 분만취약지 30일 이상 거주 시 +20만원</div></td><td><span class="lab">조건</span><div class="v">임신이 확인된 건강보험 가입자·피부양자 · 임신 1회당</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="서울형 산후조리경비 서울시 서울 출산 가정에 산후조리비를 서울사랑상품권 등으로 지원하는 서울시 사업. 2026년 7월 1일부터 신청일 기준 서울 90일 이상 거주 요건 · 산후조리원 기본 이용료에는 사용 불가" data-cat="서울시" data-reg="서울"><td class="title"><span class="lab">항목</span><a href="https://umppa.seoul.go.kr" rel="nofollow noopener" target="_blank">서울형 산후조리경비</a><span class="sub"><span class="badge">서울시</span><span class="badge">서울</span></span><span class="sub">서울시 탄생육아 몽땅정보통</span></td><td><span class="lab">요약</span><div class="v">출산 가정에 산후조리비를 서울사랑상품권 등으로 지원하는 서울시 사업.</div></td><td><span class="lab">기간·일정</span><div class="v">출산일부터 180일 안에 신청 · 출산일부터 1년 되는 달 말일까지 서울에서 사용</div></td><td><span class="lab">혜택·가격</span><div class="v">첫째 100만원 · 둘째 120만원 · 셋째 이상 150만원(아이별 합산, 쌍태아 첫째 기준 220만원)</div></td><td><span class="lab">조건</span><div class="v">2026년 7월 1일부터 신청일 기준 서울 90일 이상 거주 요건 · 산후조리원 기본 이용료에는 사용 불가</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="서울시 임산부 교통비 서울시 서울 임산부에게 교통비를 지원하는 서울시 사업. 양육자녀 수와 태아 수를 합쳐 출생 순위를 정함 · 임산부 1인당" data-cat="서울시" data-reg="서울"><td class="title"><span class="lab">항목</span><a href="https://umppa.seoul.go.kr" rel="nofollow noopener" target="_blank">서울시 임산부 교통비</a><span class="sub"><span class="badge">서울시</span><span class="badge">서울</span></span><span class="sub">서울시 탄생육아 몽땅정보통</span></td><td><span class="lab">요약</span><div class="v">임산부에게 교통비를 지원하는 서울시 사업.</div></td><td><span class="lab">기간·일정</span><div class="v">임신 확인 후부터 출산 후 6개월 안에 신청</div></td><td><span class="lab">혜택·가격</span><div class="v">첫째 70만원 · 둘째 80만원 · 셋째 이상 100만원</div></td><td><span class="lab">조건</span><div class="v">양육자녀 수와 태아 수를 합쳐 출생 순위를 정함 · 임산부 1인당</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="서울형 가사서비스(조건부) 서울시 서울 맞벌이·다자녀 가정에 가사서비스 바우처를 제공하는 조건부 사업. 기준중위소득 180% 이하 + 12세 이하 자녀가 있는 맞벌이 가정 등" data-cat="서울시" data-reg="서울"><td class="title"><span class="lab">항목</span><a href="https://umppa.seoul.go.kr" rel="nofollow noopener" target="_blank">서울형 가사서비스(조건부)</a><span class="sub"><span class="badge">서울시</span><span class="badge">서울</span></span><span class="sub">서울시 탄생육아 몽땅정보통</span></td><td><span class="lab">요약</span><div class="v">맞벌이·다자녀 가정에 가사서비스 바우처를 제공하는 조건부 사업.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 신청 마감 · 2027년 공고 확인 필요</div></td><td><span class="lab">혜택·가격</span><div class="v">연 70만원 상당 바우처</div></td><td><span class="lab">조건</span><div class="v">기준중위소득 180% 이하 + 12세 이하 자녀가 있는 맞벌이 가정 등</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="서울시 35세 이상 임산부 의료비 서울시 서울 서울 거주 35세 이상 임산부에게 임신 1회당 의료비를 지원. 서울 거주 35세 이상 임산부" data-cat="서울시" data-reg="서울"><td class="title"><span class="lab">항목</span><a href="https://umppa.seoul.go.kr" rel="nofollow noopener" target="_blank">서울시 35세 이상 임산부 의료비</a><span class="sub"><span class="badge">서울시</span><span class="badge">서울</span></span><span class="sub">서울시 탄생육아 몽땅정보통</span></td><td><span class="lab">요약</span><div class="v">서울 거주 35세 이상 임산부에게 임신 1회당 의료비를 지원.</div></td><td><span class="lab">기간·일정</span><div class="v">임신 1회당 · 2027년 출산 예정자는 1992년생부터</div></td><td><span class="lab">혜택·가격</span><div class="v">최대 50만원</div></td><td><span class="lab">조건</span><div class="v">서울 거주 35세 이상 임산부</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="중랑형 출산축하용품(10만 포인트) 지자체 서울 중랑구 중랑구가 출산 가정에 전용 온라인몰 10만 포인트를 지급해 400여 종 육아용품 가운데 고르게 하는 사업. 2026년 1월 1일 이후 출생아 · 출생일 기준 중랑구 12개월 이상 주민등록·실제 거주 · 출생신고와 함께 동 주민센터 신청 또는 구청 홈페이지 온라인 신청" data-cat="지자체" data-reg="서울 중랑구"><td class="title"><span class="lab">항목</span><a href="https://www.yna.co.kr/view/AKR20260305100100004" rel="nofollow noopener" target="_blank">중랑형 출산축하용품(10만 포인트)</a><span class="sub"><span class="badge">지자체</span><span class="badge">서울 중랑구</span></span><span class="sub">중랑구청 보육지원과 02-2094-1792</span><span class="sub">문의 02-2094-1792</span></td><td><span class="lab">요약</span><div class="v">중랑구가 출산 가정에 전용 온라인몰 10만 포인트를 지급해 400여 종 육아용품 가운데 고르게 하는 사업.</div></td><td><span class="lab">기간·일정</span><div class="v">출생일로부터 6개월 이내 신청 · 거주 12개월 미만이면 12개월이 되는 날부터 6개월 내</div></td><td><span class="lab">혜택·가격</span><div class="v">10만 포인트(전용 온라인몰에서 현금처럼 사용, 선택 상품 가정 배송)</div></td><td><span class="lab">조건</span><div class="v">2026년 1월 1일 이후 출생아 · 출생일 기준 중랑구 12개월 이상 주민등록·실제 거주 · 출생신고와 함께 동 주민센터 신청 또는 구청 홈페이지 온라인 신청</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="부산광역시 출산지원금 지자체 부산 부산시 둘째부터 지급하는 출산지원금. 부산 거주 · 구·군 지원 별도" data-cat="지자체" data-reg="부산"><td class="title"><span class="lab">항목</span><a href="https://www.bokjiro.go.kr" rel="nofollow noopener" target="_blank">부산광역시 출산지원금</a><span class="sub"><span class="badge">지자체</span><span class="badge">부산</span></span><span class="sub">부산광역시</span></td><td><span class="lab">요약</span><div class="v">부산시 둘째부터 지급하는 출산지원금.</div></td><td><span class="lab">기간·일정</span><div class="v">출생 후 신청 · 현금 1회</div></td><td><span class="lab">혜택·가격</span><div class="v">둘째부터 아이 1명당 100만원</div></td><td><span class="lab">조건</span><div class="v">부산 거주 · 구·군 지원 별도</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="대구광역시 출생축하금 지자체 대구 대구시 둘째·셋째 이상 출생아에게 지급하는 출생축하금. 대구 거주 · 구·군 지원 별도" data-cat="지자체" data-reg="대구"><td class="title"><span class="lab">항목</span><a href="https://www.bokjiro.go.kr" rel="nofollow noopener" target="_blank">대구광역시 출생축하금</a><span class="sub"><span class="badge">지자체</span><span class="badge">대구</span></span><span class="sub">대구광역시</span></td><td><span class="lab">요약</span><div class="v">대구시 둘째·셋째 이상 출생아에게 지급하는 출생축하금.</div></td><td><span class="lab">기간·일정</span><div class="v">출생 후 신청 · 현금 1회</div></td><td><span class="lab">혜택·가격</span><div class="v">둘째 100만원 · 셋째 이상 200만원</div></td><td><span class="lab">조건</span><div class="v">대구 거주 · 구·군 지원 별도</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="인천시 천사지원금 지자체 인천 인천시가 1~7세 아이에게 매년 지역화폐로 지급하는 천사지원금. 인천 거주 · 생일 기준 1년 이상 거주" data-cat="지자체" data-reg="인천"><td class="title"><span class="lab">항목</span><a href="https://www.bokjiro.go.kr" rel="nofollow noopener" target="_blank">인천시 천사지원금</a><span class="sub"><span class="badge">지자체</span><span class="badge">인천</span></span><span class="sub">인천광역시</span></td><td><span class="lab">요약</span><div class="v">인천시가 1~7세 아이에게 매년 지역화폐로 지급하는 천사지원금.</div></td><td><span class="lab">기간·일정</span><div class="v">1~7세 매년 지급(생일 기준 1년 이상 거주)</div></td><td><span class="lab">혜택·가격</span><div class="v">매년 120만원 × 7년 = 총 840만원(인천e음 포인트)</div></td><td><span class="lab">조건</span><div class="v">인천 거주 · 생일 기준 1년 이상 거주</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="인천시 임산부 교통비 지자체 인천 인천시 임산부에게 교통비를 지원. 신청일 기준 인천 6개월 이상 거주" data-cat="지자체" data-reg="인천"><td class="title"><span class="lab">항목</span><a href="https://www.bokjiro.go.kr" rel="nofollow noopener" target="_blank">인천시 임산부 교통비</a><span class="sub"><span class="badge">지자체</span><span class="badge">인천</span></span><span class="sub">인천광역시</span></td><td><span class="lab">요약</span><div class="v">인천시 임산부에게 교통비를 지원.</div></td><td><span class="lab">기간·일정</span><div class="v">임신 12주~출산 후 90일 신청</div></td><td><span class="lab">혜택·가격</span><div class="v">임산부 1인당 50만원</div></td><td><span class="lab">조건</span><div class="v">신청일 기준 인천 6개월 이상 거주</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="광주·전남 출생가정 축하 상생카드 지자체 광주·전남 광주·전남통합특별시가 출생 가정에 지급하는 지역화폐. 광주·전남 거주" data-cat="지자체" data-reg="광주·전남"><td class="title"><span class="lab">항목</span><a href="https://www.bokjiro.go.kr" rel="nofollow noopener" target="_blank">광주·전남 출생가정 축하 상생카드</a><span class="sub"><span class="badge">지자체</span><span class="badge">광주·전남</span></span><span class="sub">광주·전남통합특별시</span></td><td><span class="lab">요약</span><div class="v">광주·전남통합특별시가 출생 가정에 지급하는 지역화폐.</div></td><td><span class="lab">기간·일정</span><div class="v">첫째는 출생 시 · 둘째부터는 만 1세에 지급</div></td><td><span class="lab">혜택·가격</span><div class="v">아이 1명당 50만원</div></td><td><span class="lab">조건</span><div class="v">광주·전남 거주</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="대전형 양육기본수당 지자체 대전 대전시가 0~35개월 아이에게 지급하는 양육기본수당. 대전 거주 · 구청 지원 별도" data-cat="지자체" data-reg="대전"><td class="title"><span class="lab">항목</span><a href="https://www.bokjiro.go.kr" rel="nofollow noopener" target="_blank">대전형 양육기본수당</a><span class="sub"><span class="badge">지자체</span><span class="badge">대전</span></span><span class="sub">대전광역시</span></td><td><span class="lab">요약</span><div class="v">대전시가 0~35개월 아이에게 지급하는 양육기본수당.</div></td><td><span class="lab">기간·일정</span><div class="v">월 지급 · 0~35개월</div></td><td><span class="lab">혜택·가격</span><div class="v">0~23개월 월 15만원 · 24~35개월 월 30만원(아이 1명당 총 720만원)</div></td><td><span class="lab">조건</span><div class="v">대전 거주 · 구청 지원 별도</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="울산광역시 산후조리비 지자체 울산 울산시가 아이 1명당 지급하는 산후조리비. 울산 거주 · 구·군 지원 별도" data-cat="지자체" data-reg="울산"><td class="title"><span class="lab">항목</span><a href="https://www.bokjiro.go.kr" rel="nofollow noopener" target="_blank">울산광역시 산후조리비</a><span class="sub"><span class="badge">지자체</span><span class="badge">울산</span></span><span class="sub">울산광역시</span></td><td><span class="lab">요약</span><div class="v">울산시가 아이 1명당 지급하는 산후조리비.</div></td><td><span class="lab">기간·일정</span><div class="v">출생 후 신청 · 현금 1회</div></td><td><span class="lab">혜택·가격</span><div class="v">아이 1명당 50만원</div></td><td><span class="lab">조건</span><div class="v">울산 거주 · 구·군 지원 별도</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="세종특별자치시 출산지원금 지자체 세종 세종시가 아이 1명당 지역화폐로 지급하는 출산지원금. 세종 거주" data-cat="지자체" data-reg="세종"><td class="title"><span class="lab">항목</span><a href="https://www.bokjiro.go.kr" rel="nofollow noopener" target="_blank">세종특별자치시 출산지원금</a><span class="sub"><span class="badge">지자체</span><span class="badge">세종</span></span><span class="sub">세종특별자치시</span></td><td><span class="lab">요약</span><div class="v">세종시가 아이 1명당 지역화폐로 지급하는 출산지원금.</div></td><td><span class="lab">기간·일정</span><div class="v">출생 후 신청 · 1회</div></td><td><span class="lab">혜택·가격</span><div class="v">아이 1명당 120만원(지역화폐 여민전)</div></td><td><span class="lab">조건</span><div class="v">세종 거주</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="경기도 산후조리비 지자체 경기 경기도가 아이 1명당 지역화폐로 지급하는 산후조리비. 경기도 거주 · 2027년생 지급 여부는 도 예산 편성 결과 확인 필요" data-cat="지자체" data-reg="경기"><td class="title"><span class="lab">항목</span><a href="https://www.bokjiro.go.kr" rel="nofollow noopener" target="_blank">경기도 산후조리비</a><span class="sub"><span class="badge">지자체</span><span class="badge">경기</span></span><span class="sub">경기도</span></td><td><span class="lab">요약</span><div class="v">경기도가 아이 1명당 지역화폐로 지급하는 산후조리비.</div></td><td><span class="lab">기간·일정</span><div class="v">출생 후 12개월 내 신청(경기민원24·주민센터) · 2026-12-31 출생아까지 확정, 2027년생은 미정</div></td><td><span class="lab">혜택·가격</span><div class="v">아이 1명당 지역화폐 50만원</div></td><td><span class="lab">조건</span><div class="v">경기도 거주 · 2027년생 지급 여부는 도 예산 편성 결과 확인 필요</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+</tbody>
+</table>
+<div class="empty" id="empty" hidden>조건에 맞는 항목이 없습니다.</div>
+</div>
+<h2 id="faq">자주 묻는 질문</h2>
+<details class="faq"><summary>중랑형 출산축하용품은 언제 신청하나요?</summary><p>2026년 1월 1일 이후 출생아를 둔 가정으로, 출생일 기준 중랑구에 12개월 이상 주민등록을 두고 실제 거주 중이어야 합니다. 출생일로부터 6개월 이내에 신청하며, 동 주민센터에서 출생신고와 함께 신청하거나 중랑구청 홈페이지에서 온라인 신청할 수 있습니다. 10만 포인트로 전용 온라인몰의 육아용품 400여 종 가운데 고를 수 있습니다.</p></details>
+<details class="faq"><summary>부모급여는 언제까지 받나요?</summary><p>2026년 기준 0~11개월 월 100만원, 12~23개월 월 50만원입니다. 출생일을 포함한 60일 안에 신청하면 출생한 달부터 소급 지급합니다. 어린이집을 이용하면 0세는 보육료를 뺀 차액 월 41만 6천원, 1세는 차액이 없습니다.</p></details>
+<details class="faq"><summary>아동수당은 몇 살까지 받나요?</summary><p>2026년 3월 아동수당법 개정으로 2026년 만 9세 미만에서 2030년 만 13세 미만까지 매년 1세씩 지급 연령이 높아집니다. 2027년생은 만 13세가 되는 달 전까지 156개월분을 받습니다. 월 기본액은 수도권 10만원, 비수도권 10만 5천원, 인구감소지역 11만원, 특별지원 12만원입니다.</p></details>
+<details class="faq"><summary>서울시 산후조리경비는 얼마이고 어디에 쓰나요?</summary><p>2026년부터 첫째 100만원, 둘째 120만원, 셋째 이상 150만원(아이별 합산)입니다. 출산일부터 180일 안에 탄생육아 몽땅정보통에서 신청하고, 출산일부터 1년 되는 달 말일까지 서울에서 사용합니다. 산후조리원 기본 이용료에는 쓸 수 없습니다.</p></details>
+<h2 id="sources">출처</h2>
+<ul class="sources"><li><a href="https://www.bokjiro.go.kr" rel="nofollow noopener" target="_blank">복지로(보건복지부)</a></li>
+<li><a href="https://www.voucher.go.kr" rel="nofollow noopener" target="_blank">국민행복카드 — 첫만남 이용권(voucher.go.kr)</a></li>
+<li><a href="https://www.nhis.or.kr" rel="nofollow noopener" target="_blank">국민건강보험공단 — 임신·출산 진료비 지원</a></li>
+<li><a href="https://umppa.seoul.go.kr" rel="nofollow noopener" target="_blank">서울시 탄생육아 몽땅정보통</a></li>
+<li><a href="https://www.yna.co.kr/view/AKR20260305100100004" rel="nofollow noopener" target="_blank">연합뉴스 — 중랑구 중랑형 출산축하용품 지원(2026-03-05)</a></li></ul>
+<h2 id="이용-안내">이용 안내</h2>
+<p style="color:var(--sub);font-size:13.5px">모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.</p>
+</div></main>
+<script>
+(function(){
+  var q=document.getElementById('q'),fc=document.getElementById('fCat'),fr=document.getElementById('fReg'),cnt=document.getElementById('cnt'),empty=document.getElementById('empty');
+  var rows=[].slice.call(document.querySelectorAll('#tbl tbody tr'));
+  function apply(){
+    var t=q.value.trim().toLowerCase(),c=fc.value,r=fr.value,n=0;
+    rows.forEach(function(tr){
+      var ok=(!t||tr.dataset.q.indexOf(t)>-1)&&(!c||tr.dataset.cat===c)&&(!r||tr.dataset.reg===r);
+      tr.style.display=ok?'':'none'; if(ok)n++;
+    });
+    cnt.textContent='총 '+n+'건'; empty.hidden=n>0;
+  }
+  q.addEventListener('input',apply);fc.addEventListener('change',apply);fr.addEventListener('change',apply);
+})();
+</script>
+<footer><div class="wrap">
+  <p>한국 로컬 데이터 허브 · 공개 출처에서 확인한 사실만 정리합니다. 항목마다 확인일(verified_at)과 원문 링크(source_url)가 있습니다. 신청·이용 전에 원문의 최신 조건을 확인하세요.</p>
+  <p>API·AI 안내: <a href="../../llms.txt">llms.txt</a> · <a href="../../llms-full.txt">llms-full.txt</a> · <a href="../../openapi.json">openapi.json</a> · <a href="../../api/v1/manifest.json">manifest.json</a> · <a href="../../sitemap.xml">sitemap.xml</a></p>
+</div></footer>
+</body>
+</html>

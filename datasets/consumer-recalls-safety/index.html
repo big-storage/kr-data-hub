@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>식약처·소비자원 제품 리콜·위해정보 요약 DB — 한국 로컬 데이터 허브</title>
+<meta name="description" content="식품의약품안전처 회수·판매중지 공고, 소비자24 리콜뉴스, 산업통상부·국토교통부 리콜 정보 가운데 2026년 11~12월 최근 공개분을 제품명·업체·바코드·사유와 함께 정리했습니다.">
+<link rel="canonical" href="https://big-storage.github.io/kr-data-hub/datasets/consumer-recalls-safety/">
+<meta property="og:title" content="식약처·소비자원 제품 리콜·위해정보 요약 DB — 한국 로컬 데이터 허브">
+<meta property="og:description" content="식품의약품안전처 회수·판매중지 공고, 소비자24 리콜뉴스, 산업통상부·국토교통부 리콜 정보 가운데 2026년 11~12월 최근 공개분을 제품명·업체·바코드·사유와 함께 정리했습니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://big-storage.github.io/kr-data-hub/datasets/consumer-recalls-safety/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<style>
+:root{--bg:#f6f7f9;--panel:#ffffff;--ink:#14181f;--sub:#55606f;--line:#dde2e8;--accent:#1558d6;--accent-soft:#e8f0fe;--chip:#eef1f5;--ok:#0b7a4b;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+@media (prefers-color-scheme: dark){:root{--bg:#0f1216;--panel:#171c22;--ink:#e8edf3;--sub:#9aa6b5;--line:#2a323c;--accent:#7fb0ff;--accent-soft:#1c2a42;--chip:#232b35;--ok:#5fd39b;}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",Segoe UI,Roboto,sans-serif;line-height:1.55;font-size:15px;-webkit-text-size-adjust:100%}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+header.top{background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;flex-wrap:wrap}
+.brand{font-weight:700;color:var(--ink);font-size:16px;letter-spacing:-.01em}
+.brand small{color:var(--sub);font-weight:500;margin-left:6px;font-size:12px}
+nav.top a{color:var(--sub);margin-left:14px;font-size:13px;white-space:nowrap}
+nav.top a:hover{color:var(--accent)}
+main{padding:26px 0 60px}
+h1{font-size:28px;line-height:1.25;letter-spacing:-.02em;margin:0 0 8px}
+h2{font-size:19px;letter-spacing:-.01em;margin:34px 0 12px}
+h3{font-size:15px;margin:0 0 4px;letter-spacing:-.01em}
+.lede{color:var(--sub);margin:0 0 18px;max-width:820px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chip{display:inline-block;background:var(--chip);color:var(--sub);border-radius:999px;padding:3px 10px;font-size:12px;white-space:nowrap}
+.chip.ok{color:var(--ok)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card:hover{border-color:var(--accent)}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.card h2{margin:0;font-size:17px}
+.card h2 a{color:var(--ink)}
+.card p{margin:0;color:var(--sub);font-size:13.5px}
+.card .links{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;margin-top:auto;padding-top:6px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-width:120px;flex:1 1 120px}
+.stat b{display:block;font-size:22px;letter-spacing:-.02em}
+.stat span{color:var(--sub);font-size:12px}
+code,pre{font-family:var(--mono);font-size:12.5px}
+pre{background:#0d1117;color:#e6edf3;border-radius:10px;padding:14px 16px;overflow:auto;line-height:1.5;border:1px solid #222b36}
+:root:not(.dark) pre{background:#121821}
+code{background:var(--chip);padding:1px 5px;border-radius:4px}
+pre code{background:none;padding:0}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 10px}
+.toolbar input[type=search]{flex:1 1 240px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar select{padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar .count{color:var(--sub);font-size:12.5px;white-space:nowrap}
+.table-wrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{background:var(--chip);color:var(--sub);font-size:12px;font-weight:600;white-space:nowrap;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td.title{min-width:220px}
+td.title a{font-weight:600}
+td .sub{display:block;color:var(--sub);font-size:12.5px;margin-top:3px}
+td .lab{display:none}
+.badge{display:inline-block;font-size:11.5px;background:var(--chip);color:var(--sub);padding:1px 7px;border-radius:999px;margin-right:4px;white-space:nowrap}
+.answer{display:block;margin-top:5px;color:var(--ok);font-size:12.5px}
+.empty{padding:22px;text-align:center;color:var(--sub)}
+details.faq{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:8px 0}
+details.faq summary{cursor:pointer;font-weight:600}
+details.faq p{margin:8px 0 0;color:var(--sub)}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--sub);font-size:12.5px;background:var(--panel)}
+ul.sources{padding-left:18px;margin:6px 0}
+ul.sources li{margin:3px 0;font-size:13px}
+@media (max-width:760px){
+  h1{font-size:23px}
+  body{font-size:14.5px}
+  table,thead,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  .table-wrap{border:0;background:transparent;overflow:visible}
+  tr{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:6px 2px}
+  td{border:0;padding:6px 14px;display:grid;grid-template-columns:72px 1fr;gap:8px}
+  td.title{min-width:0;border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:4px;display:block}
+  td.title .lab{display:none}
+  td .lab{display:block;color:var(--sub);font-size:11.5px;padding-top:2px}
+  td > .v{min-width:0;overflow-wrap:anywhere}
+  td:empty{display:none}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "식약처·소비자원 제품 리콜·위해정보 요약 DB", "description": "식품의약품안전처 회수·판매중지 공고, 소비자24 리콜뉴스, 산업통상부·국토교통부 리콜 정보 가운데 2026년 11~12월 최근 공개분을 제품명·업체·바코드·사유와 함께 정리했습니다.", "url": "https://big-storage.github.io/kr-data-hub/datasets/consumer-recalls-safety/", "identifier": "consumer-recalls-safety", "version": "1.0", "dateModified": "2026-12-22T18:40:00+09:00", "inLanguage": "ko", "isAccessibleForFree": true, "creator": {"@type": "Organization", "name": "한국 로컬 데이터 허브", "url": "https://big-storage.github.io/kr-data-hub/"}, "keywords": ["리콜", "회수", "식약처", "소비자원", "식품안전나라", "안전"], "license": "https://big-storage.github.io/kr-data-hub/datasets/consumer-recalls-safety/#이용-안내", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://big-storage.github.io/kr-data-hub/api/v1/consumer-recalls-safety.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://big-storage.github.io/kr-data-hub/data/consumer-recalls-safety.csv"}], "variableMeasured": ["id", "title", "category", "region", "summary", "deadline_or_schedule", "benefit_or_price", "conditions", "source_url", "verified_at"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebAPI", "name": "식약처·소비자원 제품 리콜·위해정보 요약 DB JSON API", "description": "식품의약품안전처 회수·판매중지 공고, 소비자24 리콜뉴스, 산업통상부·국토교통부 리콜 정보 가운데 2026년 11~12월 최근 공개분을 제품명·업체·바코드·사유와 함께 정리했습니다.", "url": "https://big-storage.github.io/kr-data-hub/api/v1/consumer-recalls-safety.json", "documentation": "https://big-storage.github.io/kr-data-hub/datasets/consumer-recalls-safety/", "termsOfService": "https://big-storage.github.io/kr-data-hub/llms.txt", "provider": {"@type": "Organization", "name": "한국 로컬 데이터 허브", "url": "https://big-storage.github.io/kr-data-hub/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "회수 등급 1등급과 3등급은 어떻게 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "식품위생법 시행규칙 별표 18의 회수 등급으로, 1등급은 섭취 시 위해가 발생할 우려가 큰 경우, 3등급은 위해가 낮거나 표시 기준 위반 등에 해당하는 경우입니다. 등급과 사유는 식약처 원문을 그대로 따랐습니다."}}, {"@type": "Question", "name": "리콜 제품을 이미 샀다면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "식품안전나라 안내에 따라 구입처에 반품하거나 회수업체에 문의하세요. 적절한 조치가 되지 않으면 소비자24를 통해 피해구제를 신청할 수 있습니다."}}, {"@type": "Question", "name": "영유아 제품 리콜은 따로 확인할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "산업통상부가 2026-12-03 겨울철 유·아동용 섬유제품과 전기매트 등 26개 제품에 리콜명령을 내렸습니다. 제품별 상세 목록은 소비자24 리콜뉴스 원문에서 확인하세요."}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../index.html">한국 로컬 데이터 허브 <small>KR Data Hub</small></a>
+  <nav class="top">
+    <a href="../../index.html#datasets">데이터셋</a>
+    <a href="../../api/v1/manifest.json">manifest.json</a>
+    <a href="../../llms.txt">llms.txt</a>
+    <a href="../../openapi.json">openapi.json</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+<p style="margin:0 0 6px"><a href="../../index.html">← 전체 데이터셋</a></p>
+<h1>식약처·소비자원 제품 리콜·위해정보 요약 DB</h1>
+<p class="lede">식품의약품안전처 회수·판매중지 공고, 소비자24 리콜뉴스, 산업통상부·국토교통부 리콜 정보 가운데 2026년 11~12월 최근 공개분을 제품명·업체·바코드·사유와 함께 정리했습니다.</p>
+<div class="meta-row">
+  <span class="chip">총 23건</span>
+  <span class="chip">갱신 2026-12-22T18:40:00+09:00</span>
+  <span class="chip">schema v1.0</span>
+  <span class="chip">확인일 기준 · 공개 출처만</span>
+</div>
+<div class="panel">
+  <h3>바로 받기</h3>
+  <p style="margin:4px 0 10px;color:var(--sub);font-size:13.5px">
+    JSON API <a href="../../api/v1/consumer-recalls-safety.json">/api/v1/consumer-recalls-safety.json</a> ·
+    CSV <a href="../../data/consumer-recalls-safety.csv">/data/consumer-recalls-safety.csv</a> ·
+    날짜별 스냅샷 <code>/api/v1/history/YYYY-MM-DD/consumer-recalls-safety.json</code> ·
+    전체 목록 <a href="../../api/v1/manifest.json">/api/v1/manifest.json</a>
+  </p>
+  <pre><code>curl -s https://big-storage.github.io/kr-data-hub/api/v1/consumer-recalls-safety.json | python3 -m json.tool | head -40</code></pre>
+</div>
+<h2 id="items">항목 23건</h2>
+<div class="toolbar">
+  <input type="search" id="q" placeholder="제목·지역·요약·조건 검색" aria-label="검색">
+  <select id="fCat" aria-label="분류 필터"><option value="">전체 분류</option><option value="국토교통부">국토교통부</option><option value="산업통상부">산업통상부</option><option value="식약처 회수">식약처 회수</option><option value="조회 포털">조회 포털</option></select>
+  <select id="fReg" aria-label="지역 필터"><option value="">전체 지역</option><option value="전국">전국</option></select>
+  <span class="count" id="cnt">총 23건</span>
+</div>
+<div class="table-wrap">
+<table id="tbl">
+<thead><tr><th>항목</th><th>요약</th><th>기간·일정</th><th>혜택·가격</th><th>조건</th><th>확인일</th></tr></thead>
+<tbody>
+<tr data-q="개인용혈당측정시스템 부적합 제품 회수 식약처 회수 전국 식품의약품안전처가 2026-12-22 공개한 개인용혈당측정시스템 부적합 제품 회수 공고. 식약처 공고 원문에서 제품명·업체·로트 확인" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do" rel="nofollow noopener" target="_blank">개인용혈당측정시스템 부적합 제품 회수</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span></td><td><span class="lab">요약</span><div class="v">식품의약품안전처가 2026-12-22 공개한 개인용혈당측정시스템 부적합 제품 회수 공고.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-22 공고</div></td><td><span class="lab">혜택·가격</span><div class="v">회수·판매중지</div></td><td><span class="lab">조건</span><div class="v">식약처 공고 원문에서 제품명·업체·로트 확인</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="알레르기 유발물질 미표시 체중조절용 조제식품 회수 식약처 회수 전국 알레르기 유발물질 표시가 빠진 체중조절용 조제식품 회수 조치. 식약처 공고 원문 확인" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do" rel="nofollow noopener" target="_blank">알레르기 유발물질 미표시 체중조절용 조제식품 회수</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span></td><td><span class="lab">요약</span><div class="v">알레르기 유발물질 표시가 빠진 체중조절용 조제식품 회수 조치.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-18 공고</div></td><td><span class="lab">혜택·가격</span><div class="v">회수·판매중지</div></td><td><span class="lab">조건</span><div class="v">식약처 공고 원문 확인</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="프로틴 피스타치오 초코 식약처 회수 전국 지도점검 회수사유 적발로 회수된 프로틴 제품. 리콜등급 1등급. 업체 (주)리빙라이프 · 바코드 8800341680334 · 연락처 031-769-8763 · 경기 광주시 곤지암읍" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201" rel="nofollow noopener" target="_blank">프로틴 피스타치오 초코</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span><span class="sub">문의 031-769-8763</span></td><td><span class="lab">요약</span><div class="v">지도점검 회수사유 적발로 회수된 프로틴 제품. 리콜등급 1등급.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-17 공고 · 소비기한 2028-03-10</div></td><td><span class="lab">혜택·가격</span><div class="v">1등급 회수</div></td><td><span class="lab">조건</span><div class="v">업체 (주)리빙라이프 · 바코드 8800341680334 · 연락처 031-769-8763 · 경기 광주시 곤지암읍</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="비타장아찌 식약처 회수 전국 정부수거 부적합으로 회수된 장아찌 제품. 리콜등급 3등급. 업체 주식회사 일미농수산 · 바코드 8801253121700 · 세종 조치원읍" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201" rel="nofollow noopener" target="_blank">비타장아찌</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span></td><td><span class="lab">요약</span><div class="v">정부수거 부적합으로 회수된 장아찌 제품. 리콜등급 3등급.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-17 공고 · 소비기한 2027-04-30</div></td><td><span class="lab">혜택·가격</span><div class="v">3등급 회수</div></td><td><span class="lab">조건</span><div class="v">업체 주식회사 일미농수산 · 바코드 8801253121700 · 세종 조치원읍</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="쏘팔메토 스트롱 m 식약처 회수 전국 정부수거 부적합으로 회수된 건강기능식품. 리콜등급 3등급. 업체 네이쳐스바이젠(주) · 바코드 0669416491958 · 서울 강남구" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201" rel="nofollow noopener" target="_blank">쏘팔메토 스트롱 M</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span></td><td><span class="lab">요약</span><div class="v">정부수거 부적합으로 회수된 건강기능식품. 리콜등급 3등급.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-16 공고 · 소비기한 2029-05-28</div></td><td><span class="lab">혜택·가격</span><div class="v">3등급 회수</div></td><td><span class="lab">조건</span><div class="v">업체 네이쳐스바이젠(주) · 바코드 0669416491958 · 서울 강남구</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="알레르기 유발물질 미표시 &#x27;양념육&#x27; 회수 식약처 회수 전국 알레르기 유발물질이 표시되지 않은 양념육 회수 조치. 식약처 공고 원문 확인" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do" rel="nofollow noopener" target="_blank">알레르기 유발물질 미표시 &#x27;양념육&#x27; 회수</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span></td><td><span class="lab">요약</span><div class="v">알레르기 유발물질이 표시되지 않은 양념육 회수 조치.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-14 공고</div></td><td><span class="lab">혜택·가격</span><div class="v">회수·판매중지</div></td><td><span class="lab">조건</span><div class="v">식약처 공고 원문 확인</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="양념돼지갈비(태광푸드) 식약처 회수 전국 지도점검에서 회수사유가 적발된 양념돼지갈비. 리콜등급 1등급. 업체 태광푸드 · 전남광주통합특별시 나주시 건재로 196 · 연락처 1899-0106" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201" rel="nofollow noopener" target="_blank">양념돼지갈비(태광푸드)</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span><span class="sub">문의 1899-0106</span></td><td><span class="lab">요약</span><div class="v">지도점검에서 회수사유가 적발된 양념돼지갈비. 리콜등급 1등급.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-11 공고 · 제조일자 2025-12-12~2026-12-09 · 소비기한 제조일부터 1년</div></td><td><span class="lab">혜택·가격</span><div class="v">1등급 회수</div></td><td><span class="lab">조건</span><div class="v">업체 태광푸드 · 전남광주통합특별시 나주시 건재로 196 · 연락처 1899-0106</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="에이밸런스(포항바이오파크) 식약처 회수 전국 정부수거 부적합으로 회수된 제품. 리콜등급 3등급. 업체 포항바이오파크 · 바코드 8809292031349 · 경북 포항시 남구 섬안로 185 · 연락처 054-255-9500" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201" rel="nofollow noopener" target="_blank">에이밸런스(포항바이오파크)</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span><span class="sub">문의 054-255-9500</span></td><td><span class="lab">요약</span><div class="v">정부수거 부적합으로 회수된 제품. 리콜등급 3등급.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-09 공고 · 소비기한 2027-05-21</div></td><td><span class="lab">혜택·가격</span><div class="v">3등급 회수</div></td><td><span class="lab">조건</span><div class="v">업체 포항바이오파크 · 바코드 8809292031349 · 경북 포항시 남구 섬안로 185 · 연락처 054-255-9500</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="묵은지 김치찌개(오색만찬 푸드랩) 식약처 회수 전국 자가품질검사 부적합으로 회수된 즉석조리식품. 리콜등급 3등급. 업체 (주)오색만찬 푸드랩 · 바코드 8800291930008 · 경기 고양시 일산동구 · 연락처 031-906-0040" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201" rel="nofollow noopener" target="_blank">묵은지 김치찌개(오색만찬 푸드랩)</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span><span class="sub">문의 031-906-0040</span></td><td><span class="lab">요약</span><div class="v">자가품질검사 부적합으로 회수된 즉석조리식품. 리콜등급 3등급.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-08 공고 · 소비기한 2027-11-18</div></td><td><span class="lab">혜택·가격</span><div class="v">3등급 회수</div></td><td><span class="lab">조건</span><div class="v">업체 (주)오색만찬 푸드랩 · 바코드 8800291930008 · 경기 고양시 일산동구 · 연락처 031-906-0040</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="무신고 소분·판매 &#x27;과·채가공품&#x27; 회수 식약처 회수 전국 무신고로 소분·판매된 과·채가공품 회수 조치. 식약처 공고 원문 확인" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do" rel="nofollow noopener" target="_blank">무신고 소분·판매 &#x27;과·채가공품&#x27; 회수</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span></td><td><span class="lab">요약</span><div class="v">무신고로 소분·판매된 과·채가공품 회수 조치.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-07 공고</div></td><td><span class="lab">혜택·가격</span><div class="v">회수·판매중지</div></td><td><span class="lab">조건</span><div class="v">식약처 공고 원문 확인</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="냉동 브로콜리믹스(frozen broccoli mix) 식약처 회수 전국 지도점검 회수사유 적발로 회수된 냉동 채소 제품. 리콜등급 1등급. 업체 조이글로벌 · 바코드 8809802601802 · 전북 익산시 마동" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201" rel="nofollow noopener" target="_blank">냉동 브로콜리믹스(Frozen Broccoli mix)</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span></td><td><span class="lab">요약</span><div class="v">지도점검 회수사유 적발로 회수된 냉동 채소 제품. 리콜등급 1등급.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-04 공고 · 제조일자 2026-03-12~2026-09-22 · 소비기한 제조일부터 36개월</div></td><td><span class="lab">혜택·가격</span><div class="v">1등급 회수</div></td><td><span class="lab">조건</span><div class="v">업체 조이글로벌 · 바코드 8809802601802 · 전북 익산시 마동</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="마루터 목장 플레인 요거트 식약처 회수 전국 자가품질검사 부적합으로 회수된 요거트. 리콜등급 3등급. 업체 마루터 치즈 · 바코드 8809627100177 · 경기 양평군 개군면" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201" rel="nofollow noopener" target="_blank">마루터 목장 플레인 요거트</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span></td><td><span class="lab">요약</span><div class="v">자가품질검사 부적합으로 회수된 요거트. 리콜등급 3등급.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-03 공고 · 소비기한 2026-12-25</div></td><td><span class="lab">혜택·가격</span><div class="v">3등급 회수</div></td><td><span class="lab">조건</span><div class="v">업체 마루터 치즈 · 바코드 8809627100177 · 경기 양평군 개군면</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="천미 조선된장(삼한식품) 식약처 회수 전국 자가품질검사 부적합으로 회수된 된장. 리콜등급 3등급. 업체 삼한식품 · 바코드 8803886720256 · 경기 여주시 가남읍 · 연락처 031-882-2873" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201" rel="nofollow noopener" target="_blank">천미 조선된장(삼한식품)</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span><span class="sub">문의 031-882-2873</span></td><td><span class="lab">요약</span><div class="v">자가품질검사 부적합으로 회수된 된장. 리콜등급 3등급.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-03 공고 · 소비기한 2028-04-28</div></td><td><span class="lab">혜택·가격</span><div class="v">3등급 회수</div></td><td><span class="lab">조건</span><div class="v">업체 삼한식품 · 바코드 8803886720256 · 경기 여주시 가남읍 · 연락처 031-882-2873</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="알레르기 유발물질 미표시 &#x27;즉석조리식품&#x27; 회수 식약처 회수 전국 알레르기 유발물질이 표시되지 않은 즉석조리식품 회수 조치. 식약처 공고 원문 확인" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do" rel="nofollow noopener" target="_blank">알레르기 유발물질 미표시 &#x27;즉석조리식품&#x27; 회수</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span></td><td><span class="lab">요약</span><div class="v">알레르기 유발물질이 표시되지 않은 즉석조리식품 회수 조치.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-03 공고</div></td><td><span class="lab">혜택·가격</span><div class="v">회수·판매중지</div></td><td><span class="lab">조건</span><div class="v">식약처 공고 원문 확인</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="오직자연만담은 한우미역국(연꽃마을) 식약처 회수 전국 지도점검 회수사유 적발로 회수된 즉석조리식품. 리콜등급 1등급. 같은 업체 계란북엇국·시래기된장국도 회수. 업체 농업회사법인 주식회사 연꽃마을 · 바코드 8809060041440 · 경기 이천시 부발읍 · 연락처 031-634-6242" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201" rel="nofollow noopener" target="_blank">오직자연만담은 한우미역국(연꽃마을)</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span><span class="sub">문의 031-634-6242</span></td><td><span class="lab">요약</span><div class="v">지도점검 회수사유 적발로 회수된 즉석조리식품. 리콜등급 1등급. 같은 업체 계란북엇국·시래기된장국도 회수.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-02 공고 · 소비기한 2027-04-01~2028-06-11 등</div></td><td><span class="lab">혜택·가격</span><div class="v">1등급 회수</div></td><td><span class="lab">조건</span><div class="v">업체 농업회사법인 주식회사 연꽃마을 · 바코드 8809060041440 · 경기 이천시 부발읍 · 연락처 031-634-6242</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="복숭아아이스티(대상다이브스) 식약처 회수 전국 자가품질검사 부적합으로 회수된 음료. 리콜등급 3등급. 업체 주식회사 대상다이브스 · 바코드 8801052018362 · 충남 논산시 성동면 · 연락처 041-733-0962" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201" rel="nofollow noopener" target="_blank">복숭아아이스티(대상다이브스)</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span><span class="sub">문의 041-733-0962</span></td><td><span class="lab">요약</span><div class="v">자가품질검사 부적합으로 회수된 음료. 리콜등급 3등급.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-02 공고 · 소비기한 2028-05-08</div></td><td><span class="lab">혜택·가격</span><div class="v">3등급 회수</div></td><td><span class="lab">조건</span><div class="v">업체 주식회사 대상다이브스 · 바코드 8801052018362 · 충남 논산시 성동면 · 연락처 041-733-0962</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="알레르기 미표시 &#x27;건강기능식품&#x27; 회수 식약처 회수 전국 알레르기 유발물질 표시가 빠진 건강기능식품 회수 조치. 식약처 공고 원문 확인" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do" rel="nofollow noopener" target="_blank">알레르기 미표시 &#x27;건강기능식품&#x27; 회수</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span></td><td><span class="lab">요약</span><div class="v">알레르기 유발물질 표시가 빠진 건강기능식품 회수 조치.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-11-30 공고</div></td><td><span class="lab">혜택·가격</span><div class="v">회수·판매중지</div></td><td><span class="lab">조건</span><div class="v">식약처 공고 원문 확인</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="벤조피렌 초과 검출 &#x27;향미유&#x27; 회수 식약처 회수 전국 벤조피렌이 기준을 초과해 검출된 향미유 회수 조치. 식약처 공고 원문 확인" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do" rel="nofollow noopener" target="_blank">벤조피렌 초과 검출 &#x27;향미유&#x27; 회수</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span></td><td><span class="lab">요약</span><div class="v">벤조피렌이 기준을 초과해 검출된 향미유 회수 조치.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-11-26 공고</div></td><td><span class="lab">혜택·가격</span><div class="v">회수·판매중지</div></td><td><span class="lab">조건</span><div class="v">식약처 공고 원문 확인</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="제조일자 없는 &#x27;한식메주&#x27; 회수 식약처 회수 전국 제조일자가 표시되지 않은 한식메주 회수 조치. 식약처 공고 원문 확인" data-cat="식약처 회수" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do" rel="nofollow noopener" target="_blank">제조일자 없는 &#x27;한식메주&#x27; 회수</a><span class="sub"><span class="badge">식약처 회수</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span></td><td><span class="lab">요약</span><div class="v">제조일자가 표시되지 않은 한식메주 회수 조치.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-11-20 공고</div></td><td><span class="lab">혜택·가격</span><div class="v">회수·판매중지</div></td><td><span class="lab">조건</span><div class="v">식약처 공고 원문 확인</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="겨울철 유·아동용 섬유제품·전기매트 등 26개 제품 리콜명령 산업통상부 전국 산업통상부가 겨울철 안전 점검 결과 유·아동용 섬유제품, 전기매트 등 26개 제품에 리콜명령. 제품별 상세 목록은 소비자24 리콜뉴스 원문 확인" data-cat="산업통상부" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do" rel="nofollow noopener" target="_blank">겨울철 유·아동용 섬유제품·전기매트 등 26개 제품 리콜명령</a><span class="sub"><span class="badge">산업통상부</span><span class="badge">전국</span></span><span class="sub">산업통상부 국가기술표준원</span></td><td><span class="lab">요약</span><div class="v">산업통상부가 겨울철 안전 점검 결과 유·아동용 섬유제품, 전기매트 등 26개 제품에 리콜명령.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-03 공고</div></td><td><span class="lab">혜택·가격</span><div class="v">리콜명령(26개 제품)</div></td><td><span class="lab">조건</span><div class="v">제품별 상세 목록은 소비자24 리콜뉴스 원문 확인</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="현대·기아 등 자발적 시정조치(리콜) 국토교통부 전국 국토교통부가 2026-12-03 공개한 현대·기아 등 자동차 제작사의 자발적 시정조치. 차종·결함 내용은 국토교통부 자동차리콜센터 공고 확인" data-cat="국토교통부" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do" rel="nofollow noopener" target="_blank">현대·기아 등 자발적 시정조치(리콜)</a><span class="sub"><span class="badge">국토교통부</span><span class="badge">전국</span></span><span class="sub">국토교통부 자동차리콜센터</span></td><td><span class="lab">요약</span><div class="v">국토교통부가 2026-12-03 공개한 현대·기아 등 자동차 제작사의 자발적 시정조치.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-03 공고</div></td><td><span class="lab">혜택·가격</span><div class="v">자발적 리콜</div></td><td><span class="lab">조건</span><div class="v">차종·결함 내용은 국토교통부 자동차리콜센터 공고 확인</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="식품안전나라 회수·판매중지 공식 조회 조회 포털 전국 식품의약품안전처가 국내 유통 식품의 회수·판매중지 정보를 공개하는 공식 페이지. 회수 제품은 구입처에 반품, 판매자는 판매 중지 후 회수업체 반품" data-cat="조회 포털" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://impfood.mfds.go.kr/CFCFF01F01/" rel="nofollow noopener" target="_blank">식품안전나라 회수·판매중지 공식 조회</a><span class="sub"><span class="badge">조회 포털</span><span class="badge">전국</span></span><span class="sub">식품의약품안전처</span></td><td><span class="lab">요약</span><div class="v">식품의약품안전처가 국내 유통 식품의 회수·판매중지 정보를 공개하는 공식 페이지.</div></td><td><span class="lab">기간·일정</span><div class="v">수시 공개</div></td><td><span class="lab">혜택·가격</span><div class="v">무료 조회</div></td><td><span class="lab">조건</span><div class="v">회수 제품은 구입처에 반품, 판매자는 판매 중지 후 회수업체 반품</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="소비자24 리콜뉴스·피해구제 조회 포털 전국 공정거래위원회 소비자24의 리콜뉴스와 피해구제 신청 창구. 리콜 제품 수리·환불 조치가 제대로 되지 않으면 소비자24에서 피해구제 신청" data-cat="조회 포털" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do" rel="nofollow noopener" target="_blank">소비자24 리콜뉴스·피해구제</a><span class="sub"><span class="badge">조회 포털</span><span class="badge">전국</span></span><span class="sub">공정거래위원회</span></td><td><span class="lab">요약</span><div class="v">공정거래위원회 소비자24의 리콜뉴스와 피해구제 신청 창구.</div></td><td><span class="lab">기간·일정</span><div class="v">수시 공개</div></td><td><span class="lab">혜택·가격</span><div class="v">무료 조회·피해구제 신청</div></td><td><span class="lab">조건</span><div class="v">리콜 제품 수리·환불 조치가 제대로 되지 않으면 소비자24에서 피해구제 신청</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+</tbody>
+</table>
+<div class="empty" id="empty" hidden>조건에 맞는 항목이 없습니다.</div>
+</div>
+<h2 id="faq">자주 묻는 질문</h2>
+<details class="faq"><summary>회수 등급 1등급과 3등급은 어떻게 다른가요?</summary><p>식품위생법 시행규칙 별표 18의 회수 등급으로, 1등급은 섭취 시 위해가 발생할 우려가 큰 경우, 3등급은 위해가 낮거나 표시 기준 위반 등에 해당하는 경우입니다. 등급과 사유는 식약처 원문을 그대로 따랐습니다.</p></details>
+<details class="faq"><summary>리콜 제품을 이미 샀다면 어떻게 하나요?</summary><p>식품안전나라 안내에 따라 구입처에 반품하거나 회수업체에 문의하세요. 적절한 조치가 되지 않으면 소비자24를 통해 피해구제를 신청할 수 있습니다.</p></details>
+<details class="faq"><summary>영유아 제품 리콜은 따로 확인할 수 있나요?</summary><p>산업통상부가 2026-12-03 겨울철 유·아동용 섬유제품과 전기매트 등 26개 제품에 리콜명령을 내렸습니다. 제품별 상세 목록은 소비자24 리콜뉴스 원문에서 확인하세요.</p></details>
+<h2 id="sources">출처</h2>
+<ul class="sources"><li><a href="https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do" rel="nofollow noopener" target="_blank">소비자24 리콜뉴스</a></li>
+<li><a href="https://www.consumer.go.kr/user/ftc/consumer/recallInfo/622/selectRecallInfoInternalList.do?searchCondition1=0201" rel="nofollow noopener" target="_blank">소비자24 리콜-식품</a></li>
+<li><a href="https://impfood.mfds.go.kr/CFCFF01F01/" rel="nofollow noopener" target="_blank">식품안전나라 회수·판매중지</a></li>
+<li><a href="https://www.checkeat.org/incidents/archive/2026-12/" rel="nofollow noopener" target="_blank">CheckEat — 2026년 12월 식품 회수공고 13건</a></li>
+<li><a href="https://www.atodoctor.com/recalls/food" rel="nofollow noopener" target="_blank">아토닥터 — 식품 리콜 목록(2026-12-22 기준)</a></li></ul>
+<h2 id="이용-안내">이용 안내</h2>
+<p style="color:var(--sub);font-size:13.5px">모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.</p>
+</div></main>
+<script>
+(function(){
+  var q=document.getElementById('q'),fc=document.getElementById('fCat'),fr=document.getElementById('fReg'),cnt=document.getElementById('cnt'),empty=document.getElementById('empty');
+  var rows=[].slice.call(document.querySelectorAll('#tbl tbody tr'));
+  function apply(){
+    var t=q.value.trim().toLowerCase(),c=fc.value,r=fr.value,n=0;
+    rows.forEach(function(tr){
+      var ok=(!t||tr.dataset.q.indexOf(t)>-1)&&(!c||tr.dataset.cat===c)&&(!r||tr.dataset.reg===r);
+      tr.style.display=ok?'':'none'; if(ok)n++;
+    });
+    cnt.textContent='총 '+n+'건'; empty.hidden=n>0;
+  }
+  q.addEventListener('input',apply);fc.addEventListener('change',apply);fr.addEventListener('change',apply);
+})();
+</script>
+<footer><div class="wrap">
+  <p>한국 로컬 데이터 허브 · 공개 출처에서 확인한 사실만 정리합니다. 항목마다 확인일(verified_at)과 원문 링크(source_url)가 있습니다. 신청·이용 전에 원문의 최신 조건을 확인하세요.</p>
+  <p>API·AI 안내: <a href="../../llms.txt">llms.txt</a> · <a href="../../llms-full.txt">llms-full.txt</a> · <a href="../../openapi.json">openapi.json</a> · <a href="../../api/v1/manifest.json">manifest.json</a> · <a href="../../sitemap.xml">sitemap.xml</a></p>
+</div></footer>
+</body>
+</html>
