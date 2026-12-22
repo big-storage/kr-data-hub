@@ -1,0 +1,25 @@
+{
+  "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do": {
+    "sha256": "0d75241a6c75b2cfc2f6424647b20e489c5231f03bbfa99cc2dc405b369d23ec",
+    "checked_at": "2026-12-22T18:40:08+09:00",
+    "status": "ok",
+    "bytes": 264681
+  },
+  "https://impfood.mfds.go.kr/CFCFF01F01/": {
+    "sha256": "6f7ed057105ed33c570eb3d0b0b467bcb6d1d42fca31cb9dc7522bcac9c86dfc",
+    "checked_at": "2026-12-22T18:40:08+09:00",
+    "status": "ok",
+    "bytes": 586513
+  },
+  "https://www.e-gen.or.kr/moonlight/main.do": {
+    "sha256": "",
+    "checked_at": "2026-12-22T18:40:08+09:00",
+    "status": "error"
+  },
+  "https://www.costco.co.kr/store-finder": {
+    "sha256": "6da08a2e6e347ac013577ca52d6869846a420cb3708c7f685838e0a5f22d90cc",
+    "checked_at": "2026-12-22T18:40:08+09:00",
+    "status": "ok",
+    "bytes": 58821
+  }
+}

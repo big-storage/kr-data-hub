@@ -2,10 +2,10 @@
   "dataset": "consumer-recalls-safety",
   "title": "식약처·소비자원 제품 리콜·위해정보 요약 DB",
   "description": "식품의약품안전처 회수·판매중지 공고, 소비자24 리콜뉴스, 산업통상부·국토교통부 리콜 정보 가운데 2026년 11~12월 최근 공개분을 제품명·업체·바코드·사유와 함께 정리했습니다.",
-  "updated_at": "2026-12-22T18:40:00+09:00",
+  "updated_at": "2026-12-22T18:40:08+09:00",
   "source_policy": "모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.",
   "schema_version": "1.0",
-  "item_count": 23,
+  "item_count": 26,
   "items": [
     {
       "id": "mfds-20261222-glucose",
@@ -312,6 +312,48 @@
       "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do",
       "verified_at": "2026-12-22",
       "host": "공정거래위원회"
+    },
+    {
+      "id": "c24-recall-721",
+      "title": "무신고 소분·판매한 ‘과·채가공품’ 회수 조치",
+      "category": "소비자24 리콜뉴스",
+      "region": "전국",
+      "summary": "식품의약품안전처가 2026-12-07 공개한 리콜뉴스.",
+      "deadline_or_schedule": "2026-12-07 공고",
+      "benefit_or_price": "리콜·회수 조치 안내",
+      "conditions": "상세 제품·조치 내용은 소비자24 원문 확인",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsView.do?recallNewsIdx=721&page=1&row=10&column=&search=",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처",
+      "recall_idx": "721"
+    },
+    {
+      "id": "c24-recall-715",
+      "title": "벤조피렌 초과 검출된 ‘향미유’ 회수 조치",
+      "category": "소비자24 리콜뉴스",
+      "region": "전국",
+      "summary": "식품의약품안전처가 2026-11-26 공개한 리콜뉴스.",
+      "deadline_or_schedule": "2026-11-26 공고",
+      "benefit_or_price": "리콜·회수 조치 안내",
+      "conditions": "상세 제품·조치 내용은 소비자24 원문 확인",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsView.do?recallNewsIdx=715&page=1&row=10&column=&search=",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처",
+      "recall_idx": "715"
+    },
+    {
+      "id": "c24-recall-711",
+      "title": "제조일자 없는 ‘한식메주’ 회수 조치",
+      "category": "소비자24 리콜뉴스",
+      "region": "전국",
+      "summary": "식품의약품안전처가 2026-11-20 공개한 리콜뉴스.",
+      "deadline_or_schedule": "2026-11-20 공고",
+      "benefit_or_price": "리콜·회수 조치 안내",
+      "conditions": "상세 제품·조치 내용은 소비자24 원문 확인",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsView.do?recallNewsIdx=711&page=1&row=10&column=&search=",
+      "verified_at": "2026-12-22",
+      "host": "식품의약품안전처",
+      "recall_idx": "711"
     }
   ],
   "short_title": "리콜·안전",
