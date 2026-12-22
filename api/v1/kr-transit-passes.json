@@ -5,7 +5,7 @@
   "updated_at": "2026-12-22T22:30:00+09:00",
   "source_policy": "모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.",
   "schema_version": "1.0",
-  "item_count": 18,
+  "item_count": 20,
   "items": [
     {
       "id": "pass-modu-overview",
@@ -149,6 +149,32 @@
       "source_url": "https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-climatepass",
       "verified_at": "2026-12-22",
       "host": "서울특별시"
+    },
+    {
+      "id": "pass-seoul-bike",
+      "title": "서울 따릉이 이용권 — 일일권 1시간 1,000원·30일권 5,000원",
+      "category": "공공자전거",
+      "region": "서울",
+      "summary": "서울 공공자전거 따릉이의 일반 이용권 요금입니다. 1시간권은 한 번 대여해 60분 안에 반납하는 방식이며, 반납 후 유효기간 동안 횟수 제한 없이 다시 빌릴 수 있습니다.",
+      "deadline_or_schedule": "24시간 연중 무휴 · 2026-12-18 공식 요금표 기준",
+      "benefit_or_price": "일일권 1시간 1,000원·2시간 2,000원·3시간 3,000원 · 정기권 7일 3,000/4,000원 · 30일 5,000/7,000원 · 180일 15,000/20,000원 · 365일 30,000/40,000원",
+      "conditions": "비회원은 일일권만 구매 가능 · 기본 시간 초과 시 5분당 200원 추가 · 만 13세 이상",
+      "source_url": "https://sisul.or.kr/open_content/traffic/bikeseoul.jsp",
+      "verified_at": "2026-12-22",
+      "host": "서울시설공단"
+    },
+    {
+      "id": "pass-seoul-bike-climate",
+      "title": "기후동행패스 따릉이 30일 정기권 2시간권 — 7,000원→3,000원",
+      "category": "공공자전거",
+      "region": "서울",
+      "summary": "서울시가 2026년 12월 21일부터 기후동행패스 이용 서울시민에게 따릉이 30일 정기권 2시간권을 정상가 7,000원 대신 3,000원에 판매합니다. 티머니GO 앱에서 카드번호·이용자 자격 확인 후 구매합니다.",
+      "deadline_or_schedule": "2026-12-21 시행",
+      "benefit_or_price": "30일 2시간권 7,000원→3,000원 (월 4,000원, 연 48,000원 절약)",
+      "conditions": "기후동행패스 이용 서울시민 · 첫 구매 월 이후 월 15회 이상 대중교통 이용 요건 · 따릉이 앱이 아니라 티머니GO에서 구매",
+      "source_url": "https://jab-guyver.co.kr/1141",
+      "verified_at": "2026-12-22",
+      "host": "서울특별시·티머니"
     },
     {
       "id": "pass-gyeonggi",
