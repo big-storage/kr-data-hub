@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""크레딧 최소화 일일 갱신 스크립트 (브라우저 미사용).
+"""크레딧 최소화 일일 갱신 스크립트 (브라우저 미사용, 20개 데이터셋 기준).
 
 하는 일
-  1. config/sources.json 에 등록된 공개 페이지를 가벼운 HTTP GET(urllib)으로 점검하고
-     해시 변화만 기록한다(data/state/watch_state.json).
+  1. config/sources.json 에 등록된 공개 페이지(기존 4개 + 신규 데이터셋 10개 감시원)를
+     가벼운 HTTP GET(urllib)으로 점검하고 해시 변화만 기록한다(data/state/watch_state.json).
   2. 파서가 지정된 출처(소비자24 리콜뉴스)는 새 공고를 추출해
      data/datasets/consumer-recalls-safety.json 에 병합한다.
   3. 로컬 워크스페이스의 검증된 기록
@@ -12,7 +12,7 @@
        - scheduled-actions/🎁-공공기관-퀴즈-자동-응모/notes.md          (최근 응모 기록 줄)
      에서 새 이벤트를 추출해 data/datasets/public-events-quizzes.json 에 병합한다.
      개인정보(전화번호·이름 등)가 감지된 줄은 건너뛴다.
-  4. scripts/build_site.py 를 호출해 정적 사이트 전체를 재생성한다.
+  4. scripts/build_site.py 를 호출해 정적 사이트 전체(20개 데이터셋의 API·CSV·HTML·history 스냅샷)를 재생성한다.
   5. 변경이 있으면 git add/commit/push. 변경이 없으면 아무것도 커밋하지 않는다.
 
 사용:  python3 scripts/daily_update.py [--dry-run] [--no-push] [--date YYYY-MM-DD]

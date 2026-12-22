@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027년 국가자격증·공무원·어학시험 일정 DB — 한국 로컬 데이터 허브</title>
+<meta name="description" content="큐넷 국가기술자격, 인사혁신처 공무원 공채·PSAT, 한국사능력검정시험, 공인중개사, 토익·토익스피킹·오픽의 2027년 원서접수·시험일·발표일을 공식 공고 기준으로 정리했습니다.">
+<link rel="canonical" href="https://big-storage.github.io/kr-data-hub/datasets/kr-exam-schedules-2027/">
+<meta property="og:title" content="2027년 국가자격증·공무원·어학시험 일정 DB — 한국 로컬 데이터 허브">
+<meta property="og:description" content="큐넷 국가기술자격, 인사혁신처 공무원 공채·PSAT, 한국사능력검정시험, 공인중개사, 토익·토익스피킹·오픽의 2027년 원서접수·시험일·발표일을 공식 공고 기준으로 정리했습니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://big-storage.github.io/kr-data-hub/datasets/kr-exam-schedules-2027/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<style>
+:root{--bg:#f6f7f9;--panel:#ffffff;--ink:#14181f;--sub:#55606f;--line:#dde2e8;--accent:#1558d6;--accent-soft:#e8f0fe;--chip:#eef1f5;--ok:#0b7a4b;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+@media (prefers-color-scheme: dark){:root{--bg:#0f1216;--panel:#171c22;--ink:#e8edf3;--sub:#9aa6b5;--line:#2a323c;--accent:#7fb0ff;--accent-soft:#1c2a42;--chip:#232b35;--ok:#5fd39b;}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",Segoe UI,Roboto,sans-serif;line-height:1.55;font-size:15px;-webkit-text-size-adjust:100%}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+header.top{background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;flex-wrap:wrap}
+.brand{font-weight:700;color:var(--ink);font-size:16px;letter-spacing:-.01em}
+.brand small{color:var(--sub);font-weight:500;margin-left:6px;font-size:12px}
+nav.top a{color:var(--sub);margin-left:14px;font-size:13px;white-space:nowrap}
+nav.top a:hover{color:var(--accent)}
+main{padding:26px 0 60px}
+h1{font-size:28px;line-height:1.25;letter-spacing:-.02em;margin:0 0 8px}
+h2{font-size:19px;letter-spacing:-.01em;margin:34px 0 12px}
+h3{font-size:15px;margin:0 0 4px;letter-spacing:-.01em}
+.lede{color:var(--sub);margin:0 0 18px;max-width:820px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chip{display:inline-block;background:var(--chip);color:var(--sub);border-radius:999px;padding:3px 10px;font-size:12px;white-space:nowrap}
+.chip.ok{color:var(--ok)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card:hover{border-color:var(--accent)}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.card h2{margin:0;font-size:17px}
+.card h2 a{color:var(--ink)}
+.card p{margin:0;color:var(--sub);font-size:13.5px}
+.card .links{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;margin-top:auto;padding-top:6px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-width:120px;flex:1 1 120px}
+.stat b{display:block;font-size:22px;letter-spacing:-.02em}
+.stat span{color:var(--sub);font-size:12px}
+code,pre{font-family:var(--mono);font-size:12.5px}
+pre{background:#0d1117;color:#e6edf3;border-radius:10px;padding:14px 16px;overflow:auto;line-height:1.5;border:1px solid #222b36}
+:root:not(.dark) pre{background:#121821}
+code{background:var(--chip);padding:1px 5px;border-radius:4px}
+pre code{background:none;padding:0}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 10px}
+.toolbar input[type=search]{flex:1 1 240px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar select{padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar .count{color:var(--sub);font-size:12.5px;white-space:nowrap}
+.table-wrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{background:var(--chip);color:var(--sub);font-size:12px;font-weight:600;white-space:nowrap;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td.title{min-width:220px}
+td.title a{font-weight:600}
+td .sub{display:block;color:var(--sub);font-size:12.5px;margin-top:3px}
+td .lab{display:none}
+.badge{display:inline-block;font-size:11.5px;background:var(--chip);color:var(--sub);padding:1px 7px;border-radius:999px;margin-right:4px;white-space:nowrap}
+.answer{display:block;margin-top:5px;color:var(--ok);font-size:12.5px}
+.empty{padding:22px;text-align:center;color:var(--sub)}
+details.faq{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:8px 0}
+details.faq summary{cursor:pointer;font-weight:600}
+details.faq p{margin:8px 0 0;color:var(--sub)}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--sub);font-size:12.5px;background:var(--panel)}
+ul.sources{padding-left:18px;margin:6px 0}
+ul.sources li{margin:3px 0;font-size:13px}
+@media (max-width:760px){
+  h1{font-size:23px}
+  body{font-size:14.5px}
+  table,thead,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  .table-wrap{border:0;background:transparent;overflow:visible}
+  tr{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:6px 2px}
+  td{border:0;padding:6px 14px;display:grid;grid-template-columns:72px 1fr;gap:8px}
+  td.title{min-width:0;border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:4px;display:block}
+  td.title .lab{display:none}
+  td .lab{display:block;color:var(--sub);font-size:11.5px;padding-top:2px}
+  td > .v{min-width:0;overflow-wrap:anywhere}
+  td:empty{display:none}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "2027년 국가자격증·공무원·어학시험 일정 DB", "description": "큐넷 국가기술자격, 인사혁신처 공무원 공채·PSAT, 한국사능력검정시험, 공인중개사, 토익·토익스피킹·오픽의 2027년 원서접수·시험일·발표일을 공식 공고 기준으로 정리했습니다.", "url": "https://big-storage.github.io/kr-data-hub/datasets/kr-exam-schedules-2027/", "identifier": "kr-exam-schedules-2027", "version": "1.0", "dateModified": "2026-12-22T22:30:00+09:00", "inLanguage": "ko", "isAccessibleForFree": true, "creator": {"@type": "Organization", "name": "한국 로컬 데이터 허브", "url": "https://big-storage.github.io/kr-data-hub/"}, "keywords": ["2027 시험일정", "정보처리기사", "한국사능력검정시험", "공인중개사", "9급 공무원", "7급 공무원", "PSAT", "토익", "오픽", "토익스피킹"], "license": "https://big-storage.github.io/kr-data-hub/datasets/kr-exam-schedules-2027/#이용-안내", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://big-storage.github.io/kr-data-hub/api/v1/kr-exam-schedules-2027.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://big-storage.github.io/kr-data-hub/data/kr-exam-schedules-2027.csv"}], "variableMeasured": ["id", "title", "category", "region", "summary", "deadline_or_schedule", "benefit_or_price", "conditions", "source_url", "verified_at"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebAPI", "name": "2027년 국가자격증·공무원·어학시험 일정 DB JSON API", "description": "큐넷 국가기술자격, 인사혁신처 공무원 공채·PSAT, 한국사능력검정시험, 공인중개사, 토익·토익스피킹·오픽의 2027년 원서접수·시험일·발표일을 공식 공고 기준으로 정리했습니다.", "url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-exam-schedules-2027.json", "documentation": "https://big-storage.github.io/kr-data-hub/datasets/kr-exam-schedules-2027/", "termsOfService": "https://big-storage.github.io/kr-data-hub/llms.txt", "provider": {"@type": "Organization", "name": "한국 로컬 데이터 허브", "url": "https://big-storage.github.io/kr-data-hub/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "2027년 9급 공무원 시험은 언제인가요?", "acceptedAnswer": {"@type": "Answer", "text": "원서접수는 2027년 1월 25일 9시~1월 29일 18시, 필기시험은 3월 27일, 필기 합격자 발표는 4월 30일, 면접은 5월 27일~6월 1일, 최종 합격자 발표는 6월 16일입니다. 2027년부터 필기 공통과목 한국사는 한국사능력검정시험 3급 이상으로 대체되며, 필기시험 전날까지 등급이 발표된 시험만 인정됩니다."}}, {"@type": "Question", "name": "정보처리기사 2027년 시험 일정은?", "acceptedAnswer": {"@type": "Answer", "text": "1회 필기 원서접수는 1월 18~21일, 필기시험은 2월 12일~3월 2일, 필기 발표는 3월 10일입니다. 1회 실기 접수는 3월 22~25일, 실기시험은 4월 17일~5월 4일, 발표는 6월 11일입니다. 2회 필기는 5월 7일(접수 4/12~15), 3회 필기는 8월 13일(접수 7/20~23) 시행 예정입니다."}}, {"@type": "Question", "name": "한국사능력검정시험 2027년 회차는 몇 번인가요?", "acceptedAnswer": {"@type": "Answer", "text": "2027년에는 제82회~86회 모두 5회 시행합니다. 82회는 접수 1월 12~19일·시험 2월 13일(심화), 83회는 4월 20~27일 접수·5월 23일 시험(심화·기본), 84회는 7월 6~13일 접수·8월 7일 시험(심화·기본), 85회는 9월 6~13일 접수·10월 16일 시험(심화), 86회는 11월 2~9일 접수·11월 27일 시험(심화)입니다."}}, {"@type": "Question", "name": "토익과 오픽 2027년 일정은 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "토익 정기시험은 2027년 1월 16일(제587회)부터 12월 25일(제612회)까지 26회 시행합니다. 토익스피킹은 1월 2일부터 6월 27일까지 52회 일정이 공개됐고, 매주 토·일요일에 시행합니다. 오픽은 1월 2일부터 12월 30일까지 336일 시험이 있고, 토익스피킹·오픽 응시료는 각 84,000원입니다."}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../index.html">한국 로컬 데이터 허브 <small>KR Data Hub</small></a>
+  <nav class="top">
+    <a href="../../index.html#datasets">데이터셋</a>
+    <a href="../../api/v1/manifest.json">manifest.json</a>
+    <a href="../../llms.txt">llms.txt</a>
+    <a href="../../openapi.json">openapi.json</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+<p style="margin:0 0 6px"><a href="../../index.html">← 전체 데이터셋</a></p>
+<h1>2027년 국가자격증·공무원·어학시험 일정 DB</h1>
+<p class="lede">큐넷 국가기술자격, 인사혁신처 공무원 공채·PSAT, 한국사능력검정시험, 공인중개사, 토익·토익스피킹·오픽의 2027년 원서접수·시험일·발표일을 공식 공고 기준으로 정리했습니다.</p>
+<div class="meta-row">
+  <span class="chip">총 23건</span>
+  <span class="chip">갱신 2026-12-22T22:30:00+09:00</span>
+  <span class="chip">schema v1.0</span>
+  <span class="chip">확인일 기준 · 공개 출처만</span>
+</div>
+<div class="panel">
+  <h3>바로 받기</h3>
+  <p style="margin:4px 0 10px;color:var(--sub);font-size:13.5px">
+    JSON API <a href="../../api/v1/kr-exam-schedules-2027.json">/api/v1/kr-exam-schedules-2027.json</a> ·
+    CSV <a href="../../data/kr-exam-schedules-2027.csv">/data/kr-exam-schedules-2027.csv</a> ·
+    날짜별 스냅샷 <code>/api/v1/history/YYYY-MM-DD/kr-exam-schedules-2027.json</code> ·
+    전체 목록 <a href="../../api/v1/manifest.json">/api/v1/manifest.json</a>
+  </p>
+  <pre><code>curl -s https://big-storage.github.io/kr-data-hub/api/v1/kr-exam-schedules-2027.json | python3 -m json.tool | head -40</code></pre>
+</div>
+<h2 id="items">항목 23건</h2>
+<div class="toolbar">
+  <input type="search" id="q" placeholder="제목·지역·요약·조건 검색" aria-label="검색">
+  <select id="fCat" aria-label="분류 필터"><option value="">전체 분류</option><option value="공무원">공무원</option><option value="국가기술자격">국가기술자격</option><option value="국가전문자격">국가전문자격</option><option value="문의">문의</option><option value="어학">어학</option><option value="한국사">한국사</option></select>
+  <select id="fReg" aria-label="지역 필터"><option value="">전체 지역</option><option value="전국">전국</option></select>
+  <span class="count" id="cnt">총 23건</span>
+</div>
+<div class="table-wrap">
+<table id="tbl">
+<thead><tr><th>항목</th><th>요약</th><th>기간·일정</th><th>혜택·가격</th><th>조건</th><th>확인일</th></tr></thead>
+<tbody>
+<tr data-q="9급 국가공무원 공채 — 접수 1/25~29·필기 3/27·최종 6/16 공무원 전국 2027년도 9급 공개경쟁채용시험 일정입니다. 필기시험은 3월 27일(토)에 치르고, 면접은 5월 27일~6월 1일입니다. 2027년부터 한국사 과목은 한국사능력검정시험 3급 이상으로 대체 · 필기시험 전날까지 발표된 등급만 인정" data-cat="공무원" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.mpm.go.kr/mpm/comm/noti/mpmNotice/?boardId=bbs_0000000000000205&amp;category=&amp;cntId=1134&amp;mode=view&amp;pageIdx=1" rel="nofollow noopener" target="_blank">9급 국가공무원 공채 — 접수 1/25~29·필기 3/27·최종 6/16</a><span class="sub"><span class="badge">공무원</span><span class="badge">전국</span></span><span class="sub">인사혁신처</span></td><td><span class="lab">요약</span><div class="v">2027년도 9급 공개경쟁채용시험 일정입니다. 필기시험은 3월 27일(토)에 치르고, 면접은 5월 27일~6월 1일입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">원서접수 2027-01-25 09:00~01-29 18:00 · 필기 03-27 · 필기발표 04-30 · 면접 05-27~06-01 · 최종 06-16</div></td><td><span class="lab">혜택·가격</span><div class="v">필기 3과목 + 면접</div></td><td><span class="lab">조건</span><div class="v">2027년부터 한국사 과목은 한국사능력검정시험 3급 이상으로 대체 · 필기시험 전날까지 발표된 등급만 인정</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="7급 국가공무원 공채 — 채용 접수 7/12~16·2차 10/2·최종 12/9 공무원 전국 2027년도 7급 공개경쟁채용시험 일정입니다. 1차 시험은 공직적격성평가(psat) &#x27;기본&#x27; 성적 등으로 대체됩니다. psat 기본 접수와 채용시험 원서를 별도로 접수해야 함 · 영어·한국사 성적은 원서접수 마감일(7/16)까지 발표분 인정" data-cat="공무원" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.korea.kr/multi/visualNewsView.do?newsId=148975475" rel="nofollow noopener" target="_blank">7급 국가공무원 공채 — 채용 접수 7/12~16·2차 10/2·최종 12/9</a><span class="sub"><span class="badge">공무원</span><span class="badge">전국</span></span><span class="sub">인사혁신처</span></td><td><span class="lab">요약</span><div class="v">2027년도 7급 공개경쟁채용시험 일정입니다. 1차 시험은 공직적격성평가(PSAT) &#x27;기본&#x27; 성적 등으로 대체됩니다.</div></td><td><span class="lab">기간·일정</span><div class="v">PSAT 기본 접수 05-17~21 · 시험 07-10 · 성적 08-03 / 채용 접수 07-12 09:00~07-16 18:00 · 1차 발표 08-20 · 2차 10-02 · 2차 발표 11-09 · 3차 면접 11-24~27 · 최종 12-09</div></td><td><span class="lab">혜택·가격</span><div class="v">1차: PSAT 기본 + 영어·한국사 능력검정시험 대체 · 2차 전공필기 · 3차 면접</div></td><td><span class="lab">조건</span><div class="v">PSAT 기본 접수와 채용시험 원서를 별도로 접수해야 함 · 영어·한국사 성적은 원서접수 마감일(7/16)까지 발표분 인정</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="5급(행정) 공채 — 채용 접수 3/4~8·2차 7/13~17·최종 11/5 공무원 전국 2027년도 5급(행정) 공개경쟁채용시험 일정입니다. 1차 시험은 psat &#x27;심화&#x27; 성적과 헌법 등으로 대체됩니다. psat 심화 접수와 채용 원서를 별도 접수 · 영어·한국사 성적은 3/8까지 발표분 인정" data-cat="공무원" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.korea.kr/multi/visualNewsView.do?newsId=148975475" rel="nofollow noopener" target="_blank">5급(행정) 공채 — 채용 접수 3/4~8·2차 7/13~17·최종 11/5</a><span class="sub"><span class="badge">공무원</span><span class="badge">전국</span></span><span class="sub">인사혁신처</span></td><td><span class="lab">요약</span><div class="v">2027년도 5급(행정) 공개경쟁채용시험 일정입니다. 1차 시험은 PSAT &#x27;심화&#x27; 성적과 헌법 등으로 대체됩니다.</div></td><td><span class="lab">기간·일정</span><div class="v">PSAT 심화 접수 01-18~22 · 시험 02-27 · 성적 03-23 / 채용 접수 03-04 09:00~03-08 18:00 · 1차 발표 04-16 · 2차 07-13~17 · 2차 발표 09-24 · 3차 10-21~22 · 최종 11-05</div></td><td><span class="lab">혜택·가격</span><div class="v">1차: PSAT 심화 + 영어·한국사 대체 · 2차 논술 · 3차 면접</div></td><td><span class="lab">조건</span><div class="v">PSAT 심화 접수와 채용 원서를 별도 접수 · 영어·한국사 성적은 3/8까지 발표분 인정</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="5급(과학기술) 공채 — 2차 7/20~23·3차 10/23·최종 11/5 공무원 전국 2027년도 5급(과학기술) 공개경쟁채용시험 일정입니다. 5급(행정)과 접수·1차 일정은 같고 2·3차 시험일이 다릅니다. 2027년도 psat 성적만 활용" data-cat="공무원" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.mpm.go.kr/mpm/comm/noti/mpmNotice/?boardId=bbs_0000000000000205&amp;category=&amp;cntId=1134&amp;mode=view&amp;pageIdx=1" rel="nofollow noopener" target="_blank">5급(과학기술) 공채 — 2차 7/20~23·3차 10/23·최종 11/5</a><span class="sub"><span class="badge">공무원</span><span class="badge">전국</span></span><span class="sub">인사혁신처</span></td><td><span class="lab">요약</span><div class="v">2027년도 5급(과학기술) 공개경쟁채용시험 일정입니다. 5급(행정)과 접수·1차 일정은 같고 2·3차 시험일이 다릅니다.</div></td><td><span class="lab">기간·일정</span><div class="v">PSAT 심화 02-27 · 채용 접수 03-04~08 · 1차 발표 04-16 · 2차 07-20~23 · 2차 발표 09-24 · 3차 10-23 · 최종 11-05</div></td><td><span class="lab">혜택·가격</span><div class="v">1차: PSAT 심화 + 영어·한국사 대체 · 2차 논술 · 3차 면접</div></td><td><span class="lab">조건</span><div class="v">2027년도 PSAT 성적만 활용</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="외교관후보자(일반외교) — 2차 7/13~17·3차 10/25·최종 11/5 공무원 전국 2027년도 외교관후보자 선발시험 일정입니다. 1차는 psat 심화 성적으로 대체됩니다. 7급 외무영사직 외국어 성적은 2차 시험 시행예정일 전날까지 인정" data-cat="공무원" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.korea.kr/multi/visualNewsView.do?newsId=148975475" rel="nofollow noopener" target="_blank">외교관후보자(일반외교) — 2차 7/13~17·3차 10/25·최종 11/5</a><span class="sub"><span class="badge">공무원</span><span class="badge">전국</span></span><span class="sub">인사혁신처</span></td><td><span class="lab">요약</span><div class="v">2027년도 외교관후보자 선발시험 일정입니다. 1차는 PSAT 심화 성적으로 대체됩니다.</div></td><td><span class="lab">기간·일정</span><div class="v">PSAT 심화 02-27 · 채용 접수 03-04~08 · 1차 발표 04-16 · 2차 07-13~17 · 2차 발표 09-24 · 3차 10-25 · 최종 11-05</div></td><td><span class="lab">혜택·가격</span><div class="v">1차: PSAT 심화 + 영어·외국어·한국사 대체 · 2차 논술·면접</div></td><td><span class="lab">조건</span><div class="v">7급 외무영사직 외국어 성적은 2차 시험 시행예정일 전날까지 인정</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="공직적격성평가(psat) 심화 — 접수 1/18~22·시험 2/27·성적 3/23 공무원 전국 5급 공채·외교관후보자 1차를 대체하는 psat 심화 평가 일정입니다. 응시원서는 별도 수수료 없이 국가채용시스템에서 접수합니다. psat 접수와 별도로 5급·외교관 채용시험 원서도 접수해야 함" data-cat="공무원" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.korea.kr/multi/visualNewsView.do?newsId=148975475" rel="nofollow noopener" target="_blank">공직적격성평가(PSAT) 심화 — 접수 1/18~22·시험 2/27·성적 3/23</a><span class="sub"><span class="badge">공무원</span><span class="badge">전국</span></span><span class="sub">인사혁신처</span></td><td><span class="lab">요약</span><div class="v">5급 공채·외교관후보자 1차를 대체하는 PSAT 심화 평가 일정입니다. 응시원서는 별도 수수료 없이 국가채용시스템에서 접수합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">접수 2027-01-18 09:00~01-22 18:00 · 시험장소 02-19 · 시험 02-27 · 성적 03-23</div></td><td><span class="lab">혜택·가격</span><div class="v">언어논리·자료해석·상황판단 · 상·중·하 차등배점(3.5·2.5·1.5점)</div></td><td><span class="lab">조건</span><div class="v">PSAT 접수와 별도로 5급·외교관 채용시험 원서도 접수해야 함</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="공직적격성평가(psat) 기본 — 접수 5/17~21·시험 7/10·성적 8/3 공무원 전국 7급 공채 1차를 대체하는 psat 기본 평가 일정입니다. psat 접수와 별도로 7급 채용시험 원서도 접수해야 함" data-cat="공무원" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.korea.kr/multi/visualNewsView.do?newsId=148975475" rel="nofollow noopener" target="_blank">공직적격성평가(PSAT) 기본 — 접수 5/17~21·시험 7/10·성적 8/3</a><span class="sub"><span class="badge">공무원</span><span class="badge">전국</span></span><span class="sub">인사혁신처</span></td><td><span class="lab">요약</span><div class="v">7급 공채 1차를 대체하는 PSAT 기본 평가 일정입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">접수 2027-05-17 09:00~05-21 18:00 · 시험장소 07-02 · 시험 07-10 · 성적 08-03</div></td><td><span class="lab">혜택·가격</span><div class="v">언어논리·자료해석·상황판단 · 상·중·하 차등배점(5·4·3점)</div></td><td><span class="lab">조건</span><div class="v">PSAT 접수와 별도로 7급 채용시험 원서도 접수해야 함</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="정보처리기사 1회 — 필기 접수 1/18~21·필기 2/12~3/2·실기 4/17~5/4 국가기술자격 전국 2027년 정보처리기사 1회 필기·실기 일정입니다. 필기시험은 2월 12일~3월 2일 기간 중 지정된 날에 치릅니다. 큐넷 원서접수 · 시험일·시험장은 수험표 확인" data-cat="국가기술자격" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.q-net.or.kr" rel="nofollow noopener" target="_blank">정보처리기사 1회 — 필기 접수 1/18~21·필기 2/12~3/2·실기 4/17~5/4</a><span class="sub"><span class="badge">국가기술자격</span><span class="badge">전국</span></span><span class="sub">한국산업인력공단</span></td><td><span class="lab">요약</span><div class="v">2027년 정보처리기사 1회 필기·실기 일정입니다. 필기시험은 2월 12일~3월 2일 기간 중 지정된 날에 치릅니다.</div></td><td><span class="lab">기간·일정</span><div class="v">필기 접수 01-18~01-21 · 필기 02-12~03-02 · 발표 03-10 / 실기 접수 03-22~25 · 실기 04-17~05-04 · 발표 06-11</div></td><td><span class="lab">혜택·가격</span><div class="v">필기 5과목(평균 60점 이상) · 실기(60점 이상)</div></td><td><span class="lab">조건</span><div class="v">큐넷 원서접수 · 시험일·시험장은 수험표 확인</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="정보처리기사 2회 — 접수 4/12~15·필기 5/7·발표 6/2 국가기술자격 전국 2027년 정보처리기사 2회 일정입니다. 실기 일정은 큐넷 종목별 일정 확인" data-cat="국가기술자격" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.q-net.or.kr" rel="nofollow noopener" target="_blank">정보처리기사 2회 — 접수 4/12~15·필기 5/7·발표 6/2</a><span class="sub"><span class="badge">국가기술자격</span><span class="badge">전국</span></span><span class="sub">한국산업인력공단</span></td><td><span class="lab">요약</span><div class="v">2027년 정보처리기사 2회 일정입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">필기 접수 04-12~04-15 · 필기 05-07 · 발표 06-02</div></td><td><span class="lab">혜택·가격</span><div class="v">필기·실기</div></td><td><span class="lab">조건</span><div class="v">실기 일정은 큐넷 종목별 일정 확인</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="정보처리기사 3회 — 접수 7/20~23·필기 8/13·발표 9/8 국가기술자격 전국 2027년 정보처리기사 3회 일정입니다. 실기 일정은 큐넷 종목별 일정 확인" data-cat="국가기술자격" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.q-net.or.kr" rel="nofollow noopener" target="_blank">정보처리기사 3회 — 접수 7/20~23·필기 8/13·발표 9/8</a><span class="sub"><span class="badge">국가기술자격</span><span class="badge">전국</span></span><span class="sub">한국산업인력공단</span></td><td><span class="lab">요약</span><div class="v">2027년 정보처리기사 3회 일정입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">필기 접수 07-20~07-23 · 필기 08-13 · 발표 09-08</div></td><td><span class="lab">혜택·가격</span><div class="v">필기·실기</div></td><td><span class="lab">조건</span><div class="v">실기 일정은 큐넷 종목별 일정 확인</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="2027년 국가기술자격 1회 필기 원서접수 — 기능사 1/5~8·기사 1/18~21 국가기술자격 전국 고용노동부 공고 기준 2027년 1회 필기 원서접수 기간입니다. 종목별 회차 공고에서 접수 시각·시험장 확인" data-cat="국가기술자격" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.q-net.or.kr" rel="nofollow noopener" target="_blank">2027년 국가기술자격 1회 필기 원서접수 — 기능사 1/5~8·기사 1/18~21</a><span class="sub"><span class="badge">국가기술자격</span><span class="badge">전국</span></span><span class="sub">한국산업인력공단</span></td><td><span class="lab">요약</span><div class="v">고용노동부 공고 기준 2027년 1회 필기 원서접수 기간입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">정기 기능사·기능장·기술사 01-05~01-08 · 정기 기사·산업기사·서비스 01-18~01-21</div></td><td><span class="lab">혜택·가격</span><div class="v">기능사·기능장·기술사 / 기사·산업기사·서비스</div></td><td><span class="lab">조건</span><div class="v">종목별 회차 공고에서 접수 시각·시험장 확인</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="공인중개사 제38회 — 접수 8/2~6·시험 10/30·발표 12/1 국가전문자격 전국 2027년 공인중개사 자격시험 제38회 일정입니다. 1·2차를 같은 날 동시 접수·시행합니다. 한국산업인력공단 국가전문자격시험 시행일정 사전공고 기준" data-cat="국가전문자격" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.epass-adm.com" rel="nofollow noopener" target="_blank">공인중개사 제38회 — 접수 8/2~6·시험 10/30·발표 12/1</a><span class="sub"><span class="badge">국가전문자격</span><span class="badge">전국</span></span><span class="sub">한국산업인력공단</span></td><td><span class="lab">요약</span><div class="v">2027년 공인중개사 자격시험 제38회 일정입니다. 1·2차를 같은 날 동시 접수·시행합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">정기접수 2027-08-02~08-06 · 빈자리 접수 09-30~10-01 · 시험 10-30(토) · 합격자 발표 12-01(수)</div></td><td><span class="lab">혜택·가격</span><div class="v">1차·2차 동시 접수·시행·발표</div></td><td><span class="lab">조건</span><div class="v">한국산업인력공단 국가전문자격시험 시행일정 사전공고 기준</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="한국사능력검정시험 제82회 — 접수 1/12~19·시험 2/13(심화) 한국사 전국 2027년 제82회 한국사능력검정시험은 심화만 시행합니다. 국사편찬위원회 한국사능력검정시험 누리집에서 접수" data-cat="한국사" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.history.go.kr" rel="nofollow noopener" target="_blank">한국사능력검정시험 제82회 — 접수 1/12~19·시험 2/13(심화)</a><span class="sub"><span class="badge">한국사</span><span class="badge">전국</span></span><span class="sub">국사편찬위원회</span></td><td><span class="lab">요약</span><div class="v">2027년 제82회 한국사능력검정시험은 심화만 시행합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">접수 2027-01-12~01-19 · 시험 02-13(토) · 발표 02-26(금)</div></td><td><span class="lab">혜택·가격</span><div class="v">심화 시험만 시행</div></td><td><span class="lab">조건</span><div class="v">국사편찬위원회 한국사능력검정시험 누리집에서 접수</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="한국사능력검정시험 제83회 — 접수 4/20~27·시험 5/23 한국사 전국 2027년 제83회 한국사능력검정시험은 심화·기본 모두 시행합니다. 9급 공무원 한국사 대체는 3급 이상" data-cat="한국사" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.history.go.kr" rel="nofollow noopener" target="_blank">한국사능력검정시험 제83회 — 접수 4/20~27·시험 5/23</a><span class="sub"><span class="badge">한국사</span><span class="badge">전국</span></span><span class="sub">국사편찬위원회</span></td><td><span class="lab">요약</span><div class="v">2027년 제83회 한국사능력검정시험은 심화·기본 모두 시행합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">접수 2027-04-20~04-27 · 시험 05-23(일) · 발표 06-04(금)</div></td><td><span class="lab">혜택·가격</span><div class="v">심화·기본 시행</div></td><td><span class="lab">조건</span><div class="v">9급 공무원 한국사 대체는 3급 이상</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="한국사능력검정시험 제84회 — 접수 7/6~13·시험 8/7 한국사 전국 2027년 제84회 한국사능력검정시험은 심화·기본 모두 시행합니다. 국사편찬위원회 누리집 접수" data-cat="한국사" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.history.go.kr" rel="nofollow noopener" target="_blank">한국사능력검정시험 제84회 — 접수 7/6~13·시험 8/7</a><span class="sub"><span class="badge">한국사</span><span class="badge">전국</span></span><span class="sub">국사편찬위원회</span></td><td><span class="lab">요약</span><div class="v">2027년 제84회 한국사능력검정시험은 심화·기본 모두 시행합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">접수 2027-07-06~07-13 · 시험 08-07(토) · 발표 08-20(금)</div></td><td><span class="lab">혜택·가격</span><div class="v">심화·기본 시행</div></td><td><span class="lab">조건</span><div class="v">국사편찬위원회 누리집 접수</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="한국사능력검정시험 제85회 — 접수 9/6~13·시험 10/16(심화) 한국사 전국 2027년 제85회 한국사능력검정시험은 심화만 시행합니다. 국사편찬위원회 누리집 접수" data-cat="한국사" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.history.go.kr" rel="nofollow noopener" target="_blank">한국사능력검정시험 제85회 — 접수 9/6~13·시험 10/16(심화)</a><span class="sub"><span class="badge">한국사</span><span class="badge">전국</span></span><span class="sub">국사편찬위원회</span></td><td><span class="lab">요약</span><div class="v">2027년 제85회 한국사능력검정시험은 심화만 시행합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">접수 2027-09-06~09-13 · 시험 10-16(토) · 발표 10-29(금)</div></td><td><span class="lab">혜택·가격</span><div class="v">심화 시험만 시행</div></td><td><span class="lab">조건</span><div class="v">국사편찬위원회 누리집 접수</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="한국사능력검정시험 제86회 — 접수 11/2~9·시험 11/27(심화) 한국사 전국 2027년 제86회 한국사능력검정시험은 심화만 시행합니다. 국사편찬위원회 누리집 접수" data-cat="한국사" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.history.go.kr" rel="nofollow noopener" target="_blank">한국사능력검정시험 제86회 — 접수 11/2~9·시험 11/27(심화)</a><span class="sub"><span class="badge">한국사</span><span class="badge">전국</span></span><span class="sub">국사편찬위원회</span></td><td><span class="lab">요약</span><div class="v">2027년 제86회 한국사능력검정시험은 심화만 시행합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">접수 2027-11-02~11-09 · 시험 11-27(토) · 발표 12-10(금)</div></td><td><span class="lab">혜택·가격</span><div class="v">심화 시험만 시행</div></td><td><span class="lab">조건</span><div class="v">국사편찬위원회 누리집 접수</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="토익(toeic) 2027년 정기시험 — 1/16~12/25 26회 어학 전국 ybm 한국toeic위원회는 2027년 토익 정기시험을 1월 16일부터 12월 25일까지 26회 시행합니다. 2월과 8월은 월 3회입니다. 특별추가접수는 정기접수 마감 후 회차별 운영(응시료 상이)" data-cat="어학" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.toeic.co.kr" rel="nofollow noopener" target="_blank">토익(TOEIC) 2027년 정기시험 — 1/16~12/25 26회</a><span class="sub"><span class="badge">어학</span><span class="badge">전국</span></span><span class="sub">YBM 한국TOEIC위원회</span></td><td><span class="lab">요약</span><div class="v">YBM 한국TOEIC위원회는 2027년 토익 정기시험을 1월 16일부터 12월 25일까지 26회 시행합니다. 2월과 8월은 월 3회입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">제587회 2027-01-16 · 제612회 2027-12-25 · 정기접수 마감은 시험일 약 2주 전 월요일 10시</div></td><td><span class="lab">혜택·가격</span><div class="v">응시료·성적 발표일은 회차별 공식 공지 확인 · 성적 발표일 낮 12시</div></td><td><span class="lab">조건</span><div class="v">특별추가접수는 정기접수 마감 후 회차별 운영(응시료 상이)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="토익 2027년 1분기 일정 — 587회 1/16·588회 1/31·589회 2/14 어학 전국 2027년 1분기 토익 정기시험 회차별 접수 마감·성적 발표일입니다. 회차별 일정은 공식 사이트에서 최종 확인" data-cat="어학" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.thefirstacademy.co.kr/news/2027-first-half-language-test-schedule.html" rel="nofollow noopener" target="_blank">토익 2027년 1분기 일정 — 587회 1/16·588회 1/31·589회 2/14</a><span class="sub"><span class="badge">어학</span><span class="badge">전국</span></span><span class="sub">YBM 한국TOEIC위원회</span></td><td><span class="lab">요약</span><div class="v">2027년 1분기 토익 정기시험 회차별 접수 마감·성적 발표일입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">587회 시험 01-16(접수마감 01-04, 발표 01-26) · 588회 01-31(01-18, 02-09) · 589회 02-14(02-01, 02-25) · 590회 02-21(02-08, 03-02) · 591회 02-28(02-15, 03-09)</div></td><td><span class="lab">혜택·가격</span><div class="v">정기접수 마감 월요일 10:00 · 시험 오전 9:20 입실</div></td><td><span class="lab">조건</span><div class="v">회차별 일정은 공식 사이트에서 최종 확인</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="토익스피킹 2027년 — 1/2~6/27 52회·매주 토·일 어학 전국 2027년 토익스피킹 정기시험은 1월 2일부터 6월 27일까지 52회 일정이 공개됐습니다. 주로 토·일요일에 시행하며, 설 연휴 기간에는 2월 9일(화)에 시행합니다. 토요일 시험은 수요일 10시, 일요일 시험은 목요일 10시 접수 마감 · 7~12월 일정은 추후 공개" data-cat="어학" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.toeic.co.kr" rel="nofollow noopener" target="_blank">토익스피킹 2027년 — 1/2~6/27 52회·매주 토·일</a><span class="sub"><span class="badge">어학</span><span class="badge">전국</span></span><span class="sub">YBM 한국TOEIC위원회</span></td><td><span class="lab">요약</span><div class="v">2027년 토익스피킹 정기시험은 1월 2일부터 6월 27일까지 52회 일정이 공개됐습니다. 주로 토·일요일에 시행하며, 설 연휴 기간에는 2월 9일(화)에 시행합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2027-01-02~06-27 52회 공개 · 접수 마감 시험 3일 전 10:00 · 성적 5일 뒤 12:00</div></td><td><span class="lab">혜택·가격</span><div class="v">응시료 84,000원 · 성적 유효기간 2년</div></td><td><span class="lab">조건</span><div class="v">토요일 시험은 수요일 10시, 일요일 시험은 목요일 10시 접수 마감 · 7~12월 일정은 추후 공개</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="오픽(opic) 2027년 — 1/2~12/30 336일 시험 어학 전국 오픽은 2027년 1월 2일부터 12월 30일까지 336일 시험이 잡혀 있습니다. 거의 매일 원하는 날짜에 응시할 수 있습니다. 같은 언어 재응시는 최근 응시일부터 25일 경과 후 · 시험 없는 날 29일(설 연휴 2/6~8, 추석 9/14~16 등)" data-cat="어학" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.opic.co.kr" rel="nofollow noopener" target="_blank">오픽(OPIc) 2027년 — 1/2~12/30 336일 시험</a><span class="sub"><span class="badge">어학</span><span class="badge">전국</span></span><span class="sub">멀티캠퍼스</span></td><td><span class="lab">요약</span><div class="v">오픽은 2027년 1월 2일부터 12월 30일까지 336일 시험이 잡혀 있습니다. 거의 매일 원하는 날짜에 응시할 수 있습니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2027-01-02~12-30 336일 · 접수 시작 시험 32일 전 · 마감 시험 2일 전 · 성적 5일 뒤</div></td><td><span class="lab">혜택·가격</span><div class="v">응시료 84,000원 · 성적 유효기간 2년</div></td><td><span class="lab">조건</span><div class="v">같은 언어 재응시는 최근 응시일부터 25일 경과 후 · 시험 없는 날 29일(설 연휴 2/6~8, 추석 9/14~16 등)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="컴퓨터활용능력 2027년 상시시험 접수 1/4 시작 국가기술자격 전국 대한상공회의소가 시행하는 컴퓨터활용능력 상시시험의 2027년 접수가 1월 4일(월)부터 시작됩니다. 대한상공회의소 자격평가사업단 누리집에서 접수·일정 확인" data-cat="국가기술자격" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://license.korcham.net" rel="nofollow noopener" target="_blank">컴퓨터활용능력 2027년 상시시험 접수 1/4 시작</a><span class="sub"><span class="badge">국가기술자격</span><span class="badge">전국</span></span><span class="sub">대한상공회의소</span></td><td><span class="lab">요약</span><div class="v">대한상공회의소가 시행하는 컴퓨터활용능력 상시시험의 2027년 접수가 1월 4일(월)부터 시작됩니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2027-01-04(월) 상시시험 접수 시작</div></td><td><span class="lab">혜택·가격</span><div class="v">1급·2급 상시시험</div></td><td><span class="lab">조건</span><div class="v">대한상공회의소 자격평가사업단 누리집에서 접수·일정 확인</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="시험 일정 확인처 — 큐넷·국사편찬위·인사혁신처·ybm·opic 문의 전국 시험 일정은 주관 기관 공식 공고가 우선입니다. 시행처 사정으로 일정이 바뀔 수 있으므로 접수 전 공식 누리집에서 다시 확인하세요. 큐넷 q-net.or.kr · 국사편찬위원회 history.go.kr · 인사혁신처 mpm.go.kr · 토익 toeic.co.kr · 오픽 opic.co.kr" data-cat="문의" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.q-net.or.kr" rel="nofollow noopener" target="_blank">시험 일정 확인처 — 큐넷·국사편찬위·인사혁신처·YBM·OPIc</a><span class="sub"><span class="badge">문의</span><span class="badge">전국</span></span><span class="sub">각 주관 기관</span></td><td><span class="lab">요약</span><div class="v">시험 일정은 주관 기관 공식 공고가 우선입니다. 시행처 사정으로 일정이 바뀔 수 있으므로 접수 전 공식 누리집에서 다시 확인하세요.</div></td><td><span class="lab">기간·일정</span><div class="v">연중</div></td><td><span class="lab">혜택·가격</span><div class="v">무료 조회</div></td><td><span class="lab">조건</span><div class="v">큐넷 q-net.or.kr · 국사편찬위원회 history.go.kr · 인사혁신처 mpm.go.kr · 토익 toeic.co.kr · 오픽 opic.co.kr</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+</tbody>
+</table>
+<div class="empty" id="empty" hidden>조건에 맞는 항목이 없습니다.</div>
+</div>
+<h2 id="faq">자주 묻는 질문</h2>
+<details class="faq"><summary>2027년 9급 공무원 시험은 언제인가요?</summary><p>원서접수는 2027년 1월 25일 9시~1월 29일 18시, 필기시험은 3월 27일, 필기 합격자 발표는 4월 30일, 면접은 5월 27일~6월 1일, 최종 합격자 발표는 6월 16일입니다. 2027년부터 필기 공통과목 한국사는 한국사능력검정시험 3급 이상으로 대체되며, 필기시험 전날까지 등급이 발표된 시험만 인정됩니다.</p></details>
+<details class="faq"><summary>정보처리기사 2027년 시험 일정은?</summary><p>1회 필기 원서접수는 1월 18~21일, 필기시험은 2월 12일~3월 2일, 필기 발표는 3월 10일입니다. 1회 실기 접수는 3월 22~25일, 실기시험은 4월 17일~5월 4일, 발표는 6월 11일입니다. 2회 필기는 5월 7일(접수 4/12~15), 3회 필기는 8월 13일(접수 7/20~23) 시행 예정입니다.</p></details>
+<details class="faq"><summary>한국사능력검정시험 2027년 회차는 몇 번인가요?</summary><p>2027년에는 제82회~86회 모두 5회 시행합니다. 82회는 접수 1월 12~19일·시험 2월 13일(심화), 83회는 4월 20~27일 접수·5월 23일 시험(심화·기본), 84회는 7월 6~13일 접수·8월 7일 시험(심화·기본), 85회는 9월 6~13일 접수·10월 16일 시험(심화), 86회는 11월 2~9일 접수·11월 27일 시험(심화)입니다.</p></details>
+<details class="faq"><summary>토익과 오픽 2027년 일정은 어떻게 되나요?</summary><p>토익 정기시험은 2027년 1월 16일(제587회)부터 12월 25일(제612회)까지 26회 시행합니다. 토익스피킹은 1월 2일부터 6월 27일까지 52회 일정이 공개됐고, 매주 토·일요일에 시행합니다. 오픽은 1월 2일부터 12월 30일까지 336일 시험이 있고, 토익스피킹·오픽 응시료는 각 84,000원입니다.</p></details>
+<h2 id="sources">출처</h2>
+<ul class="sources"><li><a href="https://www.q-net.or.kr" rel="nofollow noopener" target="_blank">큐넷(Q-Net) — 한국산업인력공단 국가자격시험</a></li>
+<li><a href="https://www.mpm.go.kr/mpm/comm/noti/mpmNotice/?boardId=bbs_0000000000000205&amp;category=&amp;cntId=1134&amp;mode=view&amp;pageIdx=1" rel="nofollow noopener" target="_blank">인사혁신처 공고 제2026-595호 — 2027년도 국가공무원 공개경쟁채용시험 등 일정(2026-11-05)</a></li>
+<li><a href="https://www.korea.kr/multi/visualNewsView.do?newsId=148975475" rel="nofollow noopener" target="_blank">대한민국 정책브리핑 — 2027년도 PSAT·국가공무원 공채시험 일정 발표(2026-11-11)</a></li>
+<li><a href="https://www.epass-adm.com" rel="nofollow noopener" target="_blank">한국산업인력공단 — 2027년도 국가전문자격시험 시행일정 사전공고(2026-11-27)</a></li>
+<li><a href="https://www.toeic.co.kr" rel="nofollow noopener" target="_blank">TOEIC 공식 사이트 — 2027 시험일정</a></li>
+<li><a href="https://www.opic.co.kr" rel="nofollow noopener" target="_blank">OPIc 공식 사이트 — 시험일정</a></li>
+<li><a href="https://edu.brandaihub.com/p/2027-certificate-exam-dday-calendar/" rel="nofollow noopener" target="_blank">브랜드 에이아이 에듀 — 2027 자격증 시험일정 캘린더(2026-12-18)</a></li>
+<li><a href="https://www.thefirstacademy.co.kr/news/2027-first-half-language-test-schedule.html" rel="nofollow noopener" target="_blank">더퍼스트 교육뉴스 — 2027 상반기 어학시험 일정(2026-12-10)</a></li></ul>
+<h2 id="이용-안내">이용 안내</h2>
+<p style="color:var(--sub);font-size:13.5px">모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.</p>
+</div></main>
+<script>
+(function(){
+  var q=document.getElementById('q'),fc=document.getElementById('fCat'),fr=document.getElementById('fReg'),cnt=document.getElementById('cnt'),empty=document.getElementById('empty');
+  var rows=[].slice.call(document.querySelectorAll('#tbl tbody tr'));
+  function apply(){
+    var t=q.value.trim().toLowerCase(),c=fc.value,r=fr.value,n=0;
+    rows.forEach(function(tr){
+      var ok=(!t||tr.dataset.q.indexOf(t)>-1)&&(!c||tr.dataset.cat===c)&&(!r||tr.dataset.reg===r);
+      tr.style.display=ok?'':'none'; if(ok)n++;
+    });
+    cnt.textContent='총 '+n+'건'; empty.hidden=n>0;
+  }
+  q.addEventListener('input',apply);fc.addEventListener('change',apply);fr.addEventListener('change',apply);
+})();
+</script>
+<footer><div class="wrap">
+  <p>한국 로컬 데이터 허브 · 공개 출처에서 확인한 사실만 정리합니다. 항목마다 확인일(verified_at)과 원문 링크(source_url)가 있습니다. 신청·이용 전에 원문의 최신 조건을 확인하세요.</p>
+  <p>API·AI 안내: <a href="../../llms.txt">llms.txt</a> · <a href="../../llms-full.txt">llms-full.txt</a> · <a href="../../openapi.json">openapi.json</a> · <a href="../../api/v1/manifest.json">manifest.json</a> · <a href="../../sitemap.xml">sitemap.xml</a></p>
+</div></footer>
+</body>
+</html>

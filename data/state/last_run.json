@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-22T18:40:08+09:00",
+  "checked_at": "2026-12-22T22:20:58+09:00",
   "date": "2026-12-22",
   "watch": [
     {
       "name": "소비자24 리콜뉴스 (파서: 새 리콜 공고 추출)",
       "url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do",
       "status": "ok",
-      "changed": false
+      "changed": true
     },
     {
       "name": "식품안전나라 회수·판매중지 (변화 감지용)",
       "url": "https://impfood.mfds.go.kr/CFCFF01F01/",
       "status": "ok",
-      "changed": false
+      "changed": true
     },
     {
       "name": "응급의료포털 달빛어린이병원 (변화 감지용)",
@@ -25,22 +25,81 @@
       "url": "https://www.costco.co.kr/store-finder",
       "status": "ok",
       "changed": false
+    },
+    {
+      "name": "국세청 보도자료 — 연말정산 일괄제공 안내 (변화 감지용)",
+      "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1356610",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "코레일 승차권예매 (변화 감지용)",
+      "url": "https://www.letskorail.com",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "한국천문연구원 2027년 달력자료 (변화 감지용)",
+      "url": "https://astro.kasi.re.kr/life/post/calendarData?search_year=2027",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "은행연합회 소비자포털 예금상품금리비교 (변화 감지용)",
+      "url": "https://portal.kfb.or.kr/compare/interest_rate.php",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "인천국제공항 주차요금 (변화 감지용)",
+      "url": "https://www.airport.kr/ap_ko/969/subview.do?gubun=m",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "서울시 기후동행패스 FAQ (변화 감지용)",
+      "url": "https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-climatepass",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "국민건강보험공단 일반건강검진 안내 (변화 감지용)",
+      "url": "https://www.nhis.or.kr/nhis/healthin/retrieveMyHealthCareInfo.do",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "넷플릭스 고객센터 (변화 감지용)",
+      "url": "https://help.netflix.com/ko/",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "하이원리조트 공식 (변화 감지용)",
+      "url": "https://www.high1.com/",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "큐넷 국가자격시험 (변화 감지용)",
+      "url": "https://www.q-net.or.kr",
+      "status": "ok",
+      "changed": false
     }
   ],
   "added": {
-    "consumer-recalls-safety": 3,
-    "public-events-quizzes": 18
+    "consumer-recalls-safety": 0,
+    "public-events-quizzes": 0
   },
   "errors": [],
-  "parsed_local_items": 32,
+  "parsed_local_items": 31,
   "build": {
     "returncode": 0,
-    "stdout": " 10 datasets, 236 items, date=2026-12-22\n  childbirth-benefits           18 items  updated=2026-12-22T18:40:00+09:00\n  mart-discounts-holidays       17 items  updated=2026-12-22T18:40:00+09:00\n  public-events-quizzes         46 items  updated=2026-12-22T18:40:08+09:00\n  housing-subscriptions         14 items  updated=2026-12-22T18:40:00+09:00\n  youth-welfare-grants          13 items  updated=2026-12-22T18:40:00+09:00\n  hospital-night-pharmacy       30 items  updated=2026-12-22T18:40:00+09:00\n  popup-festivals               25 items  updated=2026-12-22T18:40:00+09:00\n  telecom-card-promos           32 items  updated=2026-12-22T18:40:00+09:00\n  school-daycare-calendar       15 items  updated=2026-12-22T18:40:00+09:00\n  consumer-recalls-safety       26 items  updated=2026-12-22T18:40:08+09:00",
+    "stdout": "items  updated=2026-12-22T18:40:08+09:00\n  yearend-tax-guide-kr          18 items  updated=2026-12-22T22:30:00+09:00\n  kr-rail-highway-info          19 items  updated=2026-12-22T22:30:00+09:00\n  kr-holidays-2027              23 items  updated=2026-12-22T22:30:00+09:00\n  kr-savings-rates              24 items  updated=2026-12-22T22:30:00+09:00\n  kr-parking-rates              23 items  updated=2026-12-22T22:30:00+09:00\n  kr-transit-passes             18 items  updated=2026-12-22T22:30:00+09:00\n  kr-health-checkups            23 items  updated=2026-12-22T22:30:00+09:00\n  kr-subscription-plans         23 items  updated=2026-12-22T22:30:00+09:00\n  kr-winter-resorts             15 items  updated=2026-12-22T22:30:00+09:00\n  kr-exam-schedules-2027        23 items  updated=2026-12-22T22:30:00+09:00",
     "stderr": ""
   },
   "git": {
     "changed": true,
-    "commit": " create mode 100644 data/state/watch_state.json",
-    "push": "ok"
+    "commit": " create mode 100644 datasets/yearend-tax-guide-kr/index.html"
   }
 }

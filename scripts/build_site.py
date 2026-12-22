@@ -38,6 +38,16 @@ ORDER = [
     "telecom-card-promos",
     "school-daycare-calendar",
     "consumer-recalls-safety",
+    "yearend-tax-guide-kr",
+    "kr-rail-highway-info",
+    "kr-holidays-2027",
+    "kr-savings-rates",
+    "kr-parking-rates",
+    "kr-transit-passes",
+    "kr-health-checkups",
+    "kr-subscription-plans",
+    "kr-winter-resorts",
+    "kr-exam-schedules-2027",
 ]
 
 COMMON_FIELDS = [
@@ -493,9 +503,15 @@ def render_index(datasets, generated_at):
 </article>"""
         )
     upd = datasets[0]["updated_at"] if datasets else generated_at
+    count = len(datasets)
+    topics = ", ".join(d.get("short_title") or d["title"] for d in datasets)
+    lede = (
+        f"{topics}을 공개 출처에서 확인해 정리한 데이터셋 {count}종입니다. "
+        "모든 항목에 원문 링크(source_url)와 확인일(verified_at)이 있습니다."
+    )
     body = f"""<main><div class="wrap">
 <h1>한국 로컬 데이터 허브</h1>
-<p class="lede">출산·육아 지원금, 마트 휴무일, 공공기관 이벤트·퀴즈, 주택 공고, 청년 지원금, 야간·휴일 병원·약국, 겨울 축제·팝업, 알뜰폰·카드 혜택, 입학·방학 일정, 제품 리콜을 공개 출처에서 확인해 정리한 데이터셋 10종입니다. 모든 항목에 원문 링크(source_url)와 확인일(verified_at)이 있습니다.</p>
+<p class="lede">{esc(lede)}</p>
 <div class="stats">
   <div class="stat"><b>{len(datasets)}</b><span>데이터셋</span></div>
   <div class="stat"><b>{total}</b><span>전체 항목</span></div>
@@ -536,7 +552,7 @@ curl -s {BASE_URL}/data/childbirth-benefits.csv -o childbirth-benefits.csv</code
         "@context": "https://schema.org",
         "@type": "WebAPI",
         "name": f"{SITE_NAME} API",
-        "description": "한국 로컬 데이터 10종을 JSON·CSV로 제공하는 공개 API",
+        "description": f"한국 로컬 데이터 {count}종을 JSON·CSV로 제공하는 공개 API",
         "url": f"{BASE_URL}/api/v1/manifest.json",
         "documentation": f"{BASE_URL}/openapi.json",
         "provider": {"@type": "Organization", "name": SITE_NAME, "url": BASE_URL + "/"},
@@ -546,13 +562,13 @@ curl -s {BASE_URL}/data/childbirth-benefits.csv -o childbirth-benefits.csv</code
         "@type": "FAQPage",
         "mainEntity": [
             {"@type": "Question", "name": "데이터는 어떻게 확인하나요?", "acceptedAnswer": {"@type": "Answer", "text": "데이터셋 상세 페이지에서 항목별로 원문 링크(source_url)와 확인일(verified_at)을 확인할 수 있습니다. 각 항목은 공개된 공식·공공 출처에서 확인한 사실만 담았습니다."}},
-            {"@type": "Question", "name": "API로 데이터를 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. /api/v1/manifest.json 에서 10개 데이터셋 목록을, /api/v1/{slug}.json 에서 각 데이터셋 전체를 JSON으로 받을 수 있습니다. /openapi.json 에 OpenAPI 3.1 명세가 있습니다."}},
+            {"@type": "Question", "name": "API로 데이터를 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": f"네. /api/v1/manifest.json 에서 {count}개 데이터셋 목록을, /api/v1/{{slug}}.json 에서 각 데이터셋 전체를 JSON으로 받을 수 있습니다. /openapi.json 에 OpenAPI 3.1 명세가 있습니다."}},
             {"@type": "Question", "name": "데이터는 얼마나 자주 갱신되나요?", "acceptedAnswer": {"@type": "Answer", "text": "매일 오전 5시 30분(한국시간)에 공개 출처와 로컬 기록을 점검해 갱신하고, 날짜별 스냅샷을 /api/v1/history/YYYY-MM-DD/ 에 보존합니다."}},
         ],
     }
     return page_shell(
-        f"{SITE_NAME} — 한국 로컬 데이터 10종 JSON·CSV",
-        "출산·육아 지원금, 마트 휴무일, 공공기관 이벤트·퀴즈, 주택 공고, 청년 지원금, 야간 병원·약국, 겨울 축제, 알뜰폰·카드 혜택, 입학·방학 일정, 제품 리콜을 공개 출처로 정리한 무료 데이터셋 10종.",
+        f"{SITE_NAME} — 한국 로컬 데이터 {count}종 JSON·CSV",
+        f"{topics}을 공개 출처로 정리한 무료 데이터셋 {count}종.",
         BASE_URL + "/",
         body,
         [webapi, faq],
@@ -565,10 +581,11 @@ curl -s {BASE_URL}/data/childbirth-benefits.csv -o childbirth-benefits.csv</code
 # --------------------------------------------------------------------------- #
 def render_llms(datasets, full=False):
     lines = []
+    count = len(datasets)
     if not full:
         lines.append(f"# {SITE_NAME} ({SITE_NAME_EN})")
         lines.append("")
-        lines.append("> 한국 로컬 생활 정보 데이터셋 10종을 JSON·CSV·정적 HTML로 제공하는 무료 공개 데이터 허브. 모든 항목은 공개 출처에서 확인한 사실이며 source_url 과 verified_at 을 포함한다. 개인정보 없음.")
+        lines.append(f"> 한국 로컬 생활 정보 데이터셋 {count}종을 JSON·CSV·정적 HTML로 제공하는 무료 공개 데이터 허브. 모든 항목은 공개 출처에서 확인한 사실이며 source_url 과 verified_at 을 포함한다. 개인정보 없음.")
         lines.append("")
         lines.append("## AI 에이전트 / 개발자용 빠른 경로")
         lines.append("")
@@ -596,7 +613,7 @@ def render_llms(datasets, full=False):
         return "\n".join(lines) + "\n"
     lines.append(f"# {SITE_NAME} — 전체 데이터 ({SITE_NAME_EN} full)")
     lines.append("")
-    lines.append("> 10개 데이터셋의 모든 항목 요약. 원문 확인일과 출처 URL을 항목마다 표기한다. 개인정보 없음.")
+    lines.append(f"> {count}개 데이터셋의 모든 항목 요약. 원문 확인일과 출처 URL을 항목마다 표기한다. 개인정보 없음.")
     lines.append("")
     for ds in datasets:
         slug = ds["dataset"]
@@ -631,11 +648,13 @@ def render_llms(datasets, full=False):
 
 
 def render_openapi(datasets, generated_at):
+    count = len(datasets)
+    dataset_names = ", ".join(d.get("short_title") or d["title"] for d in datasets)
     paths = {
         "/api/v1/manifest.json": {
             "get": {
                 "operationId": "getManifest",
-                "summary": "데이터셋 10종 메타 목록",
+                "summary": f"데이터셋 {count}종 메타 목록",
                 "tags": ["manifest"],
                 "responses": {
                     "200": {
@@ -689,10 +708,9 @@ def render_openapi(datasets, generated_at):
         "info": {
             "title": f"{SITE_NAME} API",
             "version": SCHEMA_VERSION,
-            "summary": "한국 로컬 생활 정보 10종 공개 데이터 API",
+            "summary": f"한국 로컬 생활 정보 {count}종 공개 데이터 API",
             "description": (
-                "출산·육아 지원금, 마트 할인·휴무일, 공공기관 이벤트·퀴즈, 주택 공고, 청년 지원금, "
-                "야간·휴일 병원·약국, 겨울 축제·팝업, 알뜰폰·카드 혜택, 입학·방학 일정, 제품 리콜 데이터셋. "
+                f"{dataset_names} 데이터셋 {count}종. "
                 "모든 항목은 공개 출처 확인분이며 개인정보가 없다. 이 명세는 GPT Actions, MCP 래퍼, "
                 "RapidAPI 등 유료 API 게이트웨이에 그대로 연결할 수 있는 구조다."
             ),

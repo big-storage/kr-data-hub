@@ -1,0 +1,318 @@
+{
+  "dataset": "kr-rail-highway-info",
+  "title": "2027 설 연휴 KTX·SRT 예매 & 고속도로 통행료·요금 DB",
+  "short_title": "KTX·SRT·고속도로",
+  "description": "2026년 9월 고속철도 통합 이후 KTX 운임표와 2027년 설 연휴(2/6~9) 승차권 예매 일정, 고속도로 명절 통행료 면제 기준을 코레일·국토교통부·법령 발표 기준으로 정리했습니다.",
+  "updated_at": "2026-12-22T22:30:00+09:00",
+  "schema_version": "1.0",
+  "keywords": [
+    "설 기차표",
+    "KTX 예매",
+    "SRT",
+    "KTX 요금",
+    "고속도로 통행료",
+    "명절 통행료 면제",
+    "코레일+",
+    "2027 설"
+  ],
+  "sources": [
+    {
+      "name": "코레일(한국철도공사) 보도자료 — 9월부터 고속철도 통합 운영(2026-08-05)",
+      "url": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=27135"
+    },
+    {
+      "name": "코레일 승차권예매 — 2027년 설 연휴기간 승차권 예매 안내(2026-12-04 게시)",
+      "url": "https://www.letskorail.com"
+    },
+    {
+      "name": "국토교통부 — 2026 설 특별교통대책 보도자료(2026-02-10)",
+      "url": "https://ktdb.go.kr/www/selectBbsNttView.do?bbsNo=3&key=46&nttNo=3794"
+    },
+    {
+      "name": "코레일 KTX 운임표(2026-09-01 기준) — 값의기억 정리",
+      "url": "https://aeaea.app/insights/ktx-fare-table/"
+    },
+    {
+      "name": "유료도로법 시행령 제8조 — 국가법령정보센터",
+      "url": "https://www.law.go.kr"
+    },
+    {
+      "name": "2027 설 기차표 예매 정리 — 코레일 공지 기준(2026-12-10)",
+      "url": "https://train.bulldogwealth.co.kr/seollal-2027-train-booking/"
+    },
+    {
+      "name": "2027 설 통행료 면제 기준 정리(2026-12-10)",
+      "url": "https://tollfree.bulldogwealth.co.kr/seol-2027-tollfree/"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "2027년 설 기차표는 언제 예매하나요?",
+      "a": "2026년 12월 22일 기준 정확한 예매 날짜는 아직 발표되지 않았습니다. 코레일은 승차권예매 홈페이지 팝업(2026-12-04)에서 2027년 2월 5일(금)~9일(화) 운행하는 모든 열차의 승차권을 2027년 1월 중 별도 시행한다고 안내했습니다. 지난해 2026년 설에는 교통약자 사전예매 1월 15~16일, 모든 국민 일반예매 1월 19~21일에 열렸습니다."
+    },
+    {
+      "q": "서울~부산 KTX 요금은 얼마인가요?",
+      "a": "2026년 9월 1일 고속철도 통합 이후 일반실 기준 서울역→부산 54,400원, 수서역→부산 52,900원입니다. 인하 전 서울~부산 59,800원에서 내렸고, 같은 구간은 수서역 출발이 서울역 출발보다 1,500원 저렴합니다."
+    },
+    {
+      "q": "2027년 설 고속도로 통행료는 무료인가요?",
+      "a": "유료도로법 시행령 제8조에 따라 설날 전날·당일·다음날인 2027년 2월 6일(토)~8일(월)은 면제 대상 날입니다. 다만 실제 면제는 국토교통부 고시와 국무회의 의결로 정해지며, 대체공휴일인 2월 9일(화)은 국무회의 지정이 있어야 포함됩니다. 2026년 12월 22일 기준 2027년 설 면제 기간은 아직 발표되지 않았습니다."
+    },
+    {
+      "q": "SRT만 가입했던 사람은 2027년 설 기차표를 어떻게 사나요?",
+      "a": "2026년 9월 1일 KTX·SRT 통합 운영 이후 수서역 출발 열차도 코레일+ 또는 코레일 홈페이지에서 KTX로 예매합니다. SR 회원번호로는 명절 승차권을 예매할 수 없고 통합회원 계정으로 전환해야 하므로, 예매 전에 미리 전환을 마쳐 두는 것이 좋습니다."
+    }
+  ],
+  "items": [
+    {
+      "id": "rail-2027-seollal-dates",
+      "title": "2027년 설 연휴와 설날 — 2월 6일(토)~9일(화) 4일",
+      "category": "일정",
+      "region": "전국",
+      "summary": "2027년 설날은 2월 7일(일)이고, 설 연휴 2월 6~8일에 대체공휴일 2월 9일(화)이 붙어 나흘 연휴입니다.",
+      "deadline_or_schedule": "2027-02-06(토)~02-09(화) · 설날 02-07(일)",
+      "benefit_or_price": "4일 연휴",
+      "conditions": "우주항공청 2027년 월력요항 기준 · 임시공휴일 지정 여부에 따라 달라질 수 있음",
+      "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156768474",
+      "verified_at": "2026-12-22",
+      "host": "우주항공청"
+    },
+    {
+      "id": "rail-2027-seollal-booking-notice",
+      "title": "2027년 설 승차권 예매 — 2027년 1월 중 별도 시행",
+      "category": "예매",
+      "region": "전국",
+      "summary": "코레일은 2026년 12월 4일 승차권예매 홈페이지 팝업에서 2027년 설 연휴(2/5~2/9) 열차 승차권을 2027년 1월 중 별도 시행한다고 공지했습니다. 정확한 날짜·시간·노선별 일정은 아직 미발표입니다.",
+      "deadline_or_schedule": "2027년 1월 중 · 대상 열차 2027-02-05(금)~02-09(화)",
+      "benefit_or_price": "대상: KTX·일반열차 포함 2/5~2/9 운행 모든 열차",
+      "conditions": "정확한 예매일·시간·결제기한은 코레일 후속 공지 확인 · 일반 승차권 2개월 전 예매와 별도 운영",
+      "source_url": "https://www.letskorail.com",
+      "verified_at": "2026-12-22",
+      "host": "코레일",
+      "phone": "1588-7788"
+    },
+    {
+      "id": "rail-2026-seollal-precedent",
+      "title": "2026년 설 명절 승차권 예매 실제 일정(참고 사례)",
+      "category": "예매",
+      "region": "전국",
+      "summary": "2026년 설에는 교통약자 사전예매 1/15~16, 모든 국민 일반예매 1/19~21, 결제 1/22~25, 잔여석 판매 1/21 15시 순서로 진행됐습니다.",
+      "deadline_or_schedule": "2026-01-15~01-16 교통약자 · 01-19~01-21 일반(07~13시) · 01-22 0시~01-25 결제",
+      "benefit_or_price": "대상 2026-02-13~02-18 운행 열차",
+      "conditions": "2027년 확정 일정이 아닌 지난해 참고 사례 · 2026년 설 예매는 1월 7일 공지",
+      "source_url": "https://alzza24.com/articles/seollal-2027-train-ticket-booking-date-refund-fee",
+      "verified_at": "2026-12-22",
+      "host": "코레일"
+    },
+    {
+      "id": "rail-2026-chuseok-precedent",
+      "title": "2026년 추석 명절 승차권 예매 실제 일정(참고 사례)",
+      "category": "예매",
+      "region": "전국",
+      "summary": "KTX·SRT 통합 이후 첫 명절이었던 2026년 추석에는 교통약자 9/3~4, 모든 국민 일반예매 9/7~11, 결제 9/12~15, 잔여석 9/11 15시에 진행됐습니다.",
+      "deadline_or_schedule": "2026-09-03~09-04 교통약자 · 09-07~09-11 일반(07~13시) · 09-12 0시~09-15 결제",
+      "benefit_or_price": "대상 2026-09-23~09-27 운행 열차 · 노선·열차종별로 예매일 분리",
+      "conditions": "2027년 확정 일정이 아닌 참고 사례 · 통합 이후에는 수서 출발 열차도 코레일에서 예매",
+      "source_url": "https://alzza24.com/articles/seollal-2027-train-ticket-booking-date-refund-fee",
+      "verified_at": "2026-12-22",
+      "host": "코레일"
+    },
+    {
+      "id": "rail-integration-2026",
+      "title": "2026년 9월 1일 KTX·SRT 통합 운영 — 수서역도 코레일+에서 예매",
+      "category": "제도",
+      "region": "전국",
+      "summary": "코레일과 SR이 통합운영을 시작해 서울·수서역 출발 고속열차를 코레일+ 앱과 코레일 홈페이지에서 한 번에 조회·예매할 수 있게 됐습니다. SRT 차량은 KTX-산천으로 명칭이 바뀌었습니다.",
+      "deadline_or_schedule": "2026-09-01 시행",
+      "benefit_or_price": "KTX 운임 평균 10% 인하 · 고속열차 주당 11만 6천석 추가 공급 · 수서역 마일리지 5%·환승 30% 할인",
+      "conditions": "수서 출·도착 열차는 KTX로 발권 · 기존 코레일톡·SRT 앱 예매 기능은 일부 유지",
+      "source_url": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=27135",
+      "verified_at": "2026-12-22",
+      "host": "코레일·국토교통부"
+    },
+    {
+      "id": "rail-srt-members",
+      "title": "SRT만 가입한 회원은 통합회원 전환 필요",
+      "category": "예매",
+      "region": "전국",
+      "summary": "SR 앱·홈페이지 회원 예매는 2026년 8월 31일 끝났고, 9월 1일부터 수서역 출발 열차는 KTX로 예매합니다. 명절 승차권은 기존 SR 회원번호로 예매할 수 없고 통합회원 계정만 가능합니다.",
+      "deadline_or_schedule": "2026-08-31 SR 회원 예매 종료 · 2026-09-01 통합 운영",
+      "benefit_or_price": "통합회원 전환 후 코레일+에서 예매",
+      "conditions": "코레일만 가입자는 자동 전환 · 코레일·SRT 둘 다 가입자는 실적·쿠폰 이관 동의 선택 · SRT만 가입자는 전환 페이지에서 새로 가입",
+      "source_url": "https://www.hugowellbeing.com/entry/2027-%EC%84%A4-KTX-SRT-%EC%98%88%EB%A7%A4-SRT-%ED%9A%8C%EC%9B%90%EC%9D%80-%ED%86%B5%ED%95%A9%ED%9A%8C%EC%9B%90-%EC%A0%84%ED%99%98%EB%B6%80%ED%84%B0",
+      "verified_at": "2026-12-22",
+      "host": "SR·코레일"
+    },
+    {
+      "id": "rail-fare-seoul-busan",
+      "title": "KTX 서울역→부산 일반실 54,400원(특실 78,900원)",
+      "category": "요금",
+      "region": "서울→부산",
+      "summary": "2026년 9월 1일 적용 KTX 운임표 기준 서울역→부산 성인 일반실 편도 요금입니다. 인하 전 59,800원에서 내렸습니다.",
+      "deadline_or_schedule": "2026-09-01 적용 운임표",
+      "benefit_or_price": "일반실 54,400원 · 우등실 65,300원 · 특실 78,900원 (어른 편도)",
+      "conditions": "경주 경유 표 기준 · 서울→부산은 편에 따라 48,000~54,400원으로 다를 수 있음",
+      "source_url": "https://aeaea.app/insights/ktx-fare-table/",
+      "verified_at": "2026-12-22",
+      "host": "코레일 KTX 운임표"
+    },
+    {
+      "id": "rail-fare-suseo-busan",
+      "title": "KTX 수서역→부산 일반실 52,900원 — 서울역보다 1,500원 저렴",
+      "category": "요금",
+      "region": "서울→부산",
+      "summary": "수서역 출발 부산행 KTX 일반실은 52,900원으로, 같은 도착지 기준 서울역 출발보다 1,500원 저렴합니다.",
+      "deadline_or_schedule": "2026-09-01 적용 운임표",
+      "benefit_or_price": "일반실 52,900원 · 특실 76,700원 (어른 편도)",
+      "conditions": "수서~서울 구간 거리 차이를 고정액으로 반영해 주요 구간 모두 1,500원 차이",
+      "source_url": "https://haru-check.tistory.com/15",
+      "verified_at": "2026-12-22",
+      "host": "코레일 KTX 운임표"
+    },
+    {
+      "id": "rail-fare-gyeongbu",
+      "title": "경부선 KTX 주요 구간 운임 — 대전 21,600원·동대구 39,000원",
+      "category": "요금",
+      "region": "서울→대전·대구",
+      "summary": "서울역 출발 경부선 주요 구간 성인 일반실 편도 요금입니다. 수서역 출발은 각각 1,500원 저렴합니다.",
+      "deadline_or_schedule": "2026-09-01 적용 운임표",
+      "benefit_or_price": "서울→대전 21,600원(수서 20,100원) · 서울→동대구 39,000원(수서 37,500원) · 서울→울산 48,400원(수서 47,000원)",
+      "conditions": "경주 경유 표 기준 · 수원 경유 편은 별도 운임(서울→대전 16,400원, 서울→부산 48,000원)",
+      "source_url": "https://aeaea.app/insights/ktx-fare-table/",
+      "verified_at": "2026-12-22",
+      "host": "코레일 KTX 운임표"
+    },
+    {
+      "id": "rail-fare-honam",
+      "title": "호남선 KTX 주요 구간 운임 — 용산→광주송정 42,000원",
+      "category": "요금",
+      "region": "용산→광주·목포",
+      "summary": "용산역 출발 호남선 주요 구간 성인 일반실 편도 요금입니다. 수서역 출발 열차도 같은 도착지 기준 1,500원 저렴합니다.",
+      "deadline_or_schedule": "2026-09-01 적용 운임표",
+      "benefit_or_price": "용산→광주송정 42,000원(수서 40,900원) · 서울→목포 48,300원(수서 46,800원) · 용산→여수엑스포 45,400원(수서 44,200원)",
+      "conditions": "공주 경유 표 기준 · 특실은 일반실 운임에 특실요금을 더한 금액",
+      "source_url": "https://aeaea.app/insights/ktx-fare-table/",
+      "verified_at": "2026-12-22",
+      "host": "코레일 KTX 운임표"
+    },
+    {
+      "id": "rail-fare-gangneung-pohang",
+      "title": "강릉선·동해선 KTX 운임 — 서울→강릉 27,600원",
+      "category": "요금",
+      "region": "서울→강릉·동해·포항",
+      "summary": "서울역·청량리역 출발 강릉선과 서울·수서 출발 동해선 KTX 성인 일반실 편도 요금입니다.",
+      "deadline_or_schedule": "2026-09-01 적용 운임표",
+      "benefit_or_price": "서울→강릉 27,600원 · 청량리→강릉 26,000원 · 서울→동해 31,300원 · 서울→포항 48,800원(수서 47,400원)",
+      "conditions": "강릉선은 서울역·청량리역 차이가 1,600원 · 운임표 A 기준",
+      "source_url": "https://aeaea.app/insights/ktx-fare-table/",
+      "verified_at": "2026-12-22",
+      "host": "코레일 KTX 운임표"
+    },
+    {
+      "id": "rail-special-class-structure",
+      "title": "KTX 특실·우등실 요금 구조 — 일반실 운임 + 특실요금",
+      "category": "요금",
+      "region": "전국",
+      "summary": "KTX 특실·우등실은 별도 가격표가 아니라 일반실 운임에 특실요금·우등요금을 더하는 구조입니다.",
+      "deadline_or_schedule": "2026-09-01 적용 운임표",
+      "benefit_or_price": "서울~부산: 일반실 54,400 + 우등 10,900 = 65,300원 · 특실 24,500 = 78,900원",
+      "conditions": "특실요금은 거리에 비례해 상승 · 열차·좌석 등급에 따라 호실 명칭이 다를 수 있음",
+      "source_url": "https://haru-check.tistory.com/15",
+      "verified_at": "2026-12-22",
+      "host": "코레일 KTX 운임표"
+    },
+    {
+      "id": "rail-advance-booking-2months",
+      "title": "일반 철도 승차권 예매 기간 출발 2개월 전으로 확대",
+      "category": "예매",
+      "region": "전국",
+      "summary": "2026년 10월 1일부터 KTX 등 철도 승차권 일반 예매 기간이 출발 1개월 전에서 2개월 전으로 늘었습니다. 다만 명절 승차권은 별도 일정으로 판매됩니다.",
+      "deadline_or_schedule": "2026-10-01 시행",
+      "benefit_or_price": "일반 승차권 출발 2개월 전 예매",
+      "conditions": "설·추석 명절 열차는 별도 명절 예매 일정 적용 · 2027 설은 2027년 1월 중 별도 시행",
+      "source_url": "https://goodphe.com/reports/seollal-2027-train-ticket-booking-dates_20261127.html",
+      "verified_at": "2026-12-22",
+      "host": "국토교통부·코레일"
+    },
+    {
+      "id": "highway-2027-toll-statutory",
+      "title": "2027년 설 고속도로 통행료 — 법령상 면제일 2월 6~8일",
+      "category": "통행료",
+      "region": "전국",
+      "summary": "유료도로법 시행령 제8조는 설날 전날·설날·다음날을 고속국도 통행료 100% 감면일로 정합니다. 2027년 설날(2월 7일) 기준으로 2월 6일(토)~8일(월)이 이에 해당합니다.",
+      "deadline_or_schedule": "2027-02-06(토) 0시~02-08(월) 24시 (법령상 면제일)",
+      "benefit_or_price": "통행료 100% 감면(국토교통부 고시 고속국도)",
+      "conditions": "실제 면제는 국토교통부 고시·국무회의 의결로 확정 · 대체공휴일 2월 9일(화)은 별도 지정 필요 · 2026-12-22 기준 미발표",
+      "source_url": "https://tollfree.bulldogwealth.co.kr/seol-2027-tollfree/",
+      "verified_at": "2026-12-22",
+      "host": "유료도로법 시행령"
+    },
+    {
+      "id": "highway-2027-toll-holiday9",
+      "title": "2027년 2월 9일(대체공휴일) 통행료 면제 — 국무회의 지정 전",
+      "category": "통행료",
+      "region": "전국",
+      "summary": "2027년 설 연휴 마지막 날인 2월 9일(화)은 대체공휴일이지만, 유료도로법 시행령이 정한 사흘(2/6~8) 밖이어서 국무회의 심의를 거쳐 지정돼야 면제됩니다. 2026년 12월 22일 기준 발표 전입니다.",
+      "deadline_or_schedule": "2027-02-09(화) — 지정 여부 미정",
+      "benefit_or_price": "지정되면 2월 9일 24시까지 면제 · 최근 6차례 명절은 모두 4일 면제",
+      "conditions": "확인처: 국토교통부 보도자료·대한민국 정책브리핑 · 확정 전 날짜를 단정하지 말 것",
+      "source_url": "https://aradwo.com/seollal-toll-free/",
+      "verified_at": "2026-12-22",
+      "host": "국토교통부"
+    },
+    {
+      "id": "highway-2026-toll-precedent",
+      "title": "2026년 설·추석 통행료 면제 사례 — 각 4일, 민자 포함",
+      "category": "통행료",
+      "region": "전국",
+      "summary": "2026년 설에는 2월 15~18일, 2026년 추석에는 9월 24~27일 나흘간 민자고속도로를 포함한 전국 고속도로 통행료가 면제됐습니다.",
+      "deadline_or_schedule": "2026 설 02-15~02-18 · 2026 추석 09-24~09-27 (각 4일)",
+      "benefit_or_price": "전국 고속도로(민자 포함) 통행료 100% 면제",
+      "conditions": "지자체가 관리하는 유료 터널·다리·고속화도로는 별도 공지 확인",
+      "source_url": "https://ktdb.go.kr/www/selectBbsNttView.do?bbsNo=3&key=46&nttNo=3794",
+      "verified_at": "2026-12-22",
+      "host": "국토교통부"
+    },
+    {
+      "id": "highway-seoul-busan-toll",
+      "title": "서울→부산 고속도로 통행료 1종 18,600원",
+      "category": "통행료",
+      "region": "서울→부산",
+      "summary": "한국도로공사 요금표(2026-12-02 기준) 기준 서울→부산 1종 차량 편도 통행료는 18,600원입니다.",
+      "deadline_or_schedule": "2026-12-02 요금표 기준",
+      "benefit_or_price": "1종 18,600원",
+      "conditions": "차종·경로(하이패스/일반)에 따라 달라질 수 있음 · 명절 면제 기간에는 0원",
+      "source_url": "https://tollfree.bulldogwealth.co.kr/seol-2027-tollfree/",
+      "verified_at": "2026-12-22",
+      "host": "한국도로공사"
+    },
+    {
+      "id": "highway-midnight-rule",
+      "title": "명절 통행료 면제 — 자정 걸친 차량도 면제",
+      "category": "통행료",
+      "region": "전국",
+      "summary": "통행료 면제 기간에 진입하거나 진출한 기록이 하나라도 있으면 그 통행은 전액 면제됩니다. 하이패스는 평소처럼 통과하면 0원으로 처리됩니다.",
+      "deadline_or_schedule": "면제 기간 진입 또는 진출 기준",
+      "benefit_or_price": "전액 0원 · 별도 신청 없음",
+      "conditions": "예: 2/5 밤 11시 진입→2/6 새벽 진출 면제, 2/8 밤 진입→2/9 새벽 진출 면제 · 일반차로는 통행권 수취·제출",
+      "source_url": "https://tollfree.bulldogwealth.co.kr/seol-2027-tollfree/",
+      "verified_at": "2026-12-22",
+      "host": "국토교통부"
+    },
+    {
+      "id": "rail-highway-channels",
+      "title": "예매·교통정보 확인처 — 코레일 1588-7788·도로공사 1588-2504",
+      "category": "문의",
+      "region": "전국",
+      "summary": "2027년 설 승차권 예매와 고속도로 실시간 교통정보는 각 공식 채널에서 확인합니다.",
+      "deadline_or_schedule": "연중",
+      "benefit_or_price": "코레일+ 앱·코레일 홈페이지 · 로드플러스(roadplus.co.kr)",
+      "conditions": "설 예매 공지: 코레일 승차권예매 홈페이지 · 통행료 면제: 국토교통부 보도자료",
+      "source_url": "https://www.letskorail.com",
+      "verified_at": "2026-12-22",
+      "host": "코레일·한국도로공사",
+      "phone": "1588-7788 / 1588-2504"
+    }
+  ],
+  "item_count": 19
+}

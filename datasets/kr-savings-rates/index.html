@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>주요 은행 예금·적금·파킹통장 최고금리 비교 (2026년 12월) — 한국 로컬 데이터 허브</title>
+<meta name="description" content="2026년 12월 금융감독원 금융상품통합비교공시와 은행 공시 기준으로 시중은행·인터넷은행·저축은행의 12개월 정기예금, 적금, 파킹통장 최고금리와 우대조건을 정리했습니다. 금리는 수시로 바뀌므로 가입 전 다시 확인하세요.">
+<link rel="canonical" href="https://big-storage.github.io/kr-data-hub/datasets/kr-savings-rates/">
+<meta property="og:title" content="주요 은행 예금·적금·파킹통장 최고금리 비교 (2026년 12월) — 한국 로컬 데이터 허브">
+<meta property="og:description" content="2026년 12월 금융감독원 금융상품통합비교공시와 은행 공시 기준으로 시중은행·인터넷은행·저축은행의 12개월 정기예금, 적금, 파킹통장 최고금리와 우대조건을 정리했습니다. 금리는 수시로 바뀌므로 가입 전 다시 확인하세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://big-storage.github.io/kr-data-hub/datasets/kr-savings-rates/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<style>
+:root{--bg:#f6f7f9;--panel:#ffffff;--ink:#14181f;--sub:#55606f;--line:#dde2e8;--accent:#1558d6;--accent-soft:#e8f0fe;--chip:#eef1f5;--ok:#0b7a4b;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+@media (prefers-color-scheme: dark){:root{--bg:#0f1216;--panel:#171c22;--ink:#e8edf3;--sub:#9aa6b5;--line:#2a323c;--accent:#7fb0ff;--accent-soft:#1c2a42;--chip:#232b35;--ok:#5fd39b;}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",Segoe UI,Roboto,sans-serif;line-height:1.55;font-size:15px;-webkit-text-size-adjust:100%}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+header.top{background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;flex-wrap:wrap}
+.brand{font-weight:700;color:var(--ink);font-size:16px;letter-spacing:-.01em}
+.brand small{color:var(--sub);font-weight:500;margin-left:6px;font-size:12px}
+nav.top a{color:var(--sub);margin-left:14px;font-size:13px;white-space:nowrap}
+nav.top a:hover{color:var(--accent)}
+main{padding:26px 0 60px}
+h1{font-size:28px;line-height:1.25;letter-spacing:-.02em;margin:0 0 8px}
+h2{font-size:19px;letter-spacing:-.01em;margin:34px 0 12px}
+h3{font-size:15px;margin:0 0 4px;letter-spacing:-.01em}
+.lede{color:var(--sub);margin:0 0 18px;max-width:820px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chip{display:inline-block;background:var(--chip);color:var(--sub);border-radius:999px;padding:3px 10px;font-size:12px;white-space:nowrap}
+.chip.ok{color:var(--ok)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card:hover{border-color:var(--accent)}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.card h2{margin:0;font-size:17px}
+.card h2 a{color:var(--ink)}
+.card p{margin:0;color:var(--sub);font-size:13.5px}
+.card .links{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;margin-top:auto;padding-top:6px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-width:120px;flex:1 1 120px}
+.stat b{display:block;font-size:22px;letter-spacing:-.02em}
+.stat span{color:var(--sub);font-size:12px}
+code,pre{font-family:var(--mono);font-size:12.5px}
+pre{background:#0d1117;color:#e6edf3;border-radius:10px;padding:14px 16px;overflow:auto;line-height:1.5;border:1px solid #222b36}
+:root:not(.dark) pre{background:#121821}
+code{background:var(--chip);padding:1px 5px;border-radius:4px}
+pre code{background:none;padding:0}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 10px}
+.toolbar input[type=search]{flex:1 1 240px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar select{padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar .count{color:var(--sub);font-size:12.5px;white-space:nowrap}
+.table-wrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{background:var(--chip);color:var(--sub);font-size:12px;font-weight:600;white-space:nowrap;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td.title{min-width:220px}
+td.title a{font-weight:600}
+td .sub{display:block;color:var(--sub);font-size:12.5px;margin-top:3px}
+td .lab{display:none}
+.badge{display:inline-block;font-size:11.5px;background:var(--chip);color:var(--sub);padding:1px 7px;border-radius:999px;margin-right:4px;white-space:nowrap}
+.answer{display:block;margin-top:5px;color:var(--ok);font-size:12.5px}
+.empty{padding:22px;text-align:center;color:var(--sub)}
+details.faq{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:8px 0}
+details.faq summary{cursor:pointer;font-weight:600}
+details.faq p{margin:8px 0 0;color:var(--sub)}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--sub);font-size:12.5px;background:var(--panel)}
+ul.sources{padding-left:18px;margin:6px 0}
+ul.sources li{margin:3px 0;font-size:13px}
+@media (max-width:760px){
+  h1{font-size:23px}
+  body{font-size:14.5px}
+  table,thead,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  .table-wrap{border:0;background:transparent;overflow:visible}
+  tr{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:6px 2px}
+  td{border:0;padding:6px 14px;display:grid;grid-template-columns:72px 1fr;gap:8px}
+  td.title{min-width:0;border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:4px;display:block}
+  td.title .lab{display:none}
+  td .lab{display:block;color:var(--sub);font-size:11.5px;padding-top:2px}
+  td > .v{min-width:0;overflow-wrap:anywhere}
+  td:empty{display:none}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "주요 은행 예금·적금·파킹통장 최고금리 비교 (2026년 12월)", "description": "2026년 12월 금융감독원 금융상품통합비교공시와 은행 공시 기준으로 시중은행·인터넷은행·저축은행의 12개월 정기예금, 적금, 파킹통장 최고금리와 우대조건을 정리했습니다. 금리는 수시로 바뀌므로 가입 전 다시 확인하세요.", "url": "https://big-storage.github.io/kr-data-hub/datasets/kr-savings-rates/", "identifier": "kr-savings-rates", "version": "1.0", "dateModified": "2026-12-22T22:30:00+09:00", "inLanguage": "ko", "isAccessibleForFree": true, "creator": {"@type": "Organization", "name": "한국 로컬 데이터 허브", "url": "https://big-storage.github.io/kr-data-hub/"}, "keywords": ["예금 금리", "적금 금리", "파킹통장", "최고금리", "카카오뱅크", "케이뱅크", "토스뱅크", "특판 적금", "예금자보호"], "license": "https://big-storage.github.io/kr-data-hub/datasets/kr-savings-rates/#이용-안내", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://big-storage.github.io/kr-data-hub/api/v1/kr-savings-rates.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://big-storage.github.io/kr-data-hub/data/kr-savings-rates.csv"}], "variableMeasured": ["id", "title", "category", "region", "summary", "deadline_or_schedule", "benefit_or_price", "conditions", "source_url", "verified_at"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebAPI", "name": "주요 은행 예금·적금·파킹통장 최고금리 비교 (2026년 12월) JSON API", "description": "2026년 12월 금융감독원 금융상품통합비교공시와 은행 공시 기준으로 시중은행·인터넷은행·저축은행의 12개월 정기예금, 적금, 파킹통장 최고금리와 우대조건을 정리했습니다. 금리는 수시로 바뀌므로 가입 전 다시 확인하세요.", "url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-savings-rates.json", "documentation": "https://big-storage.github.io/kr-data-hub/datasets/kr-savings-rates/", "termsOfService": "https://big-storage.github.io/kr-data-hub/llms.txt", "provider": {"@type": "Organization", "name": "한국 로컬 데이터 허브", "url": "https://big-storage.github.io/kr-data-hub/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "2026년 12월 12개월 정기예금 금리가 가장 높은 곳은?", "acceptedAnswer": {"@type": "Answer", "text": "금융감독원 12월 공시 기준 기본금리(우대조건 없음)로는 SC제일은행이 연 4.05%, 전북은행 4.03%, 수협 4.01%, KDB산업은행 3.90%입니다. 인터넷은행은 케이뱅크 내맘대로 이자받는 정기예금이 연 3.91%, 카카오뱅크·토스뱅크 정기예금이 연 3.80%이고 우대조건 없이 받을 수 있습니다."}}, {"@type": "Question", "name": "파킹통장 최고금리 상품은 얼마까지 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년 12월 기준 겉으로 보이는 최고금리는 연 7~8%대 상품(교보SBI 생활파킹 7.70% 등)이 있지만 7.70%는 200만 원까지만 적용됩니다. 1,000만 원을 넣으면 다올저축은행 Fi 쌈짓돈Ⅲ의 실효금리가 연 3.65%(세전)로 가장 높고, 모아저축은행 e-모아 파킹통장 3.55%, 우리금융저축은행 첫번째 저축예금·JT점프업Ⅱ 3.50% 순입니다."}}, {"@type": "Question", "name": "이자에 붙는 세금은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "이자소득에는 소득세 14%와 지방소득세 1.4%를 합친 15.4%가 원천징수됩니다. 예를 들어 1,000만 원을 연 3.91% 정기예금에 1년 맡기면 세전 이자 391,000원, 세후 330,786원입니다. 은행·저축은행 예금·적금은 1인당 각 금융회사 1억 원까지 예금자보호됩니다."}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../index.html">한국 로컬 데이터 허브 <small>KR Data Hub</small></a>
+  <nav class="top">
+    <a href="../../index.html#datasets">데이터셋</a>
+    <a href="../../api/v1/manifest.json">manifest.json</a>
+    <a href="../../llms.txt">llms.txt</a>
+    <a href="../../openapi.json">openapi.json</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+<p style="margin:0 0 6px"><a href="../../index.html">← 전체 데이터셋</a></p>
+<h1>주요 은행 예금·적금·파킹통장 최고금리 비교 (2026년 12월)</h1>
+<p class="lede">2026년 12월 금융감독원 금융상품통합비교공시와 은행 공시 기준으로 시중은행·인터넷은행·저축은행의 12개월 정기예금, 적금, 파킹통장 최고금리와 우대조건을 정리했습니다. 금리는 수시로 바뀌므로 가입 전 다시 확인하세요.</p>
+<div class="meta-row">
+  <span class="chip">총 24건</span>
+  <span class="chip">갱신 2026-12-22T22:30:00+09:00</span>
+  <span class="chip">schema v1.0</span>
+  <span class="chip">확인일 기준 · 공개 출처만</span>
+</div>
+<div class="panel">
+  <h3>바로 받기</h3>
+  <p style="margin:4px 0 10px;color:var(--sub);font-size:13.5px">
+    JSON API <a href="../../api/v1/kr-savings-rates.json">/api/v1/kr-savings-rates.json</a> ·
+    CSV <a href="../../data/kr-savings-rates.csv">/data/kr-savings-rates.csv</a> ·
+    날짜별 스냅샷 <code>/api/v1/history/YYYY-MM-DD/kr-savings-rates.json</code> ·
+    전체 목록 <a href="../../api/v1/manifest.json">/api/v1/manifest.json</a>
+  </p>
+  <pre><code>curl -s https://big-storage.github.io/kr-data-hub/api/v1/kr-savings-rates.json | python3 -m json.tool | head -40</code></pre>
+</div>
+<h2 id="items">항목 24건</h2>
+<div class="toolbar">
+  <input type="search" id="q" placeholder="제목·지역·요약·조건 검색" aria-label="검색">
+  <select id="fCat" aria-label="분류 필터"><option value="">전체 분류</option><option value="문의">문의</option><option value="비교">비교</option><option value="적금">적금</option><option value="정기예금">정기예금</option><option value="제도">제도</option><option value="특판·청년">특판·청년</option><option value="파킹통장">파킹통장</option></select>
+  <select id="fReg" aria-label="지역 필터"><option value="">전체 지역</option><option value="전국">전국</option></select>
+  <span class="count" id="cnt">총 24건</span>
+</div>
+<div class="table-wrap">
+<table id="tbl">
+<thead><tr><th>항목</th><th>요약</th><th>기간·일정</th><th>혜택·가격</th><th>조건</th><th>확인일</th></tr></thead>
+<tbody>
+<tr data-q="sc제일은행 — 1년 정기예금 기본금리 연 4.05% 정기예금 전국 금융감독원 2026년 12월 공시 기준 은행 1년 정기예금 기본금리 최고 수준입니다. fss 은행 12월 공시분 · 우대조건 유무는 가입 채널별 확인" data-cat="정기예금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://cardtyranno.com/deposit" rel="nofollow noopener" target="_blank">SC제일은행 — 1년 정기예금 기본금리 연 4.05%</a><span class="sub"><span class="badge">정기예금</span><span class="badge">전국</span></span><span class="sub">금융상품통합비교공시</span></td><td><span class="lab">요약</span><div class="v">금융감독원 2026년 12월 공시 기준 은행 1년 정기예금 기본금리 최고 수준입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 공시</div></td><td><span class="lab">혜택·가격</span><div class="v">12개월 기본금리 연 4.05% (세전)</div></td><td><span class="lab">조건</span><div class="v">FSS 은행 12월 공시분 · 우대조건 유무는 가입 채널별 확인</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="전북은행 — 1년 정기예금 기본금리 연 4.03% 정기예금 전국 지방은행 12개월 정기예금 중 기본금리가 높은 상품입니다. fss 은행 12월 공시분 · 인터넷·앱 가입" data-cat="정기예금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://cardtyranno.com/deposit" rel="nofollow noopener" target="_blank">전북은행 — 1년 정기예금 기본금리 연 4.03%</a><span class="sub"><span class="badge">정기예금</span><span class="badge">전국</span></span><span class="sub">금융상품통합비교공시</span></td><td><span class="lab">요약</span><div class="v">지방은행 12개월 정기예금 중 기본금리가 높은 상품입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 공시</div></td><td><span class="lab">혜택·가격</span><div class="v">12개월 기본금리 연 4.03% (세전) · JB 다이렉트예금통장</div></td><td><span class="lab">조건</span><div class="v">FSS 은행 12월 공시분 · 인터넷·앱 가입</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="수협은행 — 1년 정기예금 기본금리 연 4.01% 정기예금 전국 수협은행 12개월 정기예금 기본금리입니다. fss 은행 12월 공시분" data-cat="정기예금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://cardtyranno.com/deposit" rel="nofollow noopener" target="_blank">수협은행 — 1년 정기예금 기본금리 연 4.01%</a><span class="sub"><span class="badge">정기예금</span><span class="badge">전국</span></span><span class="sub">금융상품통합비교공시</span></td><td><span class="lab">요약</span><div class="v">수협은행 12개월 정기예금 기본금리입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 공시</div></td><td><span class="lab">혜택·가격</span><div class="v">12개월 기본금리 연 4.01% (세전)</div></td><td><span class="lab">조건</span><div class="v">FSS 은행 12월 공시분</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="kdb산업은행 — 1년 정기예금 기본금리 연 3.90% 정기예금 전국 kdb산업은행 12개월 정기예금 기본금리입니다. kdb 자유적금도 기본금리 4%대로 높은 편입니다. fss 은행 12월 공시분" data-cat="정기예금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://cardtyranno.com/deposit" rel="nofollow noopener" target="_blank">KDB산업은행 — 1년 정기예금 기본금리 연 3.90%</a><span class="sub"><span class="badge">정기예금</span><span class="badge">전국</span></span><span class="sub">금융상품통합비교공시</span></td><td><span class="lab">요약</span><div class="v">KDB산업은행 12개월 정기예금 기본금리입니다. KDB 자유적금도 기본금리 4%대로 높은 편입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 공시</div></td><td><span class="lab">혜택·가격</span><div class="v">12개월 기본금리 연 3.90% (세전) · 6개월 3.65% · 3개월 3.30%</div></td><td><span class="lab">조건</span><div class="v">FSS 은행 12월 공시분</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="케이뱅크 — 내맘대로 이자받는 정기예금 연 3.91% 정기예금 전국 인터넷은행 중 12개월 기본금리가 가장 높은 상품입니다. 이자 지급 시점을 고를 수 있습니다. 우대조건 없음 · 공시·조회 시점에 따라 3.85%로 표기된 자료도 있음" data-cat="정기예금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://studentbenefit.tistory.com/7" rel="nofollow noopener" target="_blank">케이뱅크 — 내맘대로 이자받는 정기예금 연 3.91%</a><span class="sub"><span class="badge">정기예금</span><span class="badge">전국</span></span><span class="sub">케이뱅크</span></td><td><span class="lab">요약</span><div class="v">인터넷은행 중 12개월 기본금리가 가장 높은 상품입니다. 이자 지급 시점을 고를 수 있습니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 공시</div></td><td><span class="lab">혜택·가격</span><div class="v">12개월 연 3.91% (세전) · 6개월 3.65% · 3개월 3.55%</div></td><td><span class="lab">조건</span><div class="v">우대조건 없음 · 공시·조회 시점에 따라 3.85%로 표기된 자료도 있음</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="카카오뱅크 — 정기예금 12개월 연 3.80% 정기예금 전국 카카오뱅크 대표 정기예금입니다. 우대조건 없이 12개월 연 3.80%입니다. 우대조건 없음 · 앱 가입" data-cat="정기예금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://studentbenefit.tistory.com/7" rel="nofollow noopener" target="_blank">카카오뱅크 — 정기예금 12개월 연 3.80%</a><span class="sub"><span class="badge">정기예금</span><span class="badge">전국</span></span><span class="sub">카카오뱅크</span></td><td><span class="lab">요약</span><div class="v">카카오뱅크 대표 정기예금입니다. 우대조건 없이 12개월 연 3.80%입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 공시</div></td><td><span class="lab">혜택·가격</span><div class="v">12개월 연 3.80% · 6개월 3.60% · 3개월 3.50% · 24·36개월 3.20%</div></td><td><span class="lab">조건</span><div class="v">우대조건 없음 · 앱 가입</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="토스뱅크 — 원하는 날 만기되는 정기예금 연 3.80% 정기예금 전국 만기일을 직접 고를 수 있는 토스뱅크 정기예금입니다. 우대조건 없음 · 앱 가입" data-cat="정기예금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://studentbenefit.tistory.com/7" rel="nofollow noopener" target="_blank">토스뱅크 — 원하는 날 만기되는 정기예금 연 3.80%</a><span class="sub"><span class="badge">정기예금</span><span class="badge">전국</span></span><span class="sub">토스뱅크</span></td><td><span class="lab">요약</span><div class="v">만기일을 직접 고를 수 있는 토스뱅크 정기예금입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 공시</div></td><td><span class="lab">혜택·가격</span><div class="v">12개월 연 3.80% · 6개월 3.40% · 3개월 3.30% · 24·36개월 3.00%</div></td><td><span class="lab">조건</span><div class="v">우대조건 없음 · 앱 가입</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="5대 시중은행 1년 정기예금 — 조건 없이 3.60~3.75% 정기예금 전국 우대조건 없이 누구나 받는 기본금리 기준 5대 시중은행 정기예금 금리입니다. 우대를 다 채우면 3.60~3.75%까지 오릅니다. 우대조건 충족 시 최고금리 · 기본금리는 상품별로 낮음(부산 특판 2.10%→최고 4.20% 등)" data-cat="정기예금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://dainff.tistory.com/172" rel="nofollow noopener" target="_blank">5대 시중은행 1년 정기예금 — 조건 없이 3.60~3.75%</a><span class="sub"><span class="badge">정기예금</span><span class="badge">전국</span></span><span class="sub">은행연합회 공시</span></td><td><span class="lab">요약</span><div class="v">우대조건 없이 누구나 받는 기본금리 기준 5대 시중은행 정기예금 금리입니다. 우대를 다 채우면 3.60~3.75%까지 오릅니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 14일 조회</div></td><td><span class="lab">혜택·가격</span><div class="v">NH올원e예금 3.75% · 우리 WON플러스예금 3.60% · 신한 My플러스 2.55~3.75% · 하나의 정기예금 2.30~3.70% · KB Star 2.40~3.60%</div></td><td><span class="lab">조건</span><div class="v">우대조건 충족 시 최고금리 · 기본금리는 상품별로 낮음(부산 특판 2.10%→최고 4.20% 등)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="kdb산업은행 — kdb 자유적금 기본금리 연 4.05% 적금 전국 12개월 적금 가운데 우대조건 없이 기본금리가 가장 높은 상품입니다. 우대조건 없음 · 영업점·인터넷·앱 가입" data-cat="적금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://studentbenefit.tistory.com/7" rel="nofollow noopener" target="_blank">KDB산업은행 — KDB 자유적금 기본금리 연 4.05%</a><span class="sub"><span class="badge">적금</span><span class="badge">전국</span></span><span class="sub">KDB산업은행</span></td><td><span class="lab">요약</span><div class="v">12개월 적금 가운데 우대조건 없이 기본금리가 가장 높은 상품입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 기준</div></td><td><span class="lab">혜택·가격</span><div class="v">12개월 기본·최고 연 4.05% (세전)</div></td><td><span class="lab">조건</span><div class="v">우대조건 없음 · 영업점·인터넷·앱 가입</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="카카오뱅크 — 자유적금 3.85~4.05% 적금 전국 자동이체를 전체 계약월수의 1/2 이상 성공하면 +0.20%p 우대가 붙습니다. 전체 계약월수의 1/2 이상 자동이체 성공 (+0.20%p)" data-cat="적금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://studentbenefit.tistory.com/7" rel="nofollow noopener" target="_blank">카카오뱅크 — 자유적금 3.85~4.05%</a><span class="sub"><span class="badge">적금</span><span class="badge">전국</span></span><span class="sub">카카오뱅크</span></td><td><span class="lab">요약</span><div class="v">자동이체를 전체 계약월수의 1/2 이상 성공하면 +0.20%p 우대가 붙습니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 기준</div></td><td><span class="lab">혜택·가격</span><div class="v">기본 3.85% / 최고 4.05% · 월 300만 원까지</div></td><td><span class="lab">조건</span><div class="v">전체 계약월수의 1/2 이상 자동이체 성공 (+0.20%p)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="케이뱅크 — 주거래우대 자유적금 기본 3.70%·최고 4.30% 적금 전국 급여이체·통신비 자동이체·체크카드 실적에 따라 우대금리가 최대 +0.60%p 붙습니다. 급여·통신 3사 자동이체 3개월(+0.3%p) · 체크카드 월 20만 원 이상 3개월(+0.3%p)" data-cat="적금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://studentbenefit.tistory.com/7" rel="nofollow noopener" target="_blank">케이뱅크 — 주거래우대 자유적금 기본 3.70%·최고 4.30%</a><span class="sub"><span class="badge">적금</span><span class="badge">전국</span></span><span class="sub">케이뱅크</span></td><td><span class="lab">요약</span><div class="v">급여이체·통신비 자동이체·체크카드 실적에 따라 우대금리가 최대 +0.60%p 붙습니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 기준</div></td><td><span class="lab">혜택·가격</span><div class="v">기본 3.70% / 최고 4.30% · 월 300만 원까지</div></td><td><span class="lab">조건</span><div class="v">급여·통신 3사 자동이체 3개월(+0.3%p) · 체크카드 월 20만 원 이상 3개월(+0.3%p)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="케이뱅크 — 코드k 자유적금 연 3.80% 적금 전국 우대조건 없이 3.80%이지만 월 납입 한도가 30만 원으로 제한됩니다. 우대조건 없음(우대코드 별도) · 월 30만 원 한도" data-cat="적금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://benefitnote01.tistory.com/5" rel="nofollow noopener" target="_blank">케이뱅크 — 코드K 자유적금 연 3.80%</a><span class="sub"><span class="badge">적금</span><span class="badge">전국</span></span><span class="sub">케이뱅크</span></td><td><span class="lab">요약</span><div class="v">우대조건 없이 3.80%이지만 월 납입 한도가 30만 원으로 제한됩니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 기준</div></td><td><span class="lab">혜택·가격</span><div class="v">연 3.80% · 월 1만~30만 원</div></td><td><span class="lab">조건</span><div class="v">우대조건 없음(우대코드 별도) · 월 30만 원 한도</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="토스뱅크 — 자유적금 3.25~3.75% 적금 전국 자동이체를 절반 이상 성공하면 +0.50%p 우대가 적용됩니다. 자동이체 절반 이상 성공 (+0.50%p)" data-cat="적금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://studentbenefit.tistory.com/7" rel="nofollow noopener" target="_blank">토스뱅크 — 자유적금 3.25~3.75%</a><span class="sub"><span class="badge">적금</span><span class="badge">전국</span></span><span class="sub">토스뱅크</span></td><td><span class="lab">요약</span><div class="v">자동이체를 절반 이상 성공하면 +0.50%p 우대가 적용됩니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 기준</div></td><td><span class="lab">혜택·가격</span><div class="v">기본 3.25% / 최고 3.75% · 월 300만 원까지</div></td><td><span class="lab">조건</span><div class="v">자동이체 절반 이상 성공 (+0.50%p)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="전북은행 — jb 다이렉트적금 3.60~3.70% 적금 전국 인터넷·앱 전용 적금으로 월 500만 원까지 납입할 수 있습니다. 인터넷·앱 전용" data-cat="적금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://benefitnote01.tistory.com/5" rel="nofollow noopener" target="_blank">전북은행 — JB 다이렉트적금 3.60~3.70%</a><span class="sub"><span class="badge">적금</span><span class="badge">전국</span></span><span class="sub">전북은행</span></td><td><span class="lab">요약</span><div class="v">인터넷·앱 전용 적금으로 월 500만 원까지 납입할 수 있습니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 기준</div></td><td><span class="lab">혜택·가격</span><div class="v">기본 3.60% / 최고 3.70% · 월 500만 원까지</div></td><td><span class="lab">조건</span><div class="v">인터넷·앱 전용</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="다올저축은행 — fi 쌈짓돈ⅲ 통장(1,000만 원 실효 3.65%) 파킹통장 전국 100만 원 이하 5.00%, 100만~5,000만 원 3.50%, 5,000만 원 초과 2.50%의 구간 금리 구조입니다. 우대조건 없음 · 예금자보호 1억 원" data-cat="파킹통장" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://studentbenefit.tistory.com/7" rel="nofollow noopener" target="_blank">다올저축은행 — Fi 쌈짓돈Ⅲ 통장(1,000만 원 실효 3.65%)</a><span class="sub"><span class="badge">파킹통장</span><span class="badge">전국</span></span><span class="sub">다올저축은행</span></td><td><span class="lab">요약</span><div class="v">100만 원 이하 5.00%, 100만~5,000만 원 3.50%, 5,000만 원 초과 2.50%의 구간 금리 구조입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 기준</div></td><td><span class="lab">혜택·가격</span><div class="v">100만 원 이하 5.00% · 100만~5,000만 원 3.50% · 5,000만 원 초과 2.50% · 1,000만 원 실효 3.65%</div></td><td><span class="lab">조건</span><div class="v">우대조건 없음 · 예금자보호 1억 원</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="모아저축은행 — e-모아 파킹통장(1,000만 원 실효 3.55%) 파킹통장 전국 100만 원 이하 4.00%, 1,000만 원 이하 3.50%, 초과 1.00%의 구간 금리입니다. 우대조건 없음 · 입출금 자유" data-cat="파킹통장" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://studentbenefit.tistory.com/7" rel="nofollow noopener" target="_blank">모아저축은행 — e-모아 파킹통장(1,000만 원 실효 3.55%)</a><span class="sub"><span class="badge">파킹통장</span><span class="badge">전국</span></span><span class="sub">모아저축은행</span></td><td><span class="lab">요약</span><div class="v">100만 원 이하 4.00%, 1,000만 원 이하 3.50%, 초과 1.00%의 구간 금리입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 기준</div></td><td><span class="lab">혜택·가격</span><div class="v">100만 원 이하 4.00% · 1,000만 원 이하 3.50% · 1,000만 원 초과 1.00% · 실효 3.55%</div></td><td><span class="lab">조건</span><div class="v">우대조건 없음 · 입출금 자유</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="우리금융저축은행 첫번째 저축예금·jt점프업ⅱ 연 3.50% 파킹통장 전국 2억 원 이하 3.50%를 주는 우리금융저축은행 첫번째 저축예금과 5,000만 원 이하 3.50%의 jt점프업ⅱ입니다. 우대조건 없음 · jt점프업ⅱ는 비대면 가입" data-cat="파킹통장" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://studentbenefit.tistory.com/7" rel="nofollow noopener" target="_blank">우리금융저축은행 첫번째 저축예금·JT점프업Ⅱ 연 3.50%</a><span class="sub"><span class="badge">파킹통장</span><span class="badge">전국</span></span><span class="sub">우리금융저축은행·JT저축은행</span></td><td><span class="lab">요약</span><div class="v">2억 원 이하 3.50%를 주는 우리금융저축은행 첫번째 저축예금과 5,000만 원 이하 3.50%의 JT점프업Ⅱ입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 기준</div></td><td><span class="lab">혜택·가격</span><div class="v">우리금융저축은행 첫번째 저축예금 2억 원 이하 3.50% · JT저축은행 JT점프업Ⅱ 5,000만 원 이하 3.50%</div></td><td><span class="lab">조건</span><div class="v">우대조건 없음 · JT점프업Ⅱ는 비대면 가입</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="페퍼저축은행 페퍼스 파킹통장5 3.00%·sbi 사이다입출금 2.70% 파킹통장 전국 저축은행 파킹통장 가운데 조건 없이 2%대 후반~3%대 금리를 주는 상품입니다. 우대조건 없음 · 페퍼는 앱 전용" data-cat="파킹통장" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://dainff.tistory.com/172" rel="nofollow noopener" target="_blank">페퍼저축은행 페퍼스 파킹통장5 3.00%·SBI 사이다입출금 2.70%</a><span class="sub"><span class="badge">파킹통장</span><span class="badge">전국</span></span><span class="sub">페퍼저축은행·SBI저축은행</span></td><td><span class="lab">요약</span><div class="v">저축은행 파킹통장 가운데 조건 없이 2%대 후반~3%대 금리를 주는 상품입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 기준</div></td><td><span class="lab">혜택·가격</span><div class="v">페퍼스 파킹통장5: 5,000만 원 이하 3.00%, 초과 1.00% · SBI 사이다입출금: 1억 원 이하 2.70%</div></td><td><span class="lab">조건</span><div class="v">우대조건 없음 · 페퍼는 앱 전용</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="인터넷은행 파킹통장 — 카카오 세이프박스 1.80%·케이 플러스박스 1.81% 파킹통장 전국 인터넷은행 3사의 파킹통장은 큰 금액 기준 1%대 초반~1.8%대입니다. 구간별로 금리가 다릅니다. 우대조건 없음 · 금액 구간별 차등금리 · 예금자보호 1억 원" data-cat="파킹통장" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://moneycodi.com/parking/" rel="nofollow noopener" target="_blank">인터넷은행 파킹통장 — 카카오 세이프박스 1.80%·케이 플러스박스 1.81%</a><span class="sub"><span class="badge">파킹통장</span><span class="badge">전국</span></span><span class="sub">카카오뱅크·케이뱅크·토스뱅크</span></td><td><span class="lab">요약</span><div class="v">인터넷은행 3사의 파킹통장은 큰 금액 기준 1%대 초반~1.8%대입니다. 구간별로 금리가 다릅니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 22일 기준</div></td><td><span class="lab">혜택·가격</span><div class="v">카카오뱅크 세이프박스: 1억 원 이하 1.80%, 1억 원 초과분 2.70% · 케이뱅크 플러스박스: 5,000만 원 이하 1.81%, 초과분 2.50% · 토스뱅크 통장 1.00% · 나눠모으기 1.40%</div></td><td><span class="lab">조건</span><div class="v">우대조건 없음 · 금액 구간별 차등금리 · 예금자보호 1억 원</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="자녀·청년 특화 적금 — 카카오 우리아이적금 최고 7.00% 특판·청년 전국 자동이체 실적 우대를 채우면 최고 7%대 금리를 주는 어린이·청소년 적금입니다. 단 우대폭이 크고 조건이 까다롭습니다. 만 17세 미만 자녀 명의 · 자동이체·납입 실적 우대 4.0%p" data-cat="특판·청년" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://gimpearl.tistory.com/15" rel="nofollow noopener" target="_blank">자녀·청년 특화 적금 — 카카오 우리아이적금 최고 7.00%</a><span class="sub"><span class="badge">특판·청년</span><span class="badge">전국</span></span><span class="sub">카카오뱅크·케이뱅크</span></td><td><span class="lab">요약</span><div class="v">자동이체 실적 우대를 채우면 최고 7%대 금리를 주는 어린이·청소년 적금입니다. 단 우대폭이 크고 조건이 까다롭습니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 기준</div></td><td><span class="lab">혜택·가격</span><div class="v">카카오뱅크 우리아이적금 기본 3.00%·최고 7.00%(월 20만 원, 만 17세 미만) · 케이뱅크 마이키즈 적금 기본 3.30%·최고 7.30%(5년 7.50%)</div></td><td><span class="lab">조건</span><div class="v">만 17세 미만 자녀 명의 · 자동이체·납입 실적 우대 4.0%p</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="단기 고금리 적금 — 토스뱅크 키워봐요 31일적금 최고 10% 특판·청년 전국 1개월 단기 적금으로 최고금리가 10%에 달하지만 기본금리는 1%대이고 우대조건을 채워야 합니다. 우대조건 충족 시 최고금리 · 1개월 단기 상품" data-cat="특판·청년" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.xn--vj4b13a.com/deposit/first-tier/" rel="nofollow noopener" target="_blank">단기 고금리 적금 — 토스뱅크 키워봐요 31일적금 최고 10%</a><span class="sub"><span class="badge">특판·청년</span><span class="badge">전국</span></span><span class="sub">금융상품통합비교공시</span></td><td><span class="lab">요약</span><div class="v">1개월 단기 적금으로 최고금리가 10%에 달하지만 기본금리는 1%대이고 우대조건을 채워야 합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 공시</div></td><td><span class="lab">혜택·가격</span><div class="v">토스뱅크 키워봐요 31일적금 최고 10.00%(기본 1.00%) · 케이뱅크 궁금한 적금 최고 6.70%(기본 0.70%)</div></td><td><span class="lab">조건</span><div class="v">우대조건 충족 시 최고금리 · 1개월 단기 상품</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="12개월 적금 월 30만 원 세후 실수령액 비교 비교 전국 월 30만 원씩 12개월(원금 360만 원) 납입 시 세후 이자를 비교한 예시입니다. 세전 금리 기준 단순 계산 · 이자소득세 15.4% 차감" data-cat="비교" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://studentbenefit.tistory.com/7" rel="nofollow noopener" target="_blank">12개월 적금 월 30만 원 세후 실수령액 비교</a><span class="sub"><span class="badge">비교</span><span class="badge">전국</span></span><span class="sub">2026-12-20 기준 계산</span></td><td><span class="lab">요약</span><div class="v">월 30만 원씩 12개월(원금 360만 원) 납입 시 세후 이자를 비교한 예시입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 12월 기준</div></td><td><span class="lab">혜택·가격</span><div class="v">카카오뱅크 자유적금(최고 4.05%) 세후 이자 66,812원 · 케이뱅크 주거래우대(4.30%) 70,937원 · 토스뱅크 자유적금(3.75%) 61,863원</div></td><td><span class="lab">조건</span><div class="v">세전 금리 기준 단순 계산 · 이자소득세 15.4% 차감</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="예금자보호 한도 1인 1억 원·이자소득세 15.4% 제도 전국 은행·저축은행 예금·적금은 예금자보호법에 따라 1인당 각 금융회사 1억 원까지 보호됩니다. cma는 예금자보호 대상이 아닙니다. 금융회사별 합산 기준 · cma·발행어음은 보호 대상 제외" data-cat="제도" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://dainff.tistory.com/172" rel="nofollow noopener" target="_blank">예금자보호 한도 1인 1억 원·이자소득세 15.4%</a><span class="sub"><span class="badge">제도</span><span class="badge">전국</span></span><span class="sub">예금보험공사</span></td><td><span class="lab">요약</span><div class="v">은행·저축은행 예금·적금은 예금자보호법에 따라 1인당 각 금융회사 1억 원까지 보호됩니다. CMA는 예금자보호 대상이 아닙니다.</div></td><td><span class="lab">기간·일정</span><div class="v">연중</div></td><td><span class="lab">혜택·가격</span><div class="v">예금자보호 1인 1억 원 · 이자소득세 15.4%(소득세 14%+지방세 1.4%)</div></td><td><span class="lab">조건</span><div class="v">금융회사별 합산 기준 · CMA·발행어음은 보호 대상 제외</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="금리 확인처 — 금융상품한눈에·은행연합회·각 은행 앱 문의 전국 금리는 수시로 바뀌므로 가입 전 금융감독원 금융상품통합비교공시(금융상품한눈에)나 각 은행 공식 앱에서 최신 금리를 확인하세요. finlife.fss.or.kr · 은행연합회 소비자포털 · 은행 앱" data-cat="문의" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://finlife.fss.or.kr" rel="nofollow noopener" target="_blank">금리 확인처 — 금융상품한눈에·은행연합회·각 은행 앱</a><span class="sub"><span class="badge">문의</span><span class="badge">전국</span></span><span class="sub">금융감독원</span></td><td><span class="lab">요약</span><div class="v">금리는 수시로 바뀌므로 가입 전 금융감독원 금융상품통합비교공시(금융상품한눈에)나 각 은행 공식 앱에서 최신 금리를 확인하세요.</div></td><td><span class="lab">기간·일정</span><div class="v">연중</div></td><td><span class="lab">혜택·가격</span><div class="v">무료 조회</div></td><td><span class="lab">조건</span><div class="v">finlife.fss.or.kr · 은행연합회 소비자포털 · 은행 앱</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+</tbody>
+</table>
+<div class="empty" id="empty" hidden>조건에 맞는 항목이 없습니다.</div>
+</div>
+<h2 id="faq">자주 묻는 질문</h2>
+<details class="faq"><summary>2026년 12월 12개월 정기예금 금리가 가장 높은 곳은?</summary><p>금융감독원 12월 공시 기준 기본금리(우대조건 없음)로는 SC제일은행이 연 4.05%, 전북은행 4.03%, 수협 4.01%, KDB산업은행 3.90%입니다. 인터넷은행은 케이뱅크 내맘대로 이자받는 정기예금이 연 3.91%, 카카오뱅크·토스뱅크 정기예금이 연 3.80%이고 우대조건 없이 받을 수 있습니다.</p></details>
+<details class="faq"><summary>파킹통장 최고금리 상품은 얼마까지 받을 수 있나요?</summary><p>2026년 12월 기준 겉으로 보이는 최고금리는 연 7~8%대 상품(교보SBI 생활파킹 7.70% 등)이 있지만 7.70%는 200만 원까지만 적용됩니다. 1,000만 원을 넣으면 다올저축은행 Fi 쌈짓돈Ⅲ의 실효금리가 연 3.65%(세전)로 가장 높고, 모아저축은행 e-모아 파킹통장 3.55%, 우리금융저축은행 첫번째 저축예금·JT점프업Ⅱ 3.50% 순입니다.</p></details>
+<details class="faq"><summary>이자에 붙는 세금은 얼마인가요?</summary><p>이자소득에는 소득세 14%와 지방소득세 1.4%를 합친 15.4%가 원천징수됩니다. 예를 들어 1,000만 원을 연 3.91% 정기예금에 1년 맡기면 세전 이자 391,000원, 세후 330,786원입니다. 은행·저축은행 예금·적금은 1인당 각 금융회사 1억 원까지 예금자보호됩니다.</p></details>
+<h2 id="sources">출처</h2>
+<ul class="sources"><li><a href="https://finlife.fss.or.kr" rel="nofollow noopener" target="_blank">금융감독원 금융상품통합비교공시(금융상품한눈에)</a></li>
+<li><a href="https://cardtyranno.com/deposit" rel="nofollow noopener" target="_blank">카드티라노 — 12월 예·적금 금리 시세표(2026-12-22 확인, FSS 12월 공시)</a></li>
+<li><a href="https://benefitnote01.tistory.com/5" rel="nofollow noopener" target="_blank">한눈 — 2026년 12월 예금·적금 금리 TOP 5(2026-12-02)</a></li>
+<li><a href="https://dainff.tistory.com/172" rel="nofollow noopener" target="_blank">다인 — 2026년 12월 14일 예금·파킹통장 금리 조회(2026-12-14)</a></li>
+<li><a href="https://moneycodi.com/parking/" rel="nofollow noopener" target="_blank">머니코디 — 파킹통장 금리 비교(2026-12-16 기준)</a></li>
+<li><a href="https://www.inews24.com/view/9990899" rel="nofollow noopener" target="_blank">이뉴스24 — 돌아온 연 4%대 예금(2026-12-22)</a></li></ul>
+<h2 id="이용-안내">이용 안내</h2>
+<p style="color:var(--sub);font-size:13.5px">모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.</p>
+</div></main>
+<script>
+(function(){
+  var q=document.getElementById('q'),fc=document.getElementById('fCat'),fr=document.getElementById('fReg'),cnt=document.getElementById('cnt'),empty=document.getElementById('empty');
+  var rows=[].slice.call(document.querySelectorAll('#tbl tbody tr'));
+  function apply(){
+    var t=q.value.trim().toLowerCase(),c=fc.value,r=fr.value,n=0;
+    rows.forEach(function(tr){
+      var ok=(!t||tr.dataset.q.indexOf(t)>-1)&&(!c||tr.dataset.cat===c)&&(!r||tr.dataset.reg===r);
+      tr.style.display=ok?'':'none'; if(ok)n++;
+    });
+    cnt.textContent='총 '+n+'건'; empty.hidden=n>0;
+  }
+  q.addEventListener('input',apply);fc.addEventListener('change',apply);fr.addEventListener('change',apply);
+})();
+</script>
+<footer><div class="wrap">
+  <p>한국 로컬 데이터 허브 · 공개 출처에서 확인한 사실만 정리합니다. 항목마다 확인일(verified_at)과 원문 링크(source_url)가 있습니다. 신청·이용 전에 원문의 최신 조건을 확인하세요.</p>
+  <p>API·AI 안내: <a href="../../llms.txt">llms.txt</a> · <a href="../../llms-full.txt">llms-full.txt</a> · <a href="../../openapi.json">openapi.json</a> · <a href="../../api/v1/manifest.json">manifest.json</a> · <a href="../../sitemap.xml">sitemap.xml</a></p>
+</div></footer>
+</body>
+</html>

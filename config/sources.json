@@ -23,6 +23,66 @@
       "url": "https://www.costco.co.kr/store-finder",
       "dataset": "mart-discounts-holidays",
       "parser": null
+    },
+    {
+      "name": "국세청 보도자료 — 연말정산 일괄제공 안내 (변화 감지용)",
+      "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1356610",
+      "dataset": "yearend-tax-guide-kr",
+      "parser": null
+    },
+    {
+      "name": "코레일 승차권예매 (변화 감지용)",
+      "url": "https://www.letskorail.com",
+      "dataset": "kr-rail-highway-info",
+      "parser": null
+    },
+    {
+      "name": "한국천문연구원 2027년 달력자료 (변화 감지용)",
+      "url": "https://astro.kasi.re.kr/life/post/calendarData?search_year=2027",
+      "dataset": "kr-holidays-2027",
+      "parser": null
+    },
+    {
+      "name": "은행연합회 소비자포털 예금상품금리비교 (변화 감지용)",
+      "url": "https://portal.kfb.or.kr/compare/interest_rate.php",
+      "dataset": "kr-savings-rates",
+      "parser": null
+    },
+    {
+      "name": "인천국제공항 주차요금 (변화 감지용)",
+      "url": "https://www.airport.kr/ap_ko/969/subview.do?gubun=m",
+      "dataset": "kr-parking-rates",
+      "parser": null
+    },
+    {
+      "name": "서울시 기후동행패스 FAQ (변화 감지용)",
+      "url": "https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-climatepass",
+      "dataset": "kr-transit-passes",
+      "parser": null
+    },
+    {
+      "name": "국민건강보험공단 일반건강검진 안내 (변화 감지용)",
+      "url": "https://www.nhis.or.kr/nhis/healthin/retrieveMyHealthCareInfo.do",
+      "dataset": "kr-health-checkups",
+      "parser": null
+    },
+    {
+      "name": "넷플릭스 고객센터 (변화 감지용)",
+      "url": "https://help.netflix.com/ko/",
+      "dataset": "kr-subscription-plans",
+      "parser": null
+    },
+    {
+      "name": "하이원리조트 공식 (변화 감지용)",
+      "url": "https://www.high1.com/",
+      "dataset": "kr-winter-resorts",
+      "parser": null
+    },
+    {
+      "name": "큐넷 국가자격시험 (변화 감지용)",
+      "url": "https://www.q-net.or.kr",
+      "dataset": "kr-exam-schedules-2027",
+      "parser": null
     }
   ],
   "local_sources": [

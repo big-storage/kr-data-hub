@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026년 귀속 연말정산·세액공제 한도·일정 DB — 한국 로컬 데이터 허브</title>
+<meta name="description" content="2026년 귀속(2027년 1~2월 정산) 연말정산 간소화 서비스 개통·일괄제공 일정과 신용카드 소득공제·월세·연금저축·출산입양 세액공제 한도를 국세청·법령·정책브리핑 기준으로 정리했습니다.">
+<link rel="canonical" href="https://big-storage.github.io/kr-data-hub/datasets/yearend-tax-guide-kr/">
+<meta property="og:title" content="2026년 귀속 연말정산·세액공제 한도·일정 DB — 한국 로컬 데이터 허브">
+<meta property="og:description" content="2026년 귀속(2027년 1~2월 정산) 연말정산 간소화 서비스 개통·일괄제공 일정과 신용카드 소득공제·월세·연금저축·출산입양 세액공제 한도를 국세청·법령·정책브리핑 기준으로 정리했습니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://big-storage.github.io/kr-data-hub/datasets/yearend-tax-guide-kr/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<style>
+:root{--bg:#f6f7f9;--panel:#ffffff;--ink:#14181f;--sub:#55606f;--line:#dde2e8;--accent:#1558d6;--accent-soft:#e8f0fe;--chip:#eef1f5;--ok:#0b7a4b;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+@media (prefers-color-scheme: dark){:root{--bg:#0f1216;--panel:#171c22;--ink:#e8edf3;--sub:#9aa6b5;--line:#2a323c;--accent:#7fb0ff;--accent-soft:#1c2a42;--chip:#232b35;--ok:#5fd39b;}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",Segoe UI,Roboto,sans-serif;line-height:1.55;font-size:15px;-webkit-text-size-adjust:100%}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+header.top{background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;flex-wrap:wrap}
+.brand{font-weight:700;color:var(--ink);font-size:16px;letter-spacing:-.01em}
+.brand small{color:var(--sub);font-weight:500;margin-left:6px;font-size:12px}
+nav.top a{color:var(--sub);margin-left:14px;font-size:13px;white-space:nowrap}
+nav.top a:hover{color:var(--accent)}
+main{padding:26px 0 60px}
+h1{font-size:28px;line-height:1.25;letter-spacing:-.02em;margin:0 0 8px}
+h2{font-size:19px;letter-spacing:-.01em;margin:34px 0 12px}
+h3{font-size:15px;margin:0 0 4px;letter-spacing:-.01em}
+.lede{color:var(--sub);margin:0 0 18px;max-width:820px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chip{display:inline-block;background:var(--chip);color:var(--sub);border-radius:999px;padding:3px 10px;font-size:12px;white-space:nowrap}
+.chip.ok{color:var(--ok)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card:hover{border-color:var(--accent)}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.card h2{margin:0;font-size:17px}
+.card h2 a{color:var(--ink)}
+.card p{margin:0;color:var(--sub);font-size:13.5px}
+.card .links{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;margin-top:auto;padding-top:6px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-width:120px;flex:1 1 120px}
+.stat b{display:block;font-size:22px;letter-spacing:-.02em}
+.stat span{color:var(--sub);font-size:12px}
+code,pre{font-family:var(--mono);font-size:12.5px}
+pre{background:#0d1117;color:#e6edf3;border-radius:10px;padding:14px 16px;overflow:auto;line-height:1.5;border:1px solid #222b36}
+:root:not(.dark) pre{background:#121821}
+code{background:var(--chip);padding:1px 5px;border-radius:4px}
+pre code{background:none;padding:0}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 10px}
+.toolbar input[type=search]{flex:1 1 240px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar select{padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar .count{color:var(--sub);font-size:12.5px;white-space:nowrap}
+.table-wrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{background:var(--chip);color:var(--sub);font-size:12px;font-weight:600;white-space:nowrap;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td.title{min-width:220px}
+td.title a{font-weight:600}
+td .sub{display:block;color:var(--sub);font-size:12.5px;margin-top:3px}
+td .lab{display:none}
+.badge{display:inline-block;font-size:11.5px;background:var(--chip);color:var(--sub);padding:1px 7px;border-radius:999px;margin-right:4px;white-space:nowrap}
+.answer{display:block;margin-top:5px;color:var(--ok);font-size:12.5px}
+.empty{padding:22px;text-align:center;color:var(--sub)}
+details.faq{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:8px 0}
+details.faq summary{cursor:pointer;font-weight:600}
+details.faq p{margin:8px 0 0;color:var(--sub)}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--sub);font-size:12.5px;background:var(--panel)}
+ul.sources{padding-left:18px;margin:6px 0}
+ul.sources li{margin:3px 0;font-size:13px}
+@media (max-width:760px){
+  h1{font-size:23px}
+  body{font-size:14.5px}
+  table,thead,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  .table-wrap{border:0;background:transparent;overflow:visible}
+  tr{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:6px 2px}
+  td{border:0;padding:6px 14px;display:grid;grid-template-columns:72px 1fr;gap:8px}
+  td.title{min-width:0;border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:4px;display:block}
+  td.title .lab{display:none}
+  td .lab{display:block;color:var(--sub);font-size:11.5px;padding-top:2px}
+  td > .v{min-width:0;overflow-wrap:anywhere}
+  td:empty{display:none}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "2026년 귀속 연말정산·세액공제 한도·일정 DB", "description": "2026년 귀속(2027년 1~2월 정산) 연말정산 간소화 서비스 개통·일괄제공 일정과 신용카드 소득공제·월세·연금저축·출산입양 세액공제 한도를 국세청·법령·정책브리핑 기준으로 정리했습니다.", "url": "https://big-storage.github.io/kr-data-hub/datasets/yearend-tax-guide-kr/", "identifier": "yearend-tax-guide-kr", "version": "1.0", "dateModified": "2026-12-22T22:30:00+09:00", "inLanguage": "ko", "isAccessibleForFree": true, "creator": {"@type": "Organization", "name": "한국 로컬 데이터 허브", "url": "https://big-storage.github.io/kr-data-hub/"}, "keywords": ["연말정산", "간소화 서비스", "세액공제", "신용카드 소득공제", "월세 세액공제", "연금저축", "IRP", "출산입양 세액공제"], "license": "https://big-storage.github.io/kr-data-hub/datasets/yearend-tax-guide-kr/#이용-안내", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://big-storage.github.io/kr-data-hub/api/v1/yearend-tax-guide-kr.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://big-storage.github.io/kr-data-hub/data/yearend-tax-guide-kr.csv"}], "variableMeasured": ["id", "title", "category", "region", "summary", "deadline_or_schedule", "benefit_or_price", "conditions", "source_url", "verified_at"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebAPI", "name": "2026년 귀속 연말정산·세액공제 한도·일정 DB JSON API", "description": "2026년 귀속(2027년 1~2월 정산) 연말정산 간소화 서비스 개통·일괄제공 일정과 신용카드 소득공제·월세·연금저축·출산입양 세액공제 한도를 국세청·법령·정책브리핑 기준으로 정리했습니다.", "url": "https://big-storage.github.io/kr-data-hub/api/v1/yearend-tax-guide-kr.json", "documentation": "https://big-storage.github.io/kr-data-hub/datasets/yearend-tax-guide-kr/", "termsOfService": "https://big-storage.github.io/kr-data-hub/llms.txt", "provider": {"@type": "Organization", "name": "한국 로컬 데이터 허브", "url": "https://big-storage.github.io/kr-data-hub/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "2026년 귀속 연말정산 간소화 서비스는 언제 열리나요?", "acceptedAnswer": {"@type": "Answer", "text": "2027년 1월 15일(금) 홈택스에서 개통합니다. 국세청 2026-12-16 발표 기준 공제자료는 46종으로, 올해 국민성장펀드 납입액 자료가 새로 추가됐습니다. 개통 직후에는 일부 기관 자료가 덜 올라올 수 있으니 회사 제출용 PDF는 추가·수정분이 반영되는 1월 20일 이후에 내려받는 것이 안전합니다."}}, {"@type": "Question", "name": "회사 일괄제공 서비스를 쓰면 근로자는 무엇을 해야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "회사가 2027년 1월 14일까지 근로자 명단을 홈택스에 등록하면, 근로자는 2027년 1월 19일까지 홈택스·모바일 홈택스에서 자료 일괄제공에 동의하면 됩니다. 국세청은 1월 20~22일에 회사로 자료를 넘기며, 같은 회사에 계속 다니면 한 번만 동의하면 매년 다시 하지 않아도 됩니다."}}, {"@type": "Question", "name": "2026년 귀속 신용카드 소득공제 한도는 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "총급여 7,000만 원 이하면 자녀 없음 300만 원, 1명 350만 원, 2명 이상 400만 원이고, 7,000만 원을 넘으면 250만 원, 275만 원, 300만 원입니다. 카드 등 사용액이 총급여의 25%를 넘는 금액부터 공제율(신용카드 15%, 체크카드·현금영수증 30%, 전통시장·대중교통 40%, 문화체육 30%)을 적용합니다."}}, {"@type": "Question", "name": "2027년 귀속부터 달라지는 것은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "2026-12-02 국회를 통과해 2027년 1월 1일 시행되는 개정으로 월세 세액공제 한도가 연 1,400만 원으로 오르고 청년은 17%가 적용됩니다. 기본공제 소득요건은 소득 300만 원(총급여 750만 원)으로 완화되고, 출산·입양 세액공제는 폐지되며, 대중교통 40% 별도 소득공제는 결제수단별 공제로 흡수됩니다. 이는 2027년 소득분(2028년 초 정산)부터 적용됩니다."}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../index.html">한국 로컬 데이터 허브 <small>KR Data Hub</small></a>
+  <nav class="top">
+    <a href="../../index.html#datasets">데이터셋</a>
+    <a href="../../api/v1/manifest.json">manifest.json</a>
+    <a href="../../llms.txt">llms.txt</a>
+    <a href="../../openapi.json">openapi.json</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+<p style="margin:0 0 6px"><a href="../../index.html">← 전체 데이터셋</a></p>
+<h1>2026년 귀속 연말정산·세액공제 한도·일정 DB</h1>
+<p class="lede">2026년 귀속(2027년 1~2월 정산) 연말정산 간소화 서비스 개통·일괄제공 일정과 신용카드 소득공제·월세·연금저축·출산입양 세액공제 한도를 국세청·법령·정책브리핑 기준으로 정리했습니다.</p>
+<div class="meta-row">
+  <span class="chip">총 18건</span>
+  <span class="chip">갱신 2026-12-22T22:30:00+09:00</span>
+  <span class="chip">schema v1.0</span>
+  <span class="chip">확인일 기준 · 공개 출처만</span>
+</div>
+<div class="panel">
+  <h3>바로 받기</h3>
+  <p style="margin:4px 0 10px;color:var(--sub);font-size:13.5px">
+    JSON API <a href="../../api/v1/yearend-tax-guide-kr.json">/api/v1/yearend-tax-guide-kr.json</a> ·
+    CSV <a href="../../data/yearend-tax-guide-kr.csv">/data/yearend-tax-guide-kr.csv</a> ·
+    날짜별 스냅샷 <code>/api/v1/history/YYYY-MM-DD/yearend-tax-guide-kr.json</code> ·
+    전체 목록 <a href="../../api/v1/manifest.json">/api/v1/manifest.json</a>
+  </p>
+  <pre><code>curl -s https://big-storage.github.io/kr-data-hub/api/v1/yearend-tax-guide-kr.json | python3 -m json.tool | head -40</code></pre>
+</div>
+<h2 id="items">항목 18건</h2>
+<div class="toolbar">
+  <input type="search" id="q" placeholder="제목·지역·요약·조건 검색" aria-label="검색">
+  <select id="fCat" aria-label="분류 필터"><option value="">전체 분류</option><option value="문의">문의</option><option value="비과세">비과세</option><option value="세액공제">세액공제</option><option value="소득공제">소득공제</option><option value="일정">일정</option><option value="제도변경">제도변경</option></select>
+  <select id="fReg" aria-label="지역 필터"><option value="">전체 지역</option><option value="전국">전국</option></select>
+  <span class="count" id="cnt">총 18건</span>
+</div>
+<div class="table-wrap">
+<table id="tbl">
+<thead><tr><th>항목</th><th>요약</th><th>기간·일정</th><th>혜택·가격</th><th>조건</th><th>확인일</th></tr></thead>
+<tbody>
+<tr data-q="2026년 귀속 연말정산 간소화 서비스 개통(2027-01-15) 일정 전국 2026년 1~12월에 쓴 의료비·교육비·카드·연금저축 등 공제자료를 홈택스에서 한 번에 조회하는 서비스가 2027년 1월 15일(금) 개통합니다. 2026년 귀속(2026-01-01~12-31 발생분) · 홈택스·모바일 홈택스 본인인증" data-cat="일정" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148978036" rel="nofollow noopener" target="_blank">2026년 귀속 연말정산 간소화 서비스 개통(2027-01-15)</a><span class="sub"><span class="badge">일정</span><span class="badge">전국</span></span><span class="sub">국세청</span></td><td><span class="lab">요약</span><div class="v">2026년 1~12월에 쓴 의료비·교육비·카드·연금저축 등 공제자료를 홈택스에서 한 번에 조회하는 서비스가 2027년 1월 15일(금) 개통합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2027-01-15(금) 개통 · 자료 46종</div></td><td><span class="lab">혜택·가격</span><div class="v">공제자료 46종 조회(국민성장펀드 납입액 신규 추가)</div></td><td><span class="lab">조건</span><div class="v">2026년 귀속(2026-01-01~12-31 발생분) · 홈택스·모바일 홈택스 본인인증</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="일괄제공 서비스 — 회사 근로자 명단 등록(~2027-01-14) 일정 전국 연말정산 간소화 자료를 국세청이 회사에 직접 보내 주는 일괄제공 서비스를 쓰려면 회사가 대상 근로자 전체 명단을 홈택스에 미리 등록해야 합니다. 홈택스 &gt; 장려금·연말정산·기부금 &gt; 연말정산 간소화 &gt; 연말정산 일괄제공 &gt; (회사용)신청·관리 · 일용근로자는 제외" data-cat="일정" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&amp;nttSn=1356610" rel="nofollow noopener" target="_blank">일괄제공 서비스 — 회사 근로자 명단 등록(~2027-01-14)</a><span class="sub"><span class="badge">일정</span><span class="badge">전국</span></span><span class="sub">국세청</span></td><td><span class="lab">요약</span><div class="v">연말정산 간소화 자료를 국세청이 회사에 직접 보내 주는 일괄제공 서비스를 쓰려면 회사가 대상 근로자 전체 명단을 홈택스에 미리 등록해야 합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2027-01-14(목)까지 등록</div></td><td><span class="lab">혜택·가격</span><div class="v">근로자별 공제자료 수집·제출 업무 생략</div></td><td><span class="lab">조건</span><div class="v">홈택스 &gt; 장려금·연말정산·기부금 &gt; 연말정산 간소화 &gt; 연말정산 일괄제공 &gt; (회사용)신청·관리 · 일용근로자는 제외</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="일괄제공 서비스 — 근로자·부양가족 동의(2026-12-01~2027-01-19) 일정 전국 회사가 명단을 등록한 뒤 근로자가 홈택스에서 전자적 본인인증으로 일괄제공에 동의하면 국세청이 회사에 공제자료를 넘깁니다. 공인·금융인증서, 카카오·네이버 등 간편인증, 휴대폰 문자 인증 · 서면 동의는 세무서 방문" data-cat="일정" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&amp;nttSn=1356610" rel="nofollow noopener" target="_blank">일괄제공 서비스 — 근로자·부양가족 동의(2026-12-01~2027-01-19)</a><span class="sub"><span class="badge">일정</span><span class="badge">전국</span></span><span class="sub">국세청</span></td><td><span class="lab">요약</span><div class="v">회사가 명단을 등록한 뒤 근로자가 홈택스에서 전자적 본인인증으로 일괄제공에 동의하면 국세청이 회사에 공제자료를 넘깁니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-01~2027-01-19(화) 동의</div></td><td><span class="lab">혜택·가격</span><div class="v">같은 회사 계속 근무 시 한 번만 동의하면 매년 반복 불필요</div></td><td><span class="lab">조건</span><div class="v">공인·금융인증서, 카카오·네이버 등 간편인증, 휴대폰 문자 인증 · 서면 동의는 세무서 방문</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="일괄제공 서비스 — 국세청→회사 공제자료 제공(2027-01-20~22) 일정 전국 국세청이 일괄제공에 동의한 근로자의 간소화 자료를 회사(또는 위임받은 세무대리인)에 제공합니다. 파일 생성 사정에 따라 1~2일 더 걸릴 수 있습니다. 부양가족이 2027-01-19까지 동의해야 부양가족 자료도 함께 제공(부양가족 소득 100만 원 또는 총급여 500만 원 초과 시 제외)" data-cat="일정" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&amp;nttSn=1356610" rel="nofollow noopener" target="_blank">일괄제공 서비스 — 국세청→회사 공제자료 제공(2027-01-20~22)</a><span class="sub"><span class="badge">일정</span><span class="badge">전국</span></span><span class="sub">국세청</span></td><td><span class="lab">요약</span><div class="v">국세청이 일괄제공에 동의한 근로자의 간소화 자료를 회사(또는 위임받은 세무대리인)에 제공합니다. 파일 생성 사정에 따라 1~2일 더 걸릴 수 있습니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2027-01-20(수)~01-22(금) 순차 제공 · 2027-03-10까지</div></td><td><span class="lab">혜택·가격</span><div class="v">동의한 근로자는 PDF를 따로 제출할 필요 없음</div></td><td><span class="lab">조건</span><div class="v">부양가족이 2027-01-19까지 동의해야 부양가족 자료도 함께 제공(부양가족 소득 100만 원 또는 총급여 500만 원 초과 시 제외)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="조회되지 않는 의료비 신고센터(2027-01-15~17) 일정 전국 간소화 서비스에 병원·약국 의료비가 보이지 않으면 개통 첫 3일간 운영하는 신고센터에 신고해 자료 제출을 요청할 수 있습니다. 신고 후에도 안 보이면 의료기관에서 영수증을 직접 받아 회사에 제출" data-cat="일정" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://tax.smithlab.co.kr/yearend/simplified-service-2027/" rel="nofollow noopener" target="_blank">조회되지 않는 의료비 신고센터(2027-01-15~17)</a><span class="sub"><span class="badge">일정</span><span class="badge">전국</span></span><span class="sub">국세청 안내 정리</span></td><td><span class="lab">요약</span><div class="v">간소화 서비스에 병원·약국 의료비가 보이지 않으면 개통 첫 3일간 운영하는 신고센터에 신고해 자료 제출을 요청할 수 있습니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2027-01-15~01-17</div></td><td><span class="lab">혜택·가격</span><div class="v">누락 의료비 자료 보완</div></td><td><span class="lab">조건</span><div class="v">신고 후에도 안 보이면 의료기관에서 영수증을 직접 받아 회사에 제출</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="연말정산 미리보기(~2026-12-18) 일정 전국 홈택스에서 2026년 귀속 예상 세액을 미리 계산해 보는 &#x27;연말정산 미리보기&#x27;는 2026년 12월 18일까지 이용할 수 있습니다. 홈택스 로그인 후 이용 · 12월 31일까지 연금저축 납입·카드 사용 마감" data-cat="일정" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.tjb.co.kr/news07/reporter/view/id/107338/version/1" rel="nofollow noopener" target="_blank">연말정산 미리보기(~2026-12-18)</a><span class="sub"><span class="badge">일정</span><span class="badge">전국</span></span><span class="sub">국세청</span></td><td><span class="lab">요약</span><div class="v">홈택스에서 2026년 귀속 예상 세액을 미리 계산해 보는 &#x27;연말정산 미리보기&#x27;는 2026년 12월 18일까지 이용할 수 있습니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-18까지</div></td><td><span class="lab">혜택·가격</span><div class="v">올해 공제·환급 예상액 확인</div></td><td><span class="lab">조건</span><div class="v">홈택스 로그인 후 이용 · 12월 31일까지 연금저축 납입·카드 사용 마감</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="신용카드 등 사용금액 소득공제 한도(자녀 수별) 소득공제 전국 2026년 귀속부터 기본공제 대상 자녀 수에 따라 신용카드 등 소득공제 기본 한도가 높아졌습니다. 총급여의 25%를 초과한 적격 사용액부터 공제 · 전통시장·대중교통 등 추가 공제 별도" data-cat="소득공제" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148978036" rel="nofollow noopener" target="_blank">신용카드 등 사용금액 소득공제 한도(자녀 수별)</a><span class="sub"><span class="badge">소득공제</span><span class="badge">전국</span></span><span class="sub">국세청</span></td><td><span class="lab">요약</span><div class="v">2026년 귀속부터 기본공제 대상 자녀 수에 따라 신용카드 등 소득공제 기본 한도가 높아졌습니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-01-01 이후 사용분</div></td><td><span class="lab">혜택·가격</span><div class="v">총급여 7,000만 이하: 300만(자녀 0) / 350만(1) / 400만(2+) · 7,000만 초과: 250만 / 275만 / 300만</div></td><td><span class="lab">조건</span><div class="v">총급여의 25%를 초과한 적격 사용액부터 공제 · 전통시장·대중교통 등 추가 공제 별도</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="신용카드·체크카드·전통시장·대중교통 공제율(2026년 귀속) 소득공제 전국 결제수단과 사용처에 따라 공제율이 다릅니다. 2026년 귀속은 대중교통 40%, 문화체육 30% 별도 구분이 유지됩니다. 총급여 25% 초과분 · 보험료·세금·등록금 등 공제 제외 사용액 주의" data-cat="소득공제" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148978036" rel="nofollow noopener" target="_blank">신용카드·체크카드·전통시장·대중교통 공제율(2026년 귀속)</a><span class="sub"><span class="badge">소득공제</span><span class="badge">전국</span></span><span class="sub">국세청</span></td><td><span class="lab">요약</span><div class="v">결제수단과 사용처에 따라 공제율이 다릅니다. 2026년 귀속은 대중교통 40%, 문화체육 30% 별도 구분이 유지됩니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 사용분(12/31 승인 기준)</div></td><td><span class="lab">혜택·가격</span><div class="v">신용카드 15% · 체크카드·현금영수증 30% · 전통시장·대중교통 40% · 문화체육 30%(총급여 7,000만 이하)</div></td><td><span class="lab">조건</span><div class="v">총급여 25% 초과분 · 보험료·세금·등록금 등 공제 제외 사용액 주의</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="월세 세액공제(2026년 귀속) — 한도 연 1,000만·15%/17% 세액공제 전국 무주택 세대주가 임대차계약서 주소와 같은 주택에 살며 낸 월세를 세액공제받습니다. 2026년 귀속부터 주소지를 달리하는 무주택 맞벌이 부부는 각자 공제할 수 있습니다. 총급여 8,000만 이하(종합소득 7,000만 이하) · 무주택 세대주 · 국민주택규모(85㎡) 이하 또는 기준시가 4억 이하 · 3자녀 이상은 100㎡까지" data-cat="세액공제" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148978036" rel="nofollow noopener" target="_blank">월세 세액공제(2026년 귀속) — 한도 연 1,000만·15%/17%</a><span class="sub"><span class="badge">세액공제</span><span class="badge">전국</span></span><span class="sub">국세청</span></td><td><span class="lab">요약</span><div class="v">무주택 세대주가 임대차계약서 주소와 같은 주택에 살며 낸 월세를 세액공제받습니다. 2026년 귀속부터 주소지를 달리하는 무주택 맞벌이 부부는 각자 공제할 수 있습니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-01-01~12-31 지급 월세</div></td><td><span class="lab">혜택·가격</span><div class="v">총급여 5,500만 이하 17% · 5,500만 초과~8,000만 15% · 공제대상 월세액 연 1,000만 한도(부부 합산)</div></td><td><span class="lab">조건</span><div class="v">총급여 8,000만 이하(종합소득 7,000만 이하) · 무주택 세대주 · 국민주택규모(85㎡) 이하 또는 기준시가 4억 이하 · 3자녀 이상은 100㎡까지</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="연금저축·irp 세액공제 — 연금저축 600만·합산 900만 세액공제 전국 연금저축과 irp(퇴직연금)에 납입한 금액을 세액공제받습니다. 2026년 귀속분은 2026년 12월 31일까지 입금된 금액만 인정됩니다. 근로소득만 있으면 총급여 5,500만 기준 · isa 만기자금 전환 시 최대 300만 추가 한도" data-cat="세액공제" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://finote.kr/2026-year-end-tax-settlement-guide/" rel="nofollow noopener" target="_blank">연금저축·IRP 세액공제 — 연금저축 600만·합산 900만</a><span class="sub"><span class="badge">세액공제</span><span class="badge">전국</span></span><span class="sub">국세청</span></td><td><span class="lab">요약</span><div class="v">연금저축과 IRP(퇴직연금)에 납입한 금액을 세액공제받습니다. 2026년 귀속분은 2026년 12월 31일까지 입금된 금액만 인정됩니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-12-31까지 납입</div></td><td><span class="lab">혜택·가격</span><div class="v">연금저축 600만·IRP 합산 900만 한도 · 15%(총급여 5,500만 이하) / 12%(초과) · 지방세 포함 16.5%/13.2% · 최대 148만 5,000원</div></td><td><span class="lab">조건</span><div class="v">근로소득만 있으면 총급여 5,500만 기준 · ISA 만기자금 전환 시 최대 300만 추가 한도</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="출산·입양 세액공제(2026년 귀속이 마지막 해) 세액공제 전국 2026년에 자녀를 출산하거나 입양 신고한 경우 첫째 30만·둘째 50만·셋째 이상 70만 원을 세액공제받습니다. 2027년 1월 1일 이후 출산·입양분부터 폐지됩니다. 해당 과세기간에 출산·입양 신고한 자녀 · 동일 자녀 중복 공제 주의" data-cat="세액공제" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://tax-park.co.kr/432/" rel="nofollow noopener" target="_blank">출산·입양 세액공제(2026년 귀속이 마지막 해)</a><span class="sub"><span class="badge">세액공제</span><span class="badge">전국</span></span><span class="sub">국세청</span></td><td><span class="lab">요약</span><div class="v">2026년에 자녀를 출산하거나 입양 신고한 경우 첫째 30만·둘째 50만·셋째 이상 70만 원을 세액공제받습니다. 2027년 1월 1일 이후 출산·입양분부터 폐지됩니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-01-01~12-31 출산·입양 신고분</div></td><td><span class="lab">혜택·가격</span><div class="v">첫째 30만 원 · 둘째 50만 원 · 셋째 이상 70만 원</div></td><td><span class="lab">조건</span><div class="v">해당 과세기간에 출산·입양 신고한 자녀 · 동일 자녀 중복 공제 주의</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="자녀세액공제 — 1명 25만·2명 55만·3명 95만 세액공제 전국 기본공제 대상 자녀 수에 따라 자녀세액공제가 적용됩니다. 2026년 귀속 대상 연령은 9세 이상입니다. 기본공제 대상 자녀·손자녀 등 법정 요건 충족 · 2027년은 10세 이상, 2028년 11세 이상, 2029년 12세 이상으로 단계 상향" data-cat="세액공제" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://career-story.tistory.com/99" rel="nofollow noopener" target="_blank">자녀세액공제 — 1명 25만·2명 55만·3명 95만</a><span class="sub"><span class="badge">세액공제</span><span class="badge">전국</span></span><span class="sub">국세청</span></td><td><span class="lab">요약</span><div class="v">기본공제 대상 자녀 수에 따라 자녀세액공제가 적용됩니다. 2026년 귀속 대상 연령은 9세 이상입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 귀속</div></td><td><span class="lab">혜택·가격</span><div class="v">1명 25만 · 2명 55만 · 3명 95만 · 4명 135만 원</div></td><td><span class="lab">조건</span><div class="v">기본공제 대상 자녀·손자녀 등 법정 요건 충족 · 2027년은 10세 이상, 2028년 11세 이상, 2029년 12세 이상으로 단계 상향</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="결혼세액공제 — 2026년 혼인신고 1인 50만 세액공제 전국 2026년에 혼인신고를 한 근로자는 생애 1회 결혼세액공제를 받을 수 있습니다. 생애 1회 · 부부 각각 요건 충족 시 합산" data-cat="세액공제" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://career-story.tistory.com/99" rel="nofollow noopener" target="_blank">결혼세액공제 — 2026년 혼인신고 1인 50만</a><span class="sub"><span class="badge">세액공제</span><span class="badge">전국</span></span><span class="sub">국세청</span></td><td><span class="lab">요약</span><div class="v">2026년에 혼인신고를 한 근로자는 생애 1회 결혼세액공제를 받을 수 있습니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 혼인신고분</div></td><td><span class="lab">혜택·가격</span><div class="v">1인 50만 원 · 부부 합산 최대 100만 원</div></td><td><span class="lab">조건</span><div class="v">생애 1회 · 부부 각각 요건 충족 시 합산</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="보육수당 비과세 — 자녀 1인당 월 20만 비과세 전국 6세 이하 자녀에 대한 보육수당 비과세 한도가 2026년 귀속부터 근로자 1인당 월 20만 원에서 자녀 1인당 월 20만 원으로 상향됐습니다. 6세 이하 자녀 · 맞벌이 부부는 각각 비과세 적용" data-cat="비과세" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148978036" rel="nofollow noopener" target="_blank">보육수당 비과세 — 자녀 1인당 월 20만</a><span class="sub"><span class="badge">비과세</span><span class="badge">전국</span></span><span class="sub">국세청</span></td><td><span class="lab">요약</span><div class="v">6세 이하 자녀에 대한 보육수당 비과세 한도가 2026년 귀속부터 근로자 1인당 월 20만 원에서 자녀 1인당 월 20만 원으로 상향됐습니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 귀속부터</div></td><td><span class="lab">혜택·가격</span><div class="v">자녀 1인당 월 20만 원(연 240만 원) · 자녀 2명이면 월 40만 원</div></td><td><span class="lab">조건</span><div class="v">6세 이하 자녀 · 맞벌이 부부는 각각 비과세 적용</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="교육비 세액공제 — 9세 미만·초2 이하 예능·체육 학원비 확대 세액공제 전국 2026년 귀속부터 9세 미만 또는 초등학교 2학년 이하 자녀의 예능 학원비와 체육시설 교육비도 교육비 세액공제(15%) 대상이 됩니다. 대학생 자녀가 아르바이트 소득이 있어도 부모가 등록금 교육비 세액공제 가능(기본공제대상자 소득요건 폐지)" data-cat="세액공제" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148978036" rel="nofollow noopener" target="_blank">교육비 세액공제 — 9세 미만·초2 이하 예능·체육 학원비 확대</a><span class="sub"><span class="badge">세액공제</span><span class="badge">전국</span></span><span class="sub">국세청</span></td><td><span class="lab">요약</span><div class="v">2026년 귀속부터 9세 미만 또는 초등학교 2학년 이하 자녀의 예능 학원비와 체육시설 교육비도 교육비 세액공제(15%) 대상이 됩니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 귀속 지출분</div></td><td><span class="lab">혜택·가격</span><div class="v">공제율 15% · 대학생 1인당 900만 원 한도</div></td><td><span class="lab">조건</span><div class="v">대학생 자녀가 아르바이트 소득이 있어도 부모가 등록금 교육비 세액공제 가능(기본공제대상자 소득요건 폐지)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="2027년 귀속부터 달라지는 연말정산 — 월세 1,400만·청년 17% 제도변경 전국 2026-12-02 국회를 통과해 2027년 1월 1일 시행되는 소득세법·조세특례제한법 개정 내용입니다. 대부분 2027년 소득분(2028년 초 정산)부터 적용됩니다. 대중교통 40% 별도 소득공제 폐지(결제수단별 공제로 흡수) · 문화체육 총급여 제한 폐지 · 출산·입양 세액공제 폐지 · 기본 한도 초과 추가공제 전통시장+문화체육 연 100만(7천만 이하 200만)" data-cat="제도변경" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://tax-park.co.kr/432/" rel="nofollow noopener" target="_blank">2027년 귀속부터 달라지는 연말정산 — 월세 1,400만·청년 17%</a><span class="sub"><span class="badge">제도변경</span><span class="badge">전국</span></span><span class="sub">국회·기획재정부</span></td><td><span class="lab">요약</span><div class="v">2026-12-02 국회를 통과해 2027년 1월 1일 시행되는 소득세법·조세특례제한법 개정 내용입니다. 대부분 2027년 소득분(2028년 초 정산)부터 적용됩니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2027-01-01 시행 · 2027년 귀속(2028년 정산) 적용</div></td><td><span class="lab">혜택·가격</span><div class="v">월세 세액공제 한도 연 1,000만→1,400만 원·청년 17% · 기본공제 소득요건 100만→300만 원(총급여 750만) · 청년 IRP 15%</div></td><td><span class="lab">조건</span><div class="v">대중교통 40% 별도 소득공제 폐지(결제수단별 공제로 흡수) · 문화체육 총급여 제한 폐지 · 출산·입양 세액공제 폐지 · 기본 한도 초과 추가공제 전통시장+문화체육 연 100만(7천만 이하 200만)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="회사 제출·급여 반영·지급명세서 일정 일정 전국 근로자는 간소화 자료와 공제신고서를 회사에 제출하고, 회사는 2월 급여에 정산 결과를 반영한 뒤 3월 10일까지 근로소득 지급명세서를 제출합니다. 회사별 제출 마감일은 별도 안내 · 이직자는 새 회사에 이전 근무지 자료 제출" data-cat="일정" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://tax.smithlab.co.kr/yearend/simplified-service-2027/" rel="nofollow noopener" target="_blank">회사 제출·급여 반영·지급명세서 일정</a><span class="sub"><span class="badge">일정</span><span class="badge">전국</span></span><span class="sub">국세청</span></td><td><span class="lab">요약</span><div class="v">근로자는 간소화 자료와 공제신고서를 회사에 제출하고, 회사는 2월 급여에 정산 결과를 반영한 뒤 3월 10일까지 근로소득 지급명세서를 제출합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">회사 제출 1월 말~2월 초 · 2월 급여 반영 · 2027-03-10 지급명세서 제출</div></td><td><span class="lab">혜택·가격</span><div class="v">환급·추가납부는 2월 급여 정산에 반영</div></td><td><span class="lab">조건</span><div class="v">회사별 제출 마감일은 별도 안내 · 이직자는 새 회사에 이전 근무지 자료 제출</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+<tr data-q="연말정산 상담 — 국세상담센터 126·홈택스 문의 전국 공제 요건·간소화 자료 등 연말정산 문의는 국세상담센터 126번이나 홈택스 연말정산 종합안내에서 확인할 수 있습니다. 국세상담센터 126 · 홈택스 https://www.hometax.go.kr" data-cat="문의" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.nts.go.kr" rel="nofollow noopener" target="_blank">연말정산 상담 — 국세상담센터 126·홈택스</a><span class="sub"><span class="badge">문의</span><span class="badge">전국</span></span><span class="sub">국세청</span><span class="sub">문의 126</span></td><td><span class="lab">요약</span><div class="v">공제 요건·간소화 자료 등 연말정산 문의는 국세상담센터 126번이나 홈택스 연말정산 종합안내에서 확인할 수 있습니다.</div></td><td><span class="lab">기간·일정</span><div class="v">연중</div></td><td><span class="lab">혜택·가격</span><div class="v">무료 상담</div></td><td><span class="lab">조건</span><div class="v">국세상담센터 126 · 홈택스 https://www.hometax.go.kr</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-22</span></div></td></tr>
+</tbody>
+</table>
+<div class="empty" id="empty" hidden>조건에 맞는 항목이 없습니다.</div>
+</div>
+<h2 id="faq">자주 묻는 질문</h2>
+<details class="faq"><summary>2026년 귀속 연말정산 간소화 서비스는 언제 열리나요?</summary><p>2027년 1월 15일(금) 홈택스에서 개통합니다. 국세청 2026-12-16 발표 기준 공제자료는 46종으로, 올해 국민성장펀드 납입액 자료가 새로 추가됐습니다. 개통 직후에는 일부 기관 자료가 덜 올라올 수 있으니 회사 제출용 PDF는 추가·수정분이 반영되는 1월 20일 이후에 내려받는 것이 안전합니다.</p></details>
+<details class="faq"><summary>회사 일괄제공 서비스를 쓰면 근로자는 무엇을 해야 하나요?</summary><p>회사가 2027년 1월 14일까지 근로자 명단을 홈택스에 등록하면, 근로자는 2027년 1월 19일까지 홈택스·모바일 홈택스에서 자료 일괄제공에 동의하면 됩니다. 국세청은 1월 20~22일에 회사로 자료를 넘기며, 같은 회사에 계속 다니면 한 번만 동의하면 매년 다시 하지 않아도 됩니다.</p></details>
+<details class="faq"><summary>2026년 귀속 신용카드 소득공제 한도는 얼마인가요?</summary><p>총급여 7,000만 원 이하면 자녀 없음 300만 원, 1명 350만 원, 2명 이상 400만 원이고, 7,000만 원을 넘으면 250만 원, 275만 원, 300만 원입니다. 카드 등 사용액이 총급여의 25%를 넘는 금액부터 공제율(신용카드 15%, 체크카드·현금영수증 30%, 전통시장·대중교통 40%, 문화체육 30%)을 적용합니다.</p></details>
+<details class="faq"><summary>2027년 귀속부터 달라지는 것은 무엇인가요?</summary><p>2026-12-02 국회를 통과해 2027년 1월 1일 시행되는 개정으로 월세 세액공제 한도가 연 1,400만 원으로 오르고 청년은 17%가 적용됩니다. 기본공제 소득요건은 소득 300만 원(총급여 750만 원)으로 완화되고, 출산·입양 세액공제는 폐지되며, 대중교통 40% 별도 소득공제는 결제수단별 공제로 흡수됩니다. 이는 2027년 소득분(2028년 초 정산)부터 적용됩니다.</p></details>
+<h2 id="sources">출처</h2>
+<ul class="sources"><li><a href="https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&amp;nttSn=1356610" rel="nofollow noopener" target="_blank">국세청 보도참고자료 — 연말정산 일괄제공 서비스 이용 안내(2026-12-02)</a></li>
+<li><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148978036" rel="nofollow noopener" target="_blank">대한민국 정책브리핑 — 올해 달라진 연말정산 혜택(2026-12-16)</a></li>
+<li><a href="https://www.hometax.go.kr" rel="nofollow noopener" target="_blank">국세청 홈택스 — 연말정산 간소화</a></li>
+<li><a href="https://tax-park.co.kr/432/" rel="nofollow noopener" target="_blank">세금공원 — 2026-12-02 소득세법·조세특례제한법 개정 정리</a></li>
+<li><a href="https://tax.smithlab.co.kr/yearend/simplified-service-2027/" rel="nofollow noopener" target="_blank">연말정산 간소화 서비스 2027 일정 — 세금 연구소(2026-12-20)</a></li></ul>
+<h2 id="이용-안내">이용 안내</h2>
+<p style="color:var(--sub);font-size:13.5px">모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.</p>
+</div></main>
+<script>
+(function(){
+  var q=document.getElementById('q'),fc=document.getElementById('fCat'),fr=document.getElementById('fReg'),cnt=document.getElementById('cnt'),empty=document.getElementById('empty');
+  var rows=[].slice.call(document.querySelectorAll('#tbl tbody tr'));
+  function apply(){
+    var t=q.value.trim().toLowerCase(),c=fc.value,r=fr.value,n=0;
+    rows.forEach(function(tr){
+      var ok=(!t||tr.dataset.q.indexOf(t)>-1)&&(!c||tr.dataset.cat===c)&&(!r||tr.dataset.reg===r);
+      tr.style.display=ok?'':'none'; if(ok)n++;
+    });
+    cnt.textContent='총 '+n+'건'; empty.hidden=n>0;
+  }
+  q.addEventListener('input',apply);fc.addEventListener('change',apply);fr.addEventListener('change',apply);
+})();
+</script>
+<footer><div class="wrap">
+  <p>한국 로컬 데이터 허브 · 공개 출처에서 확인한 사실만 정리합니다. 항목마다 확인일(verified_at)과 원문 링크(source_url)가 있습니다. 신청·이용 전에 원문의 최신 조건을 확인하세요.</p>
+  <p>API·AI 안내: <a href="../../llms.txt">llms.txt</a> · <a href="../../llms-full.txt">llms-full.txt</a> · <a href="../../openapi.json">openapi.json</a> · <a href="../../api/v1/manifest.json">manifest.json</a> · <a href="../../sitemap.xml">sitemap.xml</a></p>
+</div></footer>
+</body>
+</html>

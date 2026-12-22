@@ -1,0 +1,377 @@
+{
+  "dataset": "kr-subscription-plans",
+  "title": "OTT·배달·쇼핑·통신 멤버십 월 요금 비교 DB (2026년 12월)",
+  "short_title": "OTT·멤버십·통신 요금",
+  "description": "2026년 12월 기준 넷플릭스·티빙·웨이브·디즈니+·유튜브 프리미엄, 쿠팡 와우·배민클럽·네이버 멤버십·요기패스, 통신3사 요금제의 월 요금과 혜택을 공식 안내·보도 기준으로 정리했습니다.",
+  "updated_at": "2026-12-22T22:30:00+09:00",
+  "schema_version": "1.0",
+  "keywords": [
+    "넷플릭스 요금",
+    "유튜브 프리미엄",
+    "티빙",
+    "웨이브",
+    "쿠팡 와우",
+    "배민클럽",
+    "네이버 멤버십",
+    "5G 요금제",
+    "구독료"
+  ],
+  "sources": [
+    {
+      "name": "넷플릭스 고객센터 — 멤버십 및 요금(한국)",
+      "url": "https://help.netflix.com/ko/node/2450"
+    },
+    {
+      "name": "유튜브 프리미엄 공식 안내",
+      "url": "https://www.youtube.com/premium"
+    },
+    {
+      "name": "티빙 — 이용권 구독",
+      "url": "https://www.tving.com/plan"
+    },
+    {
+      "name": "웨이브 — 이용권",
+      "url": "https://www.wavve.com"
+    },
+    {
+      "name": "쿠팡 와우 멤버십 안내",
+      "url": "https://www.coupang.com/np/coupangwow"
+    },
+    {
+      "name": "2026년 12월 OTT·멤버십 구독료 비교(2026-12-17)",
+      "url": "https://myblog34841.tistory.com/40"
+    },
+    {
+      "name": "따져보기 — 멤버십 요금 비교(2026-12-11)",
+      "url": "https://getcheckfirst.com/subscription/membership/"
+    },
+    {
+      "name": "요금정보 — 5G 요금제 비교(2026-12-04)",
+      "url": "https://yokeum.com/5g-plan-compare-data-tier/"
+    },
+    {
+      "name": "빠꼼이 — 통신 3사 요금제 비교(2026-12-22)",
+      "url": "https://ppakkomi.com/carrier-plans"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "2026년 12월 넷플릭스 요금은 얼마인가요?",
+      "a": "광고형 스탠다드 월 7,000원, 스탠다드 월 13,500원, 프리미엄 월 17,000원입니다. 추가 회원은 광고 포함 1인당 월 4,000원, 광고 없음 1인당 월 5,000원입니다. 네이버 멤버십(월 4,900원)과 묶으면 광고형은 추가금 없이, 스탠다드는 +6,500원(합계 11,400원), 프리미엄은 +10,000원(합계 14,900원)에 이용할 수 있습니다."
+    },
+    {
+      "q": "유튜브 프리미엄을 가장 싸게 쓰는 방법은?",
+      "a": "아이폰 앱으로 결제하면 프리미엄이 월 19,500원, 라이트가 10,900원이지만, 사파리·크롬으로 유튜브 공식 페이지에 접속해 웹에서 결제하면 프리미엄 14,900원, 라이트 8,500원입니다. 음악·쇼츠 광고 제거가 필요 없다면 프리미엄 라이트(8,500원)가 월 6,400원 저렴합니다."
+    },
+    {
+      "q": "배달 멤버십은 무엇이 가장 싼가요?",
+      "a": "2026년 12월 기준 배민클럽 에디션 2는 월 3,990원(알뜰배달 배달팁 무료·B마트 10% 할인), 요기패스는 월 2,900원입니다. 쿠팡 와우(월 7,890원)는 쿠팡이츠 묶음배달 무료배달과 쿠팡플레이·로켓배송 무료배송을 함께 쓸 때 유리합니다. 한집배달은 와우 회원도 지역별 890~1,490원을 냅니다."
+    },
+    {
+      "q": "2027년에 구독료가 오를 수 있나요?",
+      "a": "공정거래위원회 조건부 승인으로 티빙·웨이브의 현행 요금제 유지 의무가 2026년 12월 31일에 끝나고, 유튜브 프리미엄의 가격 동결도 2027년 1월 말 전후로 풀립니다. 인상이 확정된 것은 아니므로 2027년 요금표가 나오면 다시 확인해야 합니다."
+    }
+  ],
+  "items": [
+    {
+      "id": "sub-netflix-ad",
+      "title": "넷플릭스 광고형 스탠다드 — 월 7,000원",
+      "category": "OTT",
+      "region": "전국",
+      "summary": "광고가 있는 넷플릭스 요금제입니다. 1080p 화질, 동시 시청 2대, 저장 기기 2대입니다.",
+      "deadline_or_schedule": "월 7,000원",
+      "benefit_or_price": "1080p · 동시 시청 2대 · 광고 포함(건너뛰기 불가)",
+      "conditions": "추가 회원 등록 불가 · 라이선스 제한 작품은 자물쇠 표시",
+      "source_url": "https://myblog34841.tistory.com/40",
+      "verified_at": "2026-12-22",
+      "host": "넷플릭스"
+    },
+    {
+      "id": "sub-netflix-standard",
+      "title": "넷플릭스 스탠다드 — 월 13,500원",
+      "category": "OTT",
+      "region": "전국",
+      "summary": "광고 없는 넷플릭스 기본 요금제입니다. 1080p 화질, 동시 시청 2대입니다.",
+      "deadline_or_schedule": "월 13,500원",
+      "benefit_or_price": "1080p · 동시 시청 2대 · 광고 없음 · 추가 회원 1명",
+      "conditions": "추가 회원은 광고 포함 월 4,000원·광고 없음 월 5,000원",
+      "source_url": "https://myblog34841.tistory.com/40",
+      "verified_at": "2026-12-22",
+      "host": "넷플릭스"
+    },
+    {
+      "id": "sub-netflix-premium",
+      "title": "넷플릭스 프리미엄 — 월 17,000원",
+      "category": "OTT",
+      "region": "전국",
+      "summary": "4K UHD·HDR 화질과 공간 음향을 지원하는 최고 요금제입니다. 동시 시청 4대, 저장 기기 6대입니다.",
+      "deadline_or_schedule": "월 17,000원",
+      "benefit_or_price": "4K UHD·HDR · 동시 시청 4대 · 추가 회원 최대 2명",
+      "conditions": "추가 회원 2명이면 광고 포함 25,000원·광고 없음 27,000원",
+      "source_url": "https://myblog34841.tistory.com/40",
+      "verified_at": "2026-12-22",
+      "host": "넷플릭스"
+    },
+    {
+      "id": "sub-netflix-naver-bundle",
+      "title": "네이버 멤버십과 넷플릭스 결합 — 광고형 4,900원·스탠다드 11,400원",
+      "category": "OTT",
+      "region": "전국",
+      "summary": "네이버 멤버십(월 4,900원)의 디지털 콘텐츠 1개 선택 혜택으로 넷플릭스를 고르면 직접 결제보다 저렴합니다.",
+      "deadline_or_schedule": "월 4,900원~14,900원",
+      "benefit_or_price": "광고형 추가금 없음(4,900원) · 스탠다드 +6,500원(합계 11,400원) · 프리미엄 +10,000원(합계 14,900원)",
+      "conditions": "2026-12-01 기준 업그레이드 금액 · 모든 등급 직접 결제보다 월 2,100원 저렴",
+      "source_url": "https://myblog34841.tistory.com/40",
+      "verified_at": "2026-12-22",
+      "host": "네이버·넷플릭스"
+    },
+    {
+      "id": "sub-youtube-premium",
+      "title": "유튜브 프리미엄 — 웹 14,900원·아이폰 앱 19,500원",
+      "category": "OTT",
+      "region": "전국",
+      "summary": "모든 영상 광고 제거, 백그라운드 재생, 오프라인 저장, 유튜브 뮤직이 포함된 요금제입니다. 결제 경로에 따라 가격이 다릅니다.",
+      "deadline_or_schedule": "월 14,900원(웹·안드로이드) · 19,500원(아이폰 앱)",
+      "benefit_or_price": "광고 제거·백그라운드 재생·오프라인 저장·유튜브 뮤직",
+      "conditions": "아이폰 앱 결제는 웹보다 월 4,600원 비쌈 · 한국은 가족·연간 요금제 없음",
+      "source_url": "https://myblog34841.tistory.com/40",
+      "verified_at": "2026-12-22",
+      "host": "유튜브"
+    },
+    {
+      "id": "sub-youtube-lite",
+      "title": "유튜브 프리미엄 라이트 — 웹 8,500원·아이폰 앱 10,900원",
+      "category": "OTT",
+      "region": "전국",
+      "summary": "2026년 1월 30일 한국에 출시된 요금제로, 음악·쇼츠를 뺀 대부분의 영상 광고를 제거합니다.",
+      "deadline_or_schedule": "월 8,500원(웹) · 10,900원(아이폰 앱)",
+      "benefit_or_price": "영상 광고 제거·백그라운드 재생·오프라인 저장 · 유튜브 뮤직 미포함",
+      "conditions": "쇼츠·음악 콘텐츠·검색 화면에는 광고가 붙을 수 있음 · 가격 동결 2027년 1월 말 전후 종료",
+      "source_url": "https://myblog34841.tistory.com/40",
+      "verified_at": "2026-12-22",
+      "host": "유튜브"
+    },
+    {
+      "id": "sub-youtube-music",
+      "title": "유튜브 뮤직 프리미엄 — 월 11,990원",
+      "category": "OTT",
+      "region": "전국",
+      "summary": "유튜브 뮤직만 이용하는 요금제입니다. 영상 광고 제거는 포함되지 않습니다.",
+      "deadline_or_schedule": "월 11,990원",
+      "benefit_or_price": "유튜브 뮤직 전곡 광고 없이 재생",
+      "conditions": "웹·안드로이드 결제 기준 · 영상 광고 제거 미포함",
+      "source_url": "https://myblog34841.tistory.com/40",
+      "verified_at": "2026-12-22",
+      "host": "유튜브"
+    },
+    {
+      "id": "sub-tving",
+      "title": "티빙 요금제 — 광고형 5,500원~프리미엄 17,000원",
+      "category": "OTT",
+      "region": "전국",
+      "summary": "티빙 월 요금제입니다. 2026년 12월 31일까지 요금 동결 의무가 적용됩니다.",
+      "deadline_or_schedule": "월 5,500원~17,000원 · 12개월권 베이직 95,000원·스탠다드 135,000원·프리미엄 169,000원",
+      "benefit_or_price": "광고형 스탠다드 5,500원 · 베이직 9,500원 · 스탠다드 13,500원 · 프리미엄 17,000원",
+      "conditions": "2026-10-06~2027-01-31 기간 한정으로 하위 요금제도 동시 시청 4대·고화질 적용",
+      "source_url": "https://myblog34841.tistory.com/40",
+      "verified_at": "2026-12-22",
+      "host": "티빙"
+    },
+    {
+      "id": "sub-wavve",
+      "title": "웨이브 요금제 — 광고형 5,500원~프리미엄 13,900원",
+      "category": "OTT",
+      "region": "전국",
+      "summary": "웨이브 월 요금제입니다. 2026년 12월 1~31일 연말 할인으로 12개월권을 저렴하게 팝니다.",
+      "deadline_or_schedule": "월 5,500원~13,900원 · 12개월권 베이직 79,000원·스탠다드 109,000원·프리미엄 139,000원",
+      "benefit_or_price": "광고형 5,500원 · 베이직 7,900원 · 스탠다드 10,900원 · 프리미엄 13,900원 · 연말 할인 12개월권 광고형 49,900원·스탠다드 77,000원·프리미엄 99,000원",
+      "conditions": "웨이브 베이직은 2026-11-05부터 TV 시청 가능(HD·1대)",
+      "source_url": "https://myblog34841.tistory.com/40",
+      "verified_at": "2026-12-22",
+      "host": "웨이브"
+    },
+    {
+      "id": "sub-disney",
+      "title": "디즈니+ 요금제 — 스탠다드 11,500원·프리미엄 16,500원",
+      "category": "OTT",
+      "region": "전국",
+      "summary": "디즈니+ 월 요금제입니다. 광고형(7,000원)은 신규 가입이 중단됐습니다.",
+      "deadline_or_schedule": "월 11,500원~16,500원 · 12개월권 스탠다드 115,000원·프리미엄 165,000원",
+      "benefit_or_price": "광고형 7,000원(신규 가입 중단) · 스탠다드 11,500원 · 프리미엄 16,500원",
+      "conditions": "광고형은 신규 가입 불가",
+      "source_url": "https://myblog34841.tistory.com/40",
+      "verified_at": "2026-12-22",
+      "host": "디즈니+"
+    },
+    {
+      "id": "sub-coupang-wow",
+      "title": "쿠팡 와우 멤버십 — 월 7,890원(쿠팡플레이·쿠팡이츠 무료배달 포함)",
+      "category": "배달·쇼핑 멤버십",
+      "region": "전국",
+      "summary": "로켓배송 무료배송·무료 반품, 쿠팡플레이, 쿠팡이츠 묶음배달 무료배달이 포함된 멤버십입니다.",
+      "deadline_or_schedule": "월 7,890원",
+      "benefit_or_price": "로켓배송 무료배송·30일 무료 반품·쿠팡플레이·쿠팡이츠 묶음배달 배달비 0원(횟수 제한 없음)",
+      "conditions": "쿠팡이츠 한집배달은 와우 회원도 지역별 890~1,490원(서울 1,490원) · 월회비는 쿠페이로 결제",
+      "source_url": "https://getcheckfirst.com/subscription/membership/",
+      "verified_at": "2026-12-22",
+      "host": "쿠팡"
+    },
+    {
+      "id": "sub-coupang-play-pass",
+      "title": "쿠팡플레이 프리미엄 패스 — 웹 월 3,900원(광고 제거)",
+      "category": "OTT",
+      "region": "전국",
+      "summary": "쿠팡 와우 멤버십에 포함된 쿠팡플레이의 광고를 없애려면 프리미엄 패스를 추가로 결제합니다.",
+      "deadline_or_schedule": "웹 월 3,900원 · 앱 월 4,500원",
+      "benefit_or_price": "쿠팡플레이 광고 제거",
+      "conditions": "와우 멤버십 월 7,890원에 추가 · 스포츠 중계는 별도 스포츠패스 필요",
+      "source_url": "https://sangseophwang.tistory.com/167",
+      "verified_at": "2026-12-22",
+      "host": "쿠팡플레이"
+    },
+    {
+      "id": "sub-baemin-club",
+      "title": "배민클럽 에디션 2 — 월 3,990원",
+      "category": "배달·쇼핑 멤버십",
+      "region": "전국",
+      "summary": "배달의민족 배달 멤버십입니다. 알뜰배달 배달팁 무료와 B마트 10% 할인이 포함됩니다.",
+      "deadline_or_schedule": "월 3,990원",
+      "benefit_or_price": "알뜰배달 기본·거리별 배달팁 무료 · 한집배달 할인 · B마트 10% 할인 · 결제 포인트 적립(월 최대 3,000원)",
+      "conditions": "한집배달은 기본 배달팁 1,000원 이하 할인 · 신규 1개월 무료 행사는 2026-10-07 종료",
+      "source_url": "https://getcheckfirst.com/subscription/membership/",
+      "verified_at": "2026-12-22",
+      "host": "배달의민족"
+    },
+    {
+      "id": "sub-yogipass",
+      "title": "요기패스 — 월 2,900원",
+      "category": "배달·쇼핑 멤버십",
+      "region": "전국",
+      "summary": "요기요의 배달 멤버십입니다. 네이버 멤버십과 연동하면 무료배달 혜택을 추가 요금 없이 이용할 수 있습니다.",
+      "deadline_or_schedule": "월 2,900원",
+      "benefit_or_price": "무료배달 혜택",
+      "conditions": "네이버 멤버십(월 4,900원) 요기패스X 연동 시 추가 요금 없이 이용",
+      "source_url": "https://getcheckfirst.com/subscription/membership/",
+      "verified_at": "2026-12-22",
+      "host": "요기요"
+    },
+    {
+      "id": "sub-naver-membership",
+      "title": "네이버 멤버십 — 월 4,900원(연간 46,800원)",
+      "category": "쇼핑·콘텐츠 멤버십",
+      "region": "전국",
+      "summary": "2026년 12월 1일 '네이버플러스 멤버십'에서 이름이 바뀌었습니다. 쇼핑 적립과 디지털 콘텐츠 1개 선택이 포함됩니다.",
+      "deadline_or_schedule": "월 4,900원 · 연간 46,800원(월 3,900원꼴)",
+      "benefit_or_price": "대상 상품 슈퍼적립 10%·재구매 5% 추가 · 매달 넷플릭스 광고형 스탠다드/스포티파이 프리미엄 베이직/네이버웹툰·시리즈 쿠키 49개/Xbox PC 게임패스 중 1개 선택 · 가족·지인 최대 3명 추가",
+      "conditions": "2003~2007년생은 1년 무료 이용권(스무살클럽) 확인 · 요기요 요기패스X 연동",
+      "source_url": "https://getcheckfirst.com/subscription/membership/",
+      "verified_at": "2026-12-22",
+      "host": "네이버"
+    },
+    {
+      "id": "sub-other-memberships",
+      "title": "G마켓 꼭·쓱7클럽 2,900원·토스프라임 5,900원·컬리멤버스",
+      "category": "쇼핑·콘텐츠 멤버십",
+      "region": "전국",
+      "summary": "쇼핑·핀테크 멤버십의 월 요금입니다.",
+      "deadline_or_schedule": "월 2,900원~5,900원",
+      "benefit_or_price": "G마켓 꼭 2,900원 · 쓱7클럽 2,900원 · 토스프라임 5,900원 · 컬리멤버스",
+      "conditions": "각 사 앱·홈페이지에서 최신 요금·혜택 확인",
+      "source_url": "https://getcheckfirst.com/subscription/membership/",
+      "verified_at": "2026-12-22",
+      "host": "G마켓·SSG·토스·컬리"
+    },
+    {
+      "id": "sub-freeze-end",
+      "title": "티빙·웨이브 요금 동결 2026-12-31 종료·유튜브 2027-01 말 종료",
+      "category": "제도",
+      "region": "전국",
+      "summary": "공정거래위원회 조건부 승인으로 유지됐던 티빙·웨이브 요금제 동결 의무가 2026년 12월 31일 끝나고, 유튜브 프리미엄 가격 동결도 2027년 1월 말 전후로 풀립니다. 인상이 확정된 것은 아닙니다.",
+      "deadline_or_schedule": "티빙·웨이브 2026-12-31 · 유튜브 2027-01 말 전후",
+      "benefit_or_price": "2027년 요금표는 아직 공지되지 않음",
+      "conditions": "2026-12-11 기준 티빙·웨이브 법인 합병 미완료 · 결제 전 공지 확인",
+      "source_url": "https://myblog34841.tistory.com/40",
+      "verified_at": "2026-12-22",
+      "host": "공정거래위원회·각 사"
+    },
+    {
+      "id": "sub-mobile-skt",
+      "title": "SK텔레콤 5G·LTE 통합 요금제 — 베스트 89,000원~129,000원·라이트 39,000원~79,000원",
+      "category": "통신",
+      "region": "전국",
+      "summary": "2026년 7월 2일부터 SKT가 5G와 LTE를 합친 새 요금제를 운영합니다. 완전 무제한 '베스트' 5종과 데이터 구간별 '라이트' 11종입니다.",
+      "deadline_or_schedule": "2026-07-02 개편",
+      "benefit_or_price": "베스트 Max 129,000원·Pro 119,000원·109 109,000원·99 99,000원·89 89,000원 · 라이트 39 39,000원(6GB)~라이트 79 79,000원(250GB)",
+      "conditions": "베스트는 본인 데이터 완전 무제한(공유·테더링 60~140GB) · 라이트는 소진 후 400Kbps~5Mbps · 기존 5G·LTE 67종 신규 가입 중단",
+      "source_url": "https://yokeum.com/5g-plan-compare-data-tier/",
+      "verified_at": "2026-12-22",
+      "host": "SK텔레콤"
+    },
+    {
+      "id": "sub-mobile-kt",
+      "title": "KT 5G 초이스 — 베이직 90,000원·스페셜 110,000원·프리미엄 130,000원",
+      "category": "통신",
+      "region": "전국",
+      "summary": "KT의 5G 초이스 요금제 3종입니다. 국내 데이터가 모두 무제한이고 스마트기기 공유데이터가 각각 40GB·70GB·100GB입니다.",
+      "deadline_or_schedule": "2026년 12월 기준",
+      "benefit_or_price": "초이스 베이직 90,000원(선택약정 67,500원~) · 스페셜 110,000원 · 프리미엄 130,000원",
+      "conditions": "스마트기기 공유데이터 40/70/100GB · 초기 후 최대 200Kbps · KT 베이직80 80,000원·온라인 전용 요고·냅냅 별도",
+      "source_url": "https://yokeum.com/5g-plan-compare-data-tier/",
+      "verified_at": "2026-12-22",
+      "host": "KT"
+    },
+    {
+      "id": "sub-mobile-lgu",
+      "title": "LG유플러스 5G — 데이터플랜 28,000원~85,000원·플러스플랜130 130,000원",
+      "category": "통신",
+      "region": "전국",
+      "summary": "LG유플러스 요금제입니다. 데이터플랜MAX(무제한)는 선택약정 시 월 63,750원~입니다.",
+      "deadline_or_schedule": "2026-12-01 일부 개편",
+      "benefit_or_price": "데이터플랜300MB 28,000원(선택약정 21,000원) ~ 데이터플랜MAX 85,000원(선택약정 63,750원) · 플러스플랜130 130,000원",
+      "conditions": "2026-06-01 일부 요금제 개편 · 2026-05-31 신규 가입 종료 상품 다수",
+      "source_url": "https://yokeum.com/5g-plan-compare-data-tier/",
+      "verified_at": "2026-12-22",
+      "host": "LG유플러스"
+    },
+    {
+      "id": "sub-mobile-direct",
+      "title": "통신3사 온라인 전용(다이렉트) 요금제 — 월 26,000원부터",
+      "category": "통신",
+      "region": "전국",
+      "summary": "약정 없이 온라인에서만 가입하는 요금제입니다. 2026년 12월 기준 데이터 구간별 최저가는 LG유플러스 너겟26(6GB) 월 26,000원입니다.",
+      "deadline_or_schedule": "2026-12-22 수집 기준",
+      "benefit_or_price": "6~7GB 너겟26 26,000원 · 8~10GB KT 요고30 30,000원 · 11~15GB 너겟33 33,000원 · 21~50GB 요고38 38,000원 · 51~99GB SK air 71GB 45,000원 · 100GB+ air 100GB 47,000원",
+      "conditions": "온라인 전용·약정 없음 · 단말 지원금·선택약정 25%·일부 결합 할인 불가 · 데이터 무제한 최저가 SK air X 58,000원",
+      "source_url": "https://ppakkomi.com/rankings/carrier-plans/direct",
+      "verified_at": "2026-12-22",
+      "host": "SK텔레콤·KT·LG유플러스"
+    },
+    {
+      "id": "sub-mobile-kt-napnap",
+      "title": "KT 냅냅 — 월 55,000원 5G 무제한(2026-12-08 출시)",
+      "category": "통신",
+      "region": "전국",
+      "summary": "KT가 2026년 12월 8일 출시한 디지털 통신 브랜드 '냅냅'의 단일 무약정 요금제입니다. 5G 데이터를 속도·용량 제한 없이 제공합니다.",
+      "deadline_or_schedule": "2026-12-08 출시 · 2027-05-31까지 개통자 월 49,900원 적용",
+      "benefit_or_price": "월 55,000원 · 5G 데이터 무제한 · 공유 데이터 50GB · 데이터 이용량별 월 1,000~15,000 포인트 적립 · 티빙 광고형 스탠다드·유튜브 프리미엄 라이트·구글 AI 플러스(400GB) 중 1종 12개월 무료",
+      "conditions": "약정 없음 · 포인트는 통신요금에 사용 불가 · 기존 KT 멤버십 미적용",
+      "source_url": "https://myblog34841.tistory.com/30",
+      "verified_at": "2026-12-22",
+      "host": "KT"
+    },
+    {
+      "id": "sub-tip-payment",
+      "title": "구독료 절약 — 웹 결제·연간 결제·번들 비교",
+      "category": "팁",
+      "region": "전국",
+      "summary": "같은 서비스라도 앱마켓 인앱결제·통신사 합산 청구는 웹 결제보다 비쌀 수 있고 카드 할인에서 빠지는 경우가 많습니다. 연간 결제와 번들을 함께 비교하세요.",
+      "deadline_or_schedule": "연중",
+      "benefit_or_price": "예: 유튜브 프리미엄 아이폰 앱 19,500원 vs 웹 14,900원 · 티빙·웨이브 12개월권이 월 결제보다 저렴",
+      "conditions": "12개월권 중도 해지 시 월 정가 기준 정산 · 결제 직전 각 서비스 공식 안내 확인",
+      "source_url": "https://myblog34841.tistory.com/40",
+      "verified_at": "2026-12-22",
+      "host": "2026-12-17 기준 정리"
+    }
+  ],
+  "item_count": 23
+}
