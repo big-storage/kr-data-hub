@@ -2,10 +2,10 @@
   "dataset": "public-events-quizzes",
   "title": "공공기관·지자체 무료 이벤트·퀴즈 마감 피드",
   "description": "공공기관·지자체·지역방송이 진행 중인 퀴즈·설문·투표·댓글 이벤트의 마감일, 경품, 참여 조건과 확인된 정답을 정리한 피드입니다. 개인정보는 담지 않습니다.",
-  "updated_at": "2026-12-22T18:40:08+09:00",
+  "updated_at": "2026-12-24T05:34:33+09:00",
   "source_policy": "모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.",
   "schema_version": "1.0",
-  "item_count": 45,
+  "item_count": 46,
   "items": [
     {
       "id": "kepco-quiz-2nd",
@@ -629,6 +629,19 @@
       "conditions": "참여 조건·정답은 공지 원문 확인",
       "source_url": "https://www.gangnam.go.kr/gangnamlife/2026/html/vol376/member.html",
       "verified_at": "2026-12-21",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-e55d6449",
+      "title": "대구광역시 금주의 퀴즈 제384회",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "대구광역시 금주의 퀴즈 제384회 — 경품: 모바일 상품권 5,000원 상당 10명",
+      "deadline_or_schedule": "기간 2026-12-21~12-27 23:59",
+      "benefit_or_price": "모바일 상품권 5,000원 상당 10명",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=384",
+      "verified_at": "2026-12-23",
       "feed_source": "local-quiz-notes"
     }
   ],
