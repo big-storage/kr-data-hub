@@ -1,0 +1,360 @@
+{
+  "dataset": "kr-national-recreation-forests",
+  "title": "국립자연휴양림 이용료·감면·추첨 예약 일정",
+  "short_title": "국립자연휴양림 요금·예약",
+  "description": "산림청 고시 「국립자연휴양림 이용료 기준」(산림청고시 제2025-55호)의 입장료·주차료·객실·야영시설 요금, 감면율과 숲나들e 주말·성수기 추첨 일정을 정리했습니다.",
+  "updated_at": "2026-12-23T23:59:00+09:00",
+  "schema_version": "1.0",
+  "keywords": [
+    "국립자연휴양림 요금",
+    "숲나들e 예약",
+    "추첨제",
+    "숲속의집",
+    "야영데크",
+    "오토캠핑장",
+    "성수기 7월 15일",
+    "산림청고시 제2025-55호"
+  ],
+  "sources": [
+    {
+      "name": "산림청고시 제2025-55호 — 국립자연휴양림 이용료 기준 (2025-05-27 시행)",
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152123419"
+    },
+    {
+      "name": "국가법령정보센터 — 국립자연휴양림 이용료 기준 행정규칙",
+      "url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000259406"
+    },
+    {
+      "name": "숲나들e — 추첨 이용안내",
+      "url": "https://www.foresttrip.go.kr/rep/drlts/drltsUseGdnc.do"
+    },
+    {
+      "name": "숲나들e — 국립자연휴양림 할인 정책 FAQ",
+      "url": "https://www.foresttrip.go.kr/pot/cc/fa/selectFaqBbrssListView.do?bbrssMsterId=BBRSSMSTER_00000002"
+    },
+    {
+      "name": "숲나들e — 국립자연휴양림 예약 (국립자연휴양림관리소 1588-3250)",
+      "url": "https://www.foresttrip.go.kr"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "국립자연휴양림은 언제가 성수기인가요?",
+      "a": "매년 7월 15일부터 8월 24일까지가 성수기입니다. 그 외 기간은 비수기이고, 비수기라도 금요일·토요일·법정공휴일 전일은 '성수기 및 주말' 요금이 적용됩니다. 주중(비수기)에 묵으면 같은 객실이 절반 가까이 저렴합니다."
+    },
+    {
+      "q": "주말 예약은 어떻게 신청하나요?",
+      "a": "주말(금·토·법정공휴일 전일)은 매월 4일 오전 9시~9일 오후 6시에 다음 달분을 추첨 신청합니다. 10일 오후 4시에 발표하고, 15일 오전 9시부터 미당첨·미결제분을 선착순으로 예약할 수 있습니다. 예약은 숲나들e에서만 됩니다."
+    },
+    {
+      "q": "국립자연휴양림 객실 요금은 얼마인가요?",
+      "a": "숲속의집·연립동 3인실이 비수기 주중 39,000원·성수기/주말 65,000원이고, 4인실은 45,000원·82,000원, 5인실은 58,000원·106,000원, 6~7인실은 75,000원·134,000원입니다. 12인실은 163,000원·240,000원이고, 객실 이용 시 입장료와 주차료는 면제됩니다."
+    },
+    {
+      "q": "장애인·다자녀 가정 감면은 얼마인가요?",
+      "a": "장애인(중증)·국가보훈대상자 1~3급은 비수기 주중 객실 50%·야영시설 20%, 경증·4~14급은 객실 30%·야영시설 15%입니다. 지역주민·다자녀 가정은 객실 30%·야영시설 20%이고, 성수기·주말 감면율은 10%입니다. 감면은 1가지만, 중복 적용은 안 됩니다."
+    }
+  ],
+  "items": [
+    {
+      "id": "rf-season",
+      "title": "성수기 7월 15일~8월 24일, 비수기는 그 외 기간",
+      "category": "구분",
+      "region": "전국",
+      "summary": "국립자연휴양림 이용료 기준의 성수기·비수기 구분입니다. 성수기와 비수기 주중 요금 차이가 큽니다.",
+      "deadline_or_schedule": "매년 7월 15일~8월 24일",
+      "benefit_or_price": "성수기·비수기 구분",
+      "conditions": "산림청고시 제2025-55호 제2조",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152123419",
+      "verified_at": "2026-12-23",
+      "host": "국립자연휴양림 이용료 기준"
+    },
+    {
+      "id": "rf-daytype",
+      "title": "성수기·주말 요금 = 성수기 + 금요일·토요일·법정공휴일 전일",
+      "category": "구분",
+      "region": "전국",
+      "summary": "요금표의 '성수기 및 주말'은 7월 15일~8월 24일 성수기와 그 외 기간의 금요일, 토요일, 법정공휴일 전일을 말합니다. 나머지가 '비수기 주중'입니다. 임시공휴일은 주말에 포함하지 않습니다.",
+      "deadline_or_schedule": "연중",
+      "benefit_or_price": "성수기·주말 / 비수기 주중",
+      "conditions": "숲나들e 안내 기준",
+      "source_url": "https://www.foresttrip.go.kr/pot/cc/fa/selectFaqBbrssListView.do?bbrssMsterId=BBRSSMSTER_00000002",
+      "verified_at": "2026-12-23",
+      "host": "숲나들e FAQ"
+    },
+    {
+      "id": "rf-entry",
+      "title": "입장료 — 어른 1,000원, 청소년 600원, 어린이 300원 (동절기 면제)",
+      "category": "입장료",
+      "region": "전국",
+      "summary": "개인 기준 입장료는 어른 1,000원(단체 800원), 청소년 600원(500원), 어린이 300원(200원)입니다. 12~3월 동절기에는 입장료를 면제합니다.",
+      "deadline_or_schedule": "1인·1일",
+      "benefit_or_price": "어른 1,000원",
+      "conditions": "동절기 12~3월 면제",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152123419",
+      "verified_at": "2026-12-23",
+      "host": "국립자연휴양림 이용료 기준"
+    },
+    {
+      "id": "rf-entry-free",
+      "title": "입장료 면제 대상 — 만 6세 이하·만 65세 이상·장애인·유공자 등",
+      "category": "입장료",
+      "region": "전국",
+      "summary": "만 6세 이하 또는 만 65세 이상, 등록 장애인, 독립·국가유공자와 유족, 다자녀 가정 등은 입장료를 면제합니다. 국립자연휴양림관리소장이 인정하는 휴양림은 상시 면제합니다.",
+      "deadline_or_schedule": "상시",
+      "benefit_or_price": "입장료 면제",
+      "conditions": "신분증·증빙 지참",
+      "source_url": "https://www.foresttrip.go.kr/pot/cc/fa/selectFaqBbrssListView.do?bbrssMsterId=BBRSSMSTER_00000002",
+      "verified_at": "2026-12-23",
+      "host": "숲나들e FAQ"
+    },
+    {
+      "id": "rf-parking",
+      "title": "주차료 — 경형 1,500원·중소형 3,000원·대형 5,000원 (1일)",
+      "category": "주차료",
+      "region": "전국",
+      "summary": "1대·1일 기준 주차료입니다. 장애인·국가보훈대상자·다자녀 가정은 면제, 저공해자동차 표지 차량은 50% 감면받습니다.",
+      "deadline_or_schedule": "1일",
+      "benefit_or_price": "1,500~5,000원",
+      "conditions": "1대·1일 기준",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152123419",
+      "verified_at": "2026-12-23",
+      "host": "국립자연휴양림 이용료 기준"
+    },
+    {
+      "id": "rf-cabin-sup1",
+      "title": "숲속의집·연립동 3~5인실 — 39,000~58,000원(비수기 주중) / 65,000~106,000원",
+      "category": "객실",
+      "region": "전국",
+      "summary": "3인실(18㎡ 이하) 39,000원·65,000원, 4인실(19~28㎡) 45,000원·82,000원, 5인실(29~33㎡) 58,000원·106,000원입니다(비수기 주중 / 성수기·주말).",
+      "deadline_or_schedule": "1박",
+      "benefit_or_price": "3인실 39,000원~",
+      "conditions": "객실은 입장료·주차료 면제",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152123419",
+      "verified_at": "2026-12-23",
+      "host": "국립자연휴양림 이용료 기준"
+    },
+    {
+      "id": "rf-cabin-sup2",
+      "title": "숲속의집·연립동 6~9인실 — 75,000·98,000원(비수기 주중) / 134,000·173,000원",
+      "category": "객실",
+      "region": "전국",
+      "summary": "6~7인실(34~44㎡) 75,000원·134,000원, 8~9인실(45~57㎡) 98,000원·173,000원입니다.",
+      "deadline_or_schedule": "1박",
+      "benefit_or_price": "6~7인실 75,000원~",
+      "conditions": "객실은 입장료·주차료 면제",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152123419",
+      "verified_at": "2026-12-23",
+      "host": "국립자연휴양림 이용료 기준"
+    },
+    {
+      "id": "rf-cabin-sup3",
+      "title": "숲속의집·연립동 10~12인실 — 124,000·163,000원(비수기 주중) / 208,000·240,000원",
+      "category": "객실",
+      "region": "전국",
+      "summary": "10~11인실(58~67㎡) 124,000원·208,000원, 12인실(68㎡ 이상) 163,000원·240,000원입니다.",
+      "deadline_or_schedule": "1박",
+      "benefit_or_price": "10~11인실 124,000원~",
+      "conditions": "객실은 입장료·주차료 면제",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152123419",
+      "verified_at": "2026-12-23",
+      "host": "국립자연휴양림 이용료 기준"
+    },
+    {
+      "id": "rf-hall1",
+      "title": "산림문화휴양관 3~5인실 — 36,000~56,000원(비수기 주중) / 60,000~102,000원",
+      "category": "객실",
+      "region": "전국",
+      "summary": "3인실 36,000원·60,000원, 4인실 44,000원·76,000원, 5인실 56,000원·102,000원입니다. 숲속의집보다 3,000~4,000원 저렴합니다.",
+      "deadline_or_schedule": "1박",
+      "benefit_or_price": "3인실 36,000원~",
+      "conditions": "객실은 입장료·주차료 면제",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152123419",
+      "verified_at": "2026-12-23",
+      "host": "국립자연휴양림 이용료 기준"
+    },
+    {
+      "id": "rf-hall2",
+      "title": "산림문화휴양관 6~12인실 — 75,000~152,000원(비수기 주중) / 134,000~236,000원",
+      "category": "객실",
+      "region": "전국",
+      "summary": "6~7인실 75,000원·134,000원, 8~9인실 95,000원·162,000원, 10~11인실 118,000원·197,000원, 12인실 152,000원·236,000원입니다.",
+      "deadline_or_schedule": "1박",
+      "benefit_or_price": "6~7인실 75,000원~",
+      "conditions": "객실은 입장료·주차료 면제",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152123419",
+      "verified_at": "2026-12-23",
+      "host": "국립자연휴양림 이용료 기준"
+    },
+    {
+      "id": "rf-camp-deck",
+      "title": "야영데크 14,000원·15,500원 / 노지야영장 10,000원·11,000원",
+      "category": "야영시설",
+      "region": "전국",
+      "summary": "야영데크(3m×3m)는 비수기 주중 14,000원, 성수기·주말 15,500원입니다. 노지야영장은 10,000원·11,000원으로 가장 저렴합니다.",
+      "deadline_or_schedule": "1일",
+      "benefit_or_price": "10,000~15,500원",
+      "conditions": "노지야영장은 입장료·주차료 면제",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152123419",
+      "verified_at": "2026-12-23",
+      "host": "국립자연휴양림 이용료 기준"
+    },
+    {
+      "id": "rf-camp-auto",
+      "title": "오토캠핑장 14,000원·15,000원",
+      "category": "야영시설",
+      "region": "전국",
+      "summary": "오토캠핑장은 비수기 주중 14,000원, 성수기·주말 15,000원입니다. 전기·온수 등 추가 편의시설이 있으면 사용량에 따라 더 징수합니다.",
+      "deadline_or_schedule": "1일",
+      "benefit_or_price": "14,000원·15,000원",
+      "conditions": "야영시설",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152123419",
+      "verified_at": "2026-12-23",
+      "host": "국립자연휴양림 이용료 기준"
+    },
+    {
+      "id": "rf-cabin",
+      "title": "캐빈 32,000원·40,000원",
+      "category": "야영시설",
+      "region": "전국",
+      "summary": "캐빈은 비수기 주중 32,000원, 성수기·주말 40,000원입니다.",
+      "deadline_or_schedule": "1일",
+      "benefit_or_price": "32,000원·40,000원",
+      "conditions": "야영시설",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152123419",
+      "verified_at": "2026-12-23",
+      "host": "국립자연휴양림 이용료 기준"
+    },
+    {
+      "id": "rf-campcar",
+      "title": "캠핑카 야영장 — 80㎡ 이하 22,000원·35,000원",
+      "category": "야영시설",
+      "region": "전국",
+      "summary": "캠핑카 야영장은 80㎡ 이하 22,000원·35,000원, 81~120㎡ 이하 23,000원·38,000원, 120㎡ 초과 27,000원·42,000원입니다.",
+      "deadline_or_schedule": "1일",
+      "benefit_or_price": "22,000~42,000원",
+      "conditions": "야영시설",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152123419",
+      "verified_at": "2026-12-23",
+      "host": "국립자연휴양림 이용료 기준"
+    },
+    {
+      "id": "rf-included",
+      "title": "객실 이용 시 입장료·주차료 면제, 노지야영장도 면제",
+      "category": "이용 안내",
+      "region": "전국",
+      "summary": "숲속의집·연립동·산림문화휴양관 등 객실을 이용하면 입장료와 주차료가 면제됩니다. 노지야영장도 2025년 기준 입장료·주차료 면제로 안내됩니다.",
+      "deadline_or_schedule": "상시",
+      "benefit_or_price": "입장료·주차료 면제",
+      "conditions": "시설별 비고 확인",
+      "source_url": "https://www.foresttrip.go.kr/pot/cc/fa/selectFaqBbrssListView.do?bbrssMsterId=BBRSSMSTER_00000002",
+      "verified_at": "2026-12-23",
+      "host": "숲나들e FAQ"
+    },
+    {
+      "id": "rf-discount",
+      "title": "감면율 — 장애인·국가보훈 1~3급·중증은 비수기 주중 객실 50%",
+      "category": "감면",
+      "region": "전국",
+      "summary": "국가보훈대상자 1~3급·장애인 중증은 비수기 주중 객실 50%·야영 20%, 4~14급·경증은 객실 30%·야영 15%입니다. 지역주민·다자녀 가정은 객실 30%·야영 20%, 성수기·주말은 10% 감면입니다. 중복 감면은 안 됩니다.",
+      "deadline_or_schedule": "비수기 주중 / 성수기·주말",
+      "benefit_or_price": "최대 50% 감면",
+      "conditions": "예약자 본인이 감면 대상자여야 함",
+      "source_url": "https://www.foresttrip.go.kr/pot/cc/fa/selectFaqBbrssListView.do?bbrssMsterId=BBRSSMSTER_00000002",
+      "verified_at": "2026-12-23",
+      "host": "숲나들e FAQ"
+    },
+    {
+      "id": "rf-payment",
+      "title": "예약금 결제 — 예약일 다음 날 23시까지",
+      "category": "예약",
+      "region": "전국",
+      "summary": "관리소는 숙소 예약자에게 예약일 다음 날 23시까지 이용료 전액을 징수합니다. 다만 예약일이 사용일로부터 7일 이내면 예약 시간으로부터 3시간 이내에 내야 하고, 미납 시 예약이 취소될 수 있습니다.",
+      "deadline_or_schedule": "예약 다음 날 23시 / 7일 이내는 3시간",
+      "benefit_or_price": "미납 시 예약 취소",
+      "conditions": "국립자연휴양림 이용료 기준 제7조",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152123419",
+      "verified_at": "2026-12-23",
+      "host": "국립자연휴양림 이용료 기준"
+    },
+    {
+      "id": "rf-cancel",
+      "title": "취소 위약금 — 성수기 주말 4일 전 20%·1일 전 90%·당일 100%",
+      "category": "예약",
+      "region": "전국",
+      "summary": "성수기 주중은 5일 전 전액 환급·4일 전 10%·3일 전 30%·2일 전 50%·1일 전 80%·당일 100% 공제이고, 성수기 주말은 5일 전 전액·4일 전 20%·3일 전 40%·2일 전 60%·1일 전 90%·당일 100% 공제입니다. 비수기 주중은 2일 전 전액·1일 전 10%·당일 20%, 비수기 주말은 2일 전 전액·1일 전 20%·당일 30%입니다.",
+      "deadline_or_schedule": "취소 시점별",
+      "benefit_or_price": "최대 100% 공제",
+      "conditions": "국립자연휴양림 이용료 기준 별표 2",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152123419",
+      "verified_at": "2026-12-23",
+      "host": "국립자연휴양림 이용료 기준"
+    },
+    {
+      "id": "rf-weekend-lottery",
+      "title": "주말 추첨제 — 매월 4일 09:00~9일 18:00 신청, 10일 16:00 발표",
+      "category": "추첨 예약",
+      "region": "전국",
+      "summary": "다음 달 1일~말일 중 금요일·토요일·법정공휴일 전일이 대상입니다. 47개 국립자연휴양림(아세안휴양림 제외)이 참여하고, 발표는 10일 16시, 미당첨·미결제분 선착순은 15일 09시부터 6주 예약 정책으로 진행됩니다.",
+      "deadline_or_schedule": "매월 4일 09:00~9일 18:00",
+      "benefit_or_price": "주말·공휴일 전일 추첨",
+      "conditions": "47개 국립자연휴양림",
+      "source_url": "https://www.foresttrip.go.kr/rep/drlts/drltsUseGdnc.do",
+      "verified_at": "2026-12-23",
+      "host": "숲나들e 추첨 이용안내"
+    },
+    {
+      "id": "rf-peak-lottery",
+      "title": "성수기 추첨제 — 7월 15일~8월 24일, 5월 말~6월 중 신청",
+      "category": "추첨 예약",
+      "region": "전국",
+      "summary": "성수기(7월 15일~8월 24일) 객실은 5월 말~6월 중 추첨 신청을 받습니다. 대상은 47개 국립자연휴양림(아세안휴양림 제외)입니다.",
+      "deadline_or_schedule": "매년 5월 말~6월 중 예정",
+      "benefit_or_price": "성수기 추첨 예약",
+      "conditions": "숲나들e 공지 확인",
+      "source_url": "https://www.foresttrip.go.kr/rep/drlts/drltsUseGdnc.do",
+      "verified_at": "2026-12-23",
+      "host": "숲나들e 추첨 이용안내"
+    },
+    {
+      "id": "rf-local-lottery",
+      "title": "월 추첨제·지역주민 추첨제 — 공립 휴양림 일부",
+      "category": "추첨 예약",
+      "region": "전국",
+      "summary": "공립 휴양림 일부는 다음 달 1일~말일 전체를 대상으로 월 추첨제, 지역주민 우선 추첨제를 운영합니다. 신청 기간은 휴양림별 정책에 따릅니다.",
+      "deadline_or_schedule": "휴양림별 상이",
+      "benefit_or_price": "월 단위 추첨",
+      "conditions": "공립 휴양림 일부",
+      "source_url": "https://www.foresttrip.go.kr/rep/drlts/drltsUseGdnc.do",
+      "verified_at": "2026-12-23",
+      "host": "숲나들e 추첨 이용안내"
+    },
+    {
+      "id": "rf-experience",
+      "title": "산림문화 프로그램 체험료 — 목걸이 2,000원·비누 3,500원",
+      "category": "체험",
+      "region": "전국",
+      "summary": "목걸이 만들기 2,000원, 열쇠고리 만들기 1,500원, 비누 만들기 3,500원, 천연염색(손수건) 1,500원, 냄비받침대 만들기 3,000원입니다. 계절·요금 구분 없이 같습니다.",
+      "deadline_or_schedule": "프로그램 참여 시",
+      "benefit_or_price": "1,500~3,500원",
+      "conditions": "휴양림별 프로그램 운영 여부 확인",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152123419",
+      "verified_at": "2026-12-23",
+      "host": "국립자연휴양림 이용료 기준"
+    },
+    {
+      "id": "rf-howto",
+      "title": "예약은 숲나들e 단일 창구 — 국립자연휴양림관리소 1588-3250",
+      "category": "예약",
+      "region": "전국",
+      "summary": "국립자연휴양림은 산림청 숲나들e(foresttrip.go.kr)에서만 예약할 수 있습니다. 회원가입과 본인인증이 필요하고, 문의는 국립자연휴양림관리소 대표전화 1588-3250입니다.",
+      "deadline_or_schedule": "상시",
+      "benefit_or_price": "온라인 예약",
+      "conditions": "숲나들e 회원",
+      "source_url": "https://www.foresttrip.go.kr",
+      "verified_at": "2026-12-23",
+      "host": "숲나들e"
+    }
+  ],
+  "item_count": 23
+}

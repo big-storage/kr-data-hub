@@ -83,6 +83,66 @@
       "url": "https://www.q-net.or.kr",
       "dataset": "kr-exam-schedules-2027",
       "parser": null
+    },
+    {
+      "name": "국세청 세무일정 2027년 (변화 감지용)",
+      "url": "https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=&taxMonth=&taxYear=2027",
+      "dataset": "kr-tax-calendar-2027",
+      "parser": null
+    },
+    {
+      "name": "최저임금위원회 연도별 결정현황 (변화 감지용)",
+      "url": "http://minimumwage.go.kr/minWage/policy/decisionMain.do",
+      "dataset": "kr-minimum-wage-2027",
+      "parser": null
+    },
+    {
+      "name": "4대사회보험 정보연계센터 모의계산 (변화 감지용)",
+      "url": "https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do",
+      "dataset": "kr-social-insurance-rates",
+      "parser": null
+    },
+    {
+      "name": "한국전력 연료비조정단가 공지 (변화 감지용)",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2759",
+      "dataset": "kr-electricity-gas-rates",
+      "parser": null
+    },
+    {
+      "name": "우체국 소포 요금안내 (변화 감지용)",
+      "url": "https://parcel.epost.go.kr/parcel/use_guide/charge_1.jsp",
+      "dataset": "kr-parcel-postal-rates",
+      "parser": null
+    },
+    {
+      "name": "숲나들e 추첨 이용안내 (변화 감지용)",
+      "url": "https://www.foresttrip.go.kr/rep/drlts/drltsUseGdnc.do",
+      "dataset": "kr-national-recreation-forests",
+      "parser": null
+    },
+    {
+      "name": "외교부 여권안내 수수료 (변화 감지용)",
+      "url": "https://passport.go.kr/home/kor/contents.do?menuPos=41",
+      "dataset": "kr-passport-guide",
+      "parser": null
+    },
+    {
+      "name": "찾기 쉬운 생활법령정보 교통 위반 처벌 (변화 감지용)",
+      "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/661/3-2-1-19/parsed/content.view.html?v=20261127",
+      "dataset": "kr-traffic-fines",
+      "parser": null
+    },
+    {
+      "name": "TS한국교통안전공단 자동차검사 (변화 감지용)",
+      "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=01010101",
+      "dataset": "kr-car-inspection",
+      "parser": null
+    },
+    {
+      "name": "서울시 물가정보 쓰레기봉투 (변화 감지용)",
+      "url": "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200015",
+      "dataset": "kr-waste-disposal-guide",
+      "parser": null
     }
   ],
   "local_sources": [

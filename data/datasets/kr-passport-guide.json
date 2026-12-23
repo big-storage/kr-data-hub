@@ -1,0 +1,393 @@
+{
+  "dataset": "kr-passport-guide",
+  "title": "여권 발급 수수료·절차·사진 규격 (2026년 3월 개정)",
+  "short_title": "여권 수수료·발급 안내",
+  "description": "2026년 3월 1일 2,000원 인상된 외교부 여권 발급 수수료(국제교류기여금 포함)와 종류별 유효기간, 처리기간 8일, 준비서류, 여권 사진 규격을 정리했습니다.",
+  "updated_at": "2026-12-23T23:59:00+09:00",
+  "schema_version": "1.0",
+  "keywords": [
+    "여권 수수료",
+    "여권 발급 기간",
+    "복수여권 10년 52,000원",
+    "여권 사진 규격",
+    "긴급여권",
+    "정부24 여권 재발급",
+    "국제교류기여금"
+  ],
+  "sources": [
+    {
+      "name": "외교부 여권안내 — 수수료 안내",
+      "url": "https://passport.go.kr/home/kor/contents.do?menuPos=41"
+    },
+    {
+      "name": "외교부 여권안내 — 18세 이상 최초 발급",
+      "url": "https://passport.go.kr/home/kor/contents.do?menuPos=3"
+    },
+    {
+      "name": "외교부 여권안내 — 여권발급수수료 2천원 인상 안내 (2026-02-12)",
+      "url": "https://www.passport.go.kr/home/kor/board.do?act=detail&idx=10635&menuPos=67"
+    },
+    {
+      "name": "외교부 여권안내 — 여권 사진 규격",
+      "url": "https://www.passport.go.kr/home/kor/contents.do?menuPos=32"
+    },
+    {
+      "name": "정부24 — 여권 발급 (2026-03-04 확인)",
+      "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001"
+    },
+    {
+      "name": "부산민원120 — 여권발급신청안내 (2026-12-14)",
+      "url": "https://www.busan.go.kr/minwon/tmpassport0104"
+    },
+    {
+      "name": "광산구청 — 여권개요 (2026-06-30)",
+      "url": "https://www.gwangsan.go.kr/contentsView.do?pageId=www81"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "성인 여권 발급 비용은 얼마인가요?",
+      "a": "2026년 3월 1일부터 10년 복수여권 58면이 52,000원, 26면이 49,000원입니다. 여권발급수수료(40,000원·37,000원)에 국제교류기여금(12,000원)이 포함된 금액입니다. 온라인 결제 시에는 결제 이용료(1.32~3.63%)가 별도로 붙습니다."
+    },
+    {
+      "q": "여권은 며칠이면 받을 수 있나요?",
+      "a": "신청 접수 후 교부까지 8일 이상(토·일·공휴일 제외) 걸립니다. 신원조회 적합자는 1주일 정도로 안내됩니다. 우편수령을 신청하면 근무일 기준 3~5일이 더 걸리고 등기비용 5,500원이 별도입니다."
+    },
+    {
+      "q": "여권 사진은 어떤 규격이어야 하나요?",
+      "a": "가로 3.5cm × 세로 4.5cm, 머리 길이(정수리~턱) 3.2~3.6cm, 신청일 전 6개월 이내 촬영한 천연색 정면 사진이어야 합니다. 배경은 균일한 흰색이어야 하고, 사진 편집 프로그램이나 AI로 보정·합성한 사진은 쓸 수 없습니다."
+    },
+    {
+      "q": "온라인으로도 여권을 신청할 수 있나요?",
+      "a": "최초 발급은 방문만 가능합니다. 기존에 전자여권을 발급받은 적이 있으면 정부24(국내 수령)에서 온라인으로 재발급 신청을 할 수 있지만, 온라인 신청은 반드시 방문 수령해야 합니다."
+    }
+  ],
+  "items": [
+    {
+      "id": "passport-fee-hike",
+      "title": "2026년 3월 1일부터 여권발급수수료 2,000원 인상",
+      "category": "수수료",
+      "region": "전국",
+      "summary": "외교부는 여권법 시행령 개정(2026-02-10)으로 2026년 3월 1일부터 여권발급수수료를 2,000원 올렸습니다. 2021년 차세대 전자여권 도입 이후 제조·발급 원가 상승을 반영한 것입니다.",
+      "deadline_or_schedule": "2026-03-01 시행",
+      "benefit_or_price": "수수료 +2,000원",
+      "conditions": "여권법 시행령 개정",
+      "source_url": "https://www.passport.go.kr/home/kor/board.do?act=detail&idx=10635&menuPos=67",
+      "verified_at": "2026-12-23",
+      "host": "외교부 여권안내"
+    },
+    {
+      "id": "passport-10y-58",
+      "title": "복수여권 10년 58면 — 52,000원 (수수료 40,000 + 기여금 12,000)",
+      "category": "수수료",
+      "region": "전국",
+      "summary": "만 18세 이상이 신청하는 10년 복수여권(58면)의 국내 발급 비용은 52,000원입니다. 여권발급수수료 40,000원과 국제교류기여금 12,000원을 합한 금액입니다.",
+      "deadline_or_schedule": "만 18세 이상·10년",
+      "benefit_or_price": "52,000원",
+      "conditions": "국내 발급 기준",
+      "source_url": "https://passport.go.kr/home/kor/contents.do?menuPos=41",
+      "verified_at": "2026-12-23",
+      "host": "외교부 여권안내 수수료"
+    },
+    {
+      "id": "passport-10y-26",
+      "title": "복수여권 10년 26면 — 49,000원 (수수료 37,000 + 기여금 12,000)",
+      "category": "수수료",
+      "region": "전국",
+      "summary": "같은 10년 복수여권이라도 26면은 49,000원으로 58면보다 3,000원 저렴합니다. 해외 출입국 도장이 적은 사람이 선택할 수 있습니다.",
+      "deadline_or_schedule": "만 18세 이상·10년",
+      "benefit_or_price": "49,000원",
+      "conditions": "국내 발급 기준",
+      "source_url": "https://passport.go.kr/home/kor/contents.do?menuPos=41",
+      "verified_at": "2026-12-23",
+      "host": "외교부 여권안내 수수료"
+    },
+    {
+      "id": "passport-10y-rule",
+      "title": "만 18세 이상은 유효기간 10년 복수여권이 발급 (기간 선택 불가)",
+      "category": "발급 규칙",
+      "region": "전국",
+      "summary": "여권법 시행령 제6조에 따라 만 18세 이상이 복수여권을 신청하면 유효기간 10년 여권이 발급되고, 기간을 골라 단축할 수는 없습니다.",
+      "deadline_or_schedule": "상시",
+      "benefit_or_price": "10년 유효",
+      "conditions": "만 18세 이상",
+      "source_url": "https://passport.go.kr/home/kor/contents.do?menuPos=41",
+      "verified_at": "2026-12-23",
+      "host": "외교부 여권안내 수수료"
+    },
+    {
+      "id": "passport-5y-58",
+      "title": "복수여권 5년 58면 (만 8세 이상 18세 미만) — 44,000원",
+      "category": "수수료",
+      "region": "전국",
+      "summary": "만 8세 이상 18세 미만은 5년 복수여권이 발급됩니다. 58면은 44,000원(수수료 35,000 + 국제교류기여금 9,000원)입니다.",
+      "deadline_or_schedule": "만 8세 이상 18세 미만·5년",
+      "benefit_or_price": "44,000원",
+      "conditions": "국내 발급 기준",
+      "source_url": "https://passport.go.kr/home/kor/contents.do?menuPos=41",
+      "verified_at": "2026-12-23",
+      "host": "외교부 여권안내 수수료"
+    },
+    {
+      "id": "passport-5y-26",
+      "title": "복수여권 5년 26면 (만 8세 이상 18세 미만) — 41,000원",
+      "category": "수수료",
+      "region": "전국",
+      "summary": "5년 복수여권 26면은 41,000원(수수료 32,000 + 기여금 9,000원)입니다.",
+      "deadline_or_schedule": "만 8세 이상 18세 미만·5년",
+      "benefit_or_price": "41,000원",
+      "conditions": "국내 발급 기준",
+      "source_url": "https://passport.go.kr/home/kor/contents.do?menuPos=41",
+      "verified_at": "2026-12-23",
+      "host": "외교부 여권안내 수수료"
+    },
+    {
+      "id": "passport-under8-58",
+      "title": "복수여권 5년 58면 (만 8세 미만) — 35,000원",
+      "category": "수수료",
+      "region": "전국",
+      "summary": "만 8세 미만 영유아는 5년 복수여권이 발급되고 58면은 35,000원입니다. 이 연령은 국제교류기여금이 붙지 않습니다.",
+      "deadline_or_schedule": "만 8세 미만·5년",
+      "benefit_or_price": "35,000원",
+      "conditions": "국내 발급 기준",
+      "source_url": "https://passport.go.kr/home/kor/contents.do?menuPos=41",
+      "verified_at": "2026-12-23",
+      "host": "외교부 여권안내 수수료"
+    },
+    {
+      "id": "passport-under8-26",
+      "title": "복수여권 5년 26면 (만 8세 미만) — 32,000원",
+      "category": "수수료",
+      "region": "전국",
+      "summary": "만 8세 미만 5년 복수여권 26면은 32,000원입니다.",
+      "deadline_or_schedule": "만 8세 미만·5년",
+      "benefit_or_price": "32,000원",
+      "conditions": "국내 발급 기준",
+      "source_url": "https://passport.go.kr/home/kor/contents.do?menuPos=41",
+      "verified_at": "2026-12-23",
+      "host": "외교부 여권안내 수수료"
+    },
+    {
+      "id": "passport-under5y",
+      "title": "복수여권 5년 미만 26면 — 17,000원",
+      "category": "수수료",
+      "region": "전국",
+      "summary": "잔여 유효기간만큼 5년 미만으로 발급되는 복수여권(26면)은 17,000원입니다.",
+      "deadline_or_schedule": "5년 미만",
+      "benefit_or_price": "17,000원",
+      "conditions": "국내 발급 기준",
+      "source_url": "https://passport.go.kr/home/kor/contents.do?menuPos=41",
+      "verified_at": "2026-12-23",
+      "host": "외교부 여권안내 수수료"
+    },
+    {
+      "id": "passport-single",
+      "title": "단수여권(1년 이내) — 17,000원",
+      "category": "수수료",
+      "region": "전국",
+      "summary": "1회 여행만 가능한 단수여권은 유효기간 1년 이내, 17,000원입니다.",
+      "deadline_or_schedule": "1년 이내",
+      "benefit_or_price": "17,000원",
+      "conditions": "1회 여행용",
+      "source_url": "https://passport.go.kr/home/kor/contents.do?menuPos=41",
+      "verified_at": "2026-12-23",
+      "host": "외교부 여권안내 수수료"
+    },
+    {
+      "id": "passport-emergency",
+      "title": "긴급여권(비전자) 50,000원 · 여행증명서 25,000원",
+      "category": "수수료",
+      "region": "전국",
+      "summary": "긴급한 사유가 있을 때 발급하는 비전자 긴급여권(1년 이내)은 50,000원이고, 여행증명서(스티커부착식)는 25,000원입니다.",
+      "deadline_or_schedule": "긴급 사유 발생 시",
+      "benefit_or_price": "50,000원 / 25,000원",
+      "conditions": "사유서·증빙 제출",
+      "source_url": "https://passport.go.kr/home/kor/contents.do?menuPos=41",
+      "verified_at": "2026-12-23",
+      "host": "외교부 여권안내 수수료"
+    },
+    {
+      "id": "passport-remaining",
+      "title": "남은 유효기간 부여 여권 — 27,000원",
+      "category": "수수료",
+      "region": "전국",
+      "summary": "유효기간이 남은 여권 소지자가 개명·분실·훼손·여권면 부족 등으로 새 여권을 받을 때 기존 잔여 유효기간만큼 부여되는 여권은 27,000원(58면·26면 공통)입니다.",
+      "deadline_or_schedule": "재발급 시",
+      "benefit_or_price": "27,000원",
+      "conditions": "잔여 유효기간만 부여",
+      "source_url": "https://passport.go.kr/home/kor/contents.do?menuPos=41",
+      "verified_at": "2026-12-23",
+      "host": "외교부 여권안내 수수료"
+    },
+    {
+      "id": "passport-contribution",
+      "title": "국제교류기여금 — 10년 12,000원·5년(만 8세 이상) 9,000원",
+      "category": "수수료",
+      "region": "전국",
+      "summary": "여권발급수수료에 포함된 국제교류기여금은 한국국제교류재단의 국제교류 사업 재원입니다. 10년 복수여권 12,000원, 5년(만 8세 이상) 복수여권 9,000원입니다.",
+      "deadline_or_schedule": "발급 시",
+      "benefit_or_price": "12,000원 / 9,000원",
+      "conditions": "여권발급수수료에 포함",
+      "source_url": "https://passport.go.kr/home/kor/contents.do?menuPos=41",
+      "verified_at": "2026-12-23",
+      "host": "외교부 여권안내 수수료"
+    },
+    {
+      "id": "passport-payment-fee",
+      "title": "온라인 결제 시 결제 이용료 별도 (수수료의 1.32~3.63%)",
+      "category": "수수료",
+      "region": "전국",
+      "summary": "외교부 온라인 결제시스템을 이용하면 여권 발급 수수료의 1.32~3.63%에 해당하는 이용료가 결제 수단에 따라 별도로 붙습니다.",
+      "deadline_or_schedule": "온라인 결제 시",
+      "benefit_or_price": "1.32~3.63%",
+      "conditions": "결제 수단별 상이",
+      "source_url": "https://passport.go.kr/home/kor/contents.do?menuPos=41",
+      "verified_at": "2026-12-23",
+      "host": "외교부 여권안내 수수료"
+    },
+    {
+      "id": "passport-overseas",
+      "title": "재외공관 수수료 — 10년 58면 52불, 26면 49불",
+      "category": "수수료",
+      "region": "해외",
+      "summary": "재외공관에서는 미화로 징수합니다. 10년 복수 58면 52불·26면 49불, 5년(만 8세 이상) 58면 44불·26면 41불, 만 8세 미만 58면 35불·26면 32불, 단수 17불입니다.",
+      "deadline_or_schedule": "재외공관 신청 시",
+      "benefit_or_price": "52불(10년 58면)",
+      "conditions": "미화 기준",
+      "source_url": "https://passport.go.kr/home/kor/contents.do?menuPos=41",
+      "verified_at": "2026-12-23",
+      "host": "외교부 여권안내 수수료"
+    },
+    {
+      "id": "passport-processing",
+      "title": "처리기간 — 접수 후 8일 이상 (토·일·공휴일 제외)",
+      "category": "절차",
+      "region": "전국",
+      "summary": "정부24 안내 기준 일반여권 발급 처리기간은 총 8일입니다. 지자체 안내로는 신원조회 적합 시 1주일 정도 걸리고, 우편수령은 근무일 기준 3~5일이 더 소요됩니다.",
+      "deadline_or_schedule": "접수 후 8일 이상",
+      "benefit_or_price": "영업일 기준",
+      "conditions": "토·일·공휴일 제외",
+      "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+      "verified_at": "2026-12-23",
+      "host": "정부24"
+    },
+    {
+      "id": "passport-apply-self",
+      "title": "본인 직접 신청 원칙 — 예외는 미성년·질병·장애",
+      "category": "절차",
+      "region": "전국",
+      "summary": "여권은 본인이 직접 신청해야 합니다(여권법 제9조). 만 18세 미만 미성년자, 질병·장애로 거동이 불편한 경우 등 예외에만 대리 신청이 허용됩니다.",
+      "deadline_or_schedule": "상시",
+      "benefit_or_price": "본인 신청 원칙",
+      "conditions": "여권법 제9조",
+      "source_url": "https://passport.go.kr/home/kor/contents.do?menuPos=3",
+      "verified_at": "2026-12-23",
+      "host": "외교부 여권안내"
+    },
+    {
+      "id": "passport-where",
+      "title": "접수처 — 전국 시·군·구청(주소지 무관), 평일 09:00~18:00",
+      "category": "절차",
+      "region": "전국",
+      "summary": "전국 시·군·구청 여권 창구에서 주소지와 관계없이 신청할 수 있습니다. 운영시간은 평일 09:00~18:00이고 점심시간(12:00~13:00)은 휴무입니다.",
+      "deadline_or_schedule": "평일 09:00~18:00",
+      "benefit_or_price": "주소지 무관",
+      "conditions": "토·일·공휴일 휴무",
+      "source_url": "https://www.busan.go.kr/minwon/tmpassport0104",
+      "verified_at": "2026-12-23",
+      "host": "부산민원120"
+    },
+    {
+      "id": "passport-docs",
+      "title": "구비서류 — 신분증, 여권용 사진 1매, 기존 여권",
+      "category": "절차",
+      "region": "전국",
+      "summary": "만 18세 이상은 신분증, 6개월 이내 여권용 사진 1매, 유효기간이 남은 기존 여권(최초 발급·분실 시 생략)을 준비합니다. 로마자성명을 바꿀 때는 변경 신청서를 냅니다.",
+      "deadline_or_schedule": "방문 신청 시",
+      "benefit_or_price": "사진 1매",
+      "conditions": "신분증 지참",
+      "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+      "verified_at": "2026-12-23",
+      "host": "정부24"
+    },
+    {
+      "id": "passport-online",
+      "title": "최초 발급은 방문만 · 전자여권 소지자는 정부24 온라인 재발급",
+      "category": "절차",
+      "region": "전국",
+      "summary": "최초 발급은 시군구청 등 방문만 가능합니다. 기존에 전자여권을 발급받은 적이 있으면 정부24(국내 수령)에서 온라인으로 재발급을 신청할 수 있고, 온라인 신청은 반드시 방문 수령해야 합니다.",
+      "deadline_or_schedule": "재발급 시",
+      "benefit_or_price": "온라인 신청 가능",
+      "conditions": "기존 전자여권 소지자",
+      "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+      "verified_at": "2026-12-23",
+      "host": "정부24"
+    },
+    {
+      "id": "passport-minor",
+      "title": "만 18세 미만 — 법정대리인 동의서 등 추가 서류",
+      "category": "절차",
+      "region": "전국",
+      "summary": "미성년자는 신분증, 사진 1매, 법정대리인 동의서, 가족관계증명서(행정정보 공동이용으로 확인되면 생략) 등이 추가됩니다. 2촌 이내 친족이 대리 신청할 때는 위임장과 위임인 신분증이 필요합니다.",
+      "deadline_or_schedule": "미성년자 신청 시",
+      "benefit_or_price": "법정대리인 동의",
+      "conditions": "만 18세 미만",
+      "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+      "verified_at": "2026-12-23",
+      "host": "정부24"
+    },
+    {
+      "id": "passport-photo-size",
+      "title": "여권 사진 — 가로 3.5×세로 4.5cm, 머리 길이 3.2~3.6cm",
+      "category": "사진 규격",
+      "region": "전국",
+      "summary": "신청일 전 6개월 이내에 모자 없이 촬영한 천연색 상반신 정면 사진이어야 합니다. 머리 길이(정수리~턱)가 3.2~3.6cm, 배경은 균일한 흰색이고 테두리가 없어야 합니다.",
+      "deadline_or_schedule": "신청 시",
+      "benefit_or_price": "3.5×4.5cm",
+      "conditions": "6개월 이내 촬영",
+      "source_url": "https://www.passport.go.kr/home/kor/contents.do?menuPos=32",
+      "verified_at": "2026-12-23",
+      "host": "외교부 여권안내 사진 규격"
+    },
+    {
+      "id": "passport-photo-ban",
+      "title": "사진 금지사항 — AI 보정·합성, 유색 렌즈, 안경 반사",
+      "category": "사진 규격",
+      "region": "전국",
+      "summary": "사진 편집 프로그램·필터·AI를 활용한 편집·가공·합성은 허용되지 않습니다. 유색 미용렌즈·선글라스, 안경 빛 반사, 치아가 보이는 표정, 얼굴 윤곽을 가리는 머리카락은 반려 사유입니다.",
+      "deadline_or_schedule": "신청 시",
+      "benefit_or_price": "보정 사진 불가",
+      "conditions": "ICAO 기준",
+      "source_url": "https://www.passport.go.kr/home/kor/contents.do?menuPos=32",
+      "verified_at": "2026-12-23",
+      "host": "외교부 여권안내 사진 규격"
+    },
+    {
+      "id": "passport-receive",
+      "title": "수령 방법 — 방문 수령(신분증) 또는 유료 우편(등기 5,500원)",
+      "category": "절차",
+      "region": "전국",
+      "summary": "본인이 신분증을 가지고 방문해 받거나, 우편수령을 신청할 수 있습니다. 우편은 근무일 기준 3~5일이 더 걸리고 등기비용 5,500원이 별도이며 카드 결제만 됩니다.",
+      "deadline_or_schedule": "교부 시",
+      "benefit_or_price": "방문 무료·우편 5,500원",
+      "conditions": "우편은 카드 결제",
+      "source_url": "https://www.gwangsan.go.kr/contentsView.do?pageId=www81",
+      "verified_at": "2026-12-23",
+      "host": "광산구청 여권안내"
+    },
+    {
+      "id": "passport-unclaimed",
+      "title": "발급 후 6개월 내 미수령 시 효력 상실",
+      "category": "절차",
+      "region": "전국",
+      "summary": "여권 발급일로부터 6개월이 지날 때까지 찾아가지 않으면 효력이 상실되어 직권 폐기됩니다.",
+      "deadline_or_schedule": "발급일부터 6개월",
+      "benefit_or_price": "미수령 시 폐기",
+      "conditions": "발급 후 즉시 소지인 서명",
+      "source_url": "https://www.busan.go.kr/minwon/tmpassport0104",
+      "verified_at": "2026-12-23",
+      "host": "부산민원120"
+    }
+  ],
+  "item_count": 25
+}

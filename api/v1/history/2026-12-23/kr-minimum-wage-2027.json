@@ -1,0 +1,312 @@
+{
+  "dataset": "kr-minimum-wage-2027",
+  "title": "2027년 최저임금·주휴수당·수습 감액 기준",
+  "description": "고용노동부 고시 제2026-60호(2026-08-05) 기준으로 2027년 최저임금 시간급 10,700원과 월 환산액 2,236,300원, 주휴수당·수습 감액(시급 9,630원)·최저임금 산입 임금 범위를 정리했습니다.",
+  "updated_at": "2026-12-23T23:59:00+09:00",
+  "source_policy": "모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.",
+  "schema_version": "1.0",
+  "item_count": 19,
+  "items": [
+    {
+      "id": "mw-2027-hourly",
+      "title": "2027년 적용 최저임금 시간급 10,700원",
+      "category": "최저임금",
+      "region": "전국",
+      "summary": "고용노동부고시 제2026-60호(2026-08-05)로 확정된 2027년 최저임금 시간급입니다. 2027년 1월 1일부터 12월 31일까지 적용됩니다.",
+      "deadline_or_schedule": "2027-01-01~2027-12-31",
+      "benefit_or_price": "시간급 10,700원",
+      "conditions": "최저임금법 제10조제1항 고시",
+      "source_url": "https://www.minimumwage.go.kr/file/downloadSeq.do?bultnId=4774&fileSeq=3",
+      "verified_at": "2026-12-23",
+      "host": "고용노동부 고시 제2026-60호"
+    },
+    {
+      "id": "mw-2027-increase",
+      "title": "2026년 10,320원 대비 380원(3.7%) 인상",
+      "category": "최저임금",
+      "region": "전국",
+      "summary": "2026년 최저임금 10,320원(고용노동부고시 제2025-47호)에서 380원, 3.7% 올랐습니다. 최저임금위원회 의결(2026-07-14) 뒤 고시(2026-08-05)로 확정됐습니다.",
+      "deadline_or_schedule": "2027-01-01 적용",
+      "benefit_or_price": "+380원(+3.7%)",
+      "conditions": "2026년 10,320원 → 2027년 10,700원",
+      "source_url": "http://minimumwage.go.kr/minWage/policy/decisionMain.do",
+      "verified_at": "2026-12-23",
+      "host": "최저임금위원회 결정현황"
+    },
+    {
+      "id": "mw-2027-daily",
+      "title": "일급 85,600원 — 1일 8시간 기준 (주휴수당 제외)",
+      "category": "최저임금",
+      "region": "전국",
+      "summary": "시간급 10,700원 × 8시간 = 85,600원입니다. 주휴수당은 이 금액에 별도로 붙습니다.",
+      "deadline_or_schedule": "2027-01-01~2027-12-31",
+      "benefit_or_price": "일급 85,600원",
+      "conditions": "1일 8시간 소정근로 기준",
+      "source_url": "http://minimumwage.go.kr/minWage/policy/decisionMain.do",
+      "verified_at": "2026-12-23",
+      "host": "최저임금위원회 결정현황"
+    },
+    {
+      "id": "mw-2027-monthly",
+      "title": "월 환산액 2,236,300원 — 월 209시간 기준 (주휴 8시간 포함)",
+      "category": "최저임금",
+      "region": "전국",
+      "summary": "고시가 밝힌 월 환산액입니다. 주 소정근로 40시간을 근무할 경우 월 환산 기준시간 수 209시간(주당 유급주휴 8시간 포함) × 10,700원입니다.",
+      "deadline_or_schedule": "2027-01-01~2027-12-31",
+      "benefit_or_price": "월 환산액 2,236,300원",
+      "conditions": "주 소정근로 40시간·월 209시간 기준",
+      "source_url": "https://www.minimumwage.go.kr/file/downloadSeq.do?bultnId=4774&fileSeq=3",
+      "verified_at": "2026-12-23",
+      "host": "고용노동부 고시 제2026-60호"
+    },
+    {
+      "id": "mw-2027-weekly",
+      "title": "주급 513,600원 — 주 40시간 + 유급주휴 8시간",
+      "category": "최저임금",
+      "region": "전국",
+      "summary": "주 48시간(소정근로 40시간 + 유급주휴 8시간) 기준입니다. 시급제는 40시간분 428,000원에 주휴수당 85,600원을 더해 받아야 합니다.",
+      "deadline_or_schedule": "주 40시간 근무 기준",
+      "benefit_or_price": "주급 513,600원",
+      "conditions": "시급제는 주휴수당 별도 지급",
+      "source_url": "https://www.taxnet.co.kr/contents/taxnetpost/post-detail?id=4905",
+      "verified_at": "2026-12-23",
+      "host": "택스넷 정리"
+    },
+    {
+      "id": "mw-2027-annual",
+      "title": "연 환산 26,835,600원 — 참고치 (월 환산액 × 12)",
+      "category": "최저임금",
+      "region": "전국",
+      "summary": "월 환산액 2,236,300원을 12개월로 단순 환산한 참고값입니다. 고시 금액은 시간급과 월 환산액 두 가지이며, 연봉은 상여·수당 구조에 따라 달라집니다.",
+      "deadline_or_schedule": "2027년 1년 기준",
+      "benefit_or_price": "연 26,835,600원(참고)",
+      "conditions": "상여·수당 구조에 따라 달라짐",
+      "source_url": "https://www.taxnet.co.kr/contents/taxnetpost/post-detail?id=4905",
+      "verified_at": "2026-12-23",
+      "host": "택스넷 정리"
+    },
+    {
+      "id": "mw-2027-209hours",
+      "title": "월 기준시간 209시간은 이렇게 나온다",
+      "category": "최저임금",
+      "region": "전국",
+      "summary": "1주 소정근로 40시간 + 유급주휴 8시간 = 48시간에 1년 평균 주 수(365÷7≈52.14)를 곱해 12로 나누면 약 208.57시간 → 209시간입니다. 단시간·교대 근무는 실제 소정근로시간에 맞춰 따로 계산합니다.",
+      "deadline_or_schedule": "월 환산 기준",
+      "benefit_or_price": "209시간",
+      "conditions": "최저임금법 시행령 제5조",
+      "source_url": "https://www.taxnet.co.kr/contents/taxnetpost/post-detail?id=4905",
+      "verified_at": "2026-12-23",
+      "host": "택스넷 정리"
+    },
+    {
+      "id": "mw-2027-scope",
+      "title": "업종 구분 없이 모든 사업장 동일 적용 — 도급제 별도 적용 없음",
+      "category": "최저임금",
+      "region": "전국",
+      "summary": "고시는 사업의 종류별 구분 없이 모든 사업장에 같은 금액을 적용하고, 도급제 근로자에 대한 별도 적용을 두지 않았습니다.",
+      "deadline_or_schedule": "2027-01-01~2027-12-31",
+      "benefit_or_price": "전 사업장 단일 최저임금",
+      "conditions": "최저임금법 제10조제1항 고시",
+      "source_url": "https://www.minimumwage.go.kr/file/downloadSeq.do?bultnId=4774&fileSeq=3",
+      "verified_at": "2026-12-23",
+      "host": "고용노동부 고시 제2026-60호"
+    },
+    {
+      "id": "mw-2027-target",
+      "title": "적용 대상 — 근로자 1명 이상 모든 사업장, 제외 대상",
+      "category": "최저임금",
+      "region": "전국",
+      "summary": "근로자 1명 이상을 사용하는 모든 사업 또는 사업장에 적용됩니다. 동거하는 친족만 사용하는 사업, 가사사용인, 선원법 적용 선원은 제외됩니다. 정규직·비정규직·아르바이트·청소년·외국인 근로자 모두 해당됩니다.",
+      "deadline_or_schedule": "2027-01-01~2027-12-31",
+      "benefit_or_price": "최저임금 적용",
+      "conditions": "최저임금법 제3조",
+      "source_url": "https://www.minimumwage.go.kr/file/downloadSeq.do?bultnId=4778&fileSeq=3",
+      "verified_at": "2026-12-23",
+      "host": "최저임금위원회 안내"
+    },
+    {
+      "id": "mw-2027-probation",
+      "title": "수습 근로자 최대 10% 감액 — 시간급 9,630원",
+      "category": "수습 감액",
+      "region": "전국",
+      "summary": "수습을 시작한 날부터 3개월 이내인 근로자에게는 최저임금의 10%를 빼고 9,630원까지 지급할 수 있습니다. 감액 대상은 수습 여부·계약기간과 관계없이 단순노무직은 빠집니다.",
+      "deadline_or_schedule": "수습 시작일부터 3개월 이내",
+      "benefit_or_price": "시간급 9,630원",
+      "conditions": "최저임금법 제5조제2항·시행령 제3조",
+      "source_url": "https://www.minimumwage.go.kr/file/downloadSeq.do?bultnId=4778&fileSeq=3",
+      "verified_at": "2026-12-23",
+      "host": "최저임금위원회 안내"
+    },
+    {
+      "id": "mw-2027-probation-conditions",
+      "title": "수습 감액 요건 3가지 — 1년 이상 계약·3개월 이내·단순노무 아님",
+      "category": "수습 감액",
+      "region": "전국",
+      "summary": "① 1년 이상의 기간을 정해 근로계약을 체결했을 것 ② 수습 시작부터 3개월 이내일 것 ③ 단순노무업무 종사자가 아닐 것. 1년 미만 계약이면 수습이어도 감액할 수 없습니다.",
+      "deadline_or_schedule": "수습 시작일부터 3개월 이내",
+      "benefit_or_price": "감액 요건 충족 시에만 가능",
+      "conditions": "고용노동부 빠른인터넷상담 사례",
+      "source_url": "https://www.taxnet.co.kr/contents/taxnetpost/post-detail?id=4905",
+      "verified_at": "2026-12-23",
+      "host": "택스넷 정리"
+    },
+    {
+      "id": "mw-2027-probation-monthly",
+      "title": "수습 감액 월 환산 참고치 2,012,670원 — 9,630원 × 209시간",
+      "category": "수습 감액",
+      "region": "전국",
+      "summary": "감액된 시간급 9,630원을 월 209시간으로 단순 환산한 참고값입니다. 실제 월급 하한은 해당 근로자의 소정근로시간에 따라 달라집니다.",
+      "deadline_or_schedule": "수습 3개월 이내",
+      "benefit_or_price": "월 2,012,670원(참고)",
+      "conditions": "시간급 감액 기준 적용",
+      "source_url": "https://www.taxnet.co.kr/contents/taxnetpost/post-detail?id=4905",
+      "verified_at": "2026-12-23",
+      "host": "택스넷 정리"
+    },
+    {
+      "id": "mw-2027-simple-labor",
+      "title": "단순노무 종사자(대분류 9)는 수습이어도 100% 지급",
+      "category": "수습 감액",
+      "region": "전국",
+      "summary": "고용노동부장관이 고시한 단순노무업무 직종(한국표준직업분류 대분류 9)은 수습 여부·계약기간과 관계없이 최저임금 100%인 10,700원을 지급해야 합니다.",
+      "deadline_or_schedule": "2027-01-01~2027-12-31",
+      "benefit_or_price": "감액 불가",
+      "conditions": "한국표준직업분류 대분류 9",
+      "source_url": "https://www.minimumwage.go.kr/file/downloadSeq.do?bultnId=4778&fileSeq=3",
+      "verified_at": "2026-12-23",
+      "host": "최저임금위원회 안내"
+    },
+    {
+      "id": "mw-2027-juhyu",
+      "title": "주휴수당 — 주 15시간 이상 + 소정근로일 개근 시 1일분 지급",
+      "category": "주휴수당",
+      "region": "전국",
+      "summary": "4주 평균 1주 소정근로시간이 15시간 이상이고 소정근로일을 개근하면 유급주휴일이 생깁니다. 상시근로자 수와 무관하게 5인 미만 사업장에도 적용됩니다. 주 40시간 근무자는 주휴수당 85,600원(8시간×10,700원)입니다.",
+      "deadline_or_schedule": "매주",
+      "benefit_or_price": "주 40시간 기준 85,600원",
+      "conditions": "근로기준법 제55조·제18조 제3항, 시행령 제30조",
+      "source_url": "https://www.minimumwage.go.kr/file/downloadSeq.do?bultnId=4778&fileSeq=3",
+      "verified_at": "2026-12-23",
+      "host": "최저임금위원회 안내"
+    },
+    {
+      "id": "mw-2027-juhyu-parttime",
+      "title": "단시간 주휴수당 계산 — (주 소정근로시간 ÷ 40) × 8시간 × 시급",
+      "category": "주휴수당",
+      "region": "전국",
+      "summary": "주 40시간에 못 미치는 단시간 근로자는 비례해 계산하고, 주휴 시간은 8시간을 넘지 않습니다.",
+      "deadline_or_schedule": "매주",
+      "benefit_or_price": "시간 비례 계산",
+      "conditions": "주 15시간 이상·개근",
+      "source_url": "https://www.taxnet.co.kr/contents/taxnetpost/post-detail?id=4905",
+      "verified_at": "2026-12-23",
+      "host": "택스넷 정리"
+    },
+    {
+      "id": "mw-2027-juhyu-example",
+      "title": "주 20시간 알바 — 주휴 4시간 42,800원, 주 합계 256,800원",
+      "category": "주휴수당",
+      "region": "전국",
+      "summary": "주 20시간(하루 4시간씩 5일)이면 주휴 20÷40×8 = 4시간, 주휴수당은 42,800원입니다. 소정근로 20시간분 214,000원을 더하면 주 256,800원입니다.",
+      "deadline_or_schedule": "매주",
+      "benefit_or_price": "주휴 42,800원",
+      "conditions": "주 20시간 개근 기준 예시",
+      "source_url": "https://www.taxnet.co.kr/contents/taxnetpost/post-detail?id=4905",
+      "verified_at": "2026-12-23",
+      "host": "택스넷 정리"
+    },
+    {
+      "id": "mw-2027-included-wages",
+      "title": "최저임금 산입 임금 범위",
+      "category": "최저임금",
+      "region": "전국",
+      "summary": "매월 1회 이상 정기적으로 지급하는 임금(상여금·식비·교통비 등 포함)은 최저임금에 산입합니다. 반면 연장·야간·휴일근로 가산수당, 연차 미사용수당, 현물, 법정 주휴일 외 유급휴일 임금은 산입하지 않습니다.",
+      "deadline_or_schedule": "2027-01-01~2027-12-31",
+      "benefit_or_price": "산입 임금 기준",
+      "conditions": "최저임금법 제6조제4항",
+      "source_url": "https://www.minimumwage.go.kr/file/downloadSeq.do?bultnId=4778&fileSeq=3",
+      "verified_at": "2026-12-23",
+      "host": "최저임금위원회 안내"
+    },
+    {
+      "id": "mw-2027-monthly-check",
+      "title": "월급도 시간급으로 환산해 10,700원 이상인지 확인",
+      "category": "최저임금",
+      "region": "전국",
+      "summary": "월급·일급·주급으로 계약했더라도 최저임금법 시행령 제5조에 따라 해당 기간의 적용기준 시간으로 나눠 시간급으로 환산한 뒤 최저임금과 비교합니다.",
+      "deadline_or_schedule": "월 1회 급여 지급 시",
+      "benefit_or_price": "시간급 환산 비교",
+      "conditions": "최저임금법 시행령 제5조",
+      "source_url": "https://www.minimumwage.go.kr/file/downloadSeq.do?bultnId=4778&fileSeq=3",
+      "verified_at": "2026-12-23",
+      "host": "최저임금위원회 안내"
+    },
+    {
+      "id": "mw-2027-objection",
+      "title": "2026년 7월 이의제기 — 고용노동부 불수용, 고시대로 확정",
+      "category": "최저임금",
+      "region": "전국",
+      "summary": "민주노총과 소상공인연합회가 이의를 제기했으나 고용노동부는 이를 수용하지 않아 의결 금액(10,700원)이 그대로 고시됐습니다.",
+      "deadline_or_schedule": "2026-08-05 고시",
+      "benefit_or_price": "이의제기 불수용",
+      "conditions": "이의제기 기간 2026-07-27까지",
+      "source_url": "https://www.taxnet.co.kr/contents/taxnetpost/post-detail?id=4905",
+      "verified_at": "2026-12-23",
+      "host": "택스넷 정리"
+    }
+  ],
+  "short_title": "2027 최저임금 10,700원",
+  "keywords": [
+    "2027 최저임금",
+    "최저임금 10700원",
+    "월 환산액 2236300",
+    "주휴수당",
+    "수습 감액",
+    "209시간",
+    "알바 시급"
+  ],
+  "sources": [
+    {
+      "name": "고용노동부 고시 제2026-60호 — 2027년 적용 최저임금 고시 (2026-08-05)",
+      "url": "https://www.minimumwage.go.kr/file/downloadSeq.do?bultnId=4774&fileSeq=3"
+    },
+    {
+      "name": "최저임금위원회 — 연도별 최저임금 결정현황",
+      "url": "http://minimumwage.go.kr/minWage/policy/decisionMain.do"
+    },
+    {
+      "name": "고용노동부 — 2027년 최저임금 카드뉴스 (2026-08-07)",
+      "url": "https://moel.go.kr/news/cardinfo/view.do?bbs_seq=20260800283"
+    },
+    {
+      "name": "최저임금위원회 — 2027년 최저임금 안내 자료",
+      "url": "https://www.minimumwage.go.kr/file/downloadSeq.do?bultnId=4778&fileSeq=3"
+    },
+    {
+      "name": "택스넷 — 2027년 최저임금 시간급 10,700원, 월 환산액 223만 6,300원 (2026-08-11)",
+      "url": "https://www.taxnet.co.kr/contents/taxnetpost/post-detail?id=4905"
+    },
+    {
+      "name": "국가법령정보센터 — 최저임금법·시행령·근로기준법 제55조",
+      "url": "https://www.law.go.kr"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "2027년 최저임금으로 월급을 받으면 최소 얼마인가요?",
+      "a": "주 40시간(하루 8시간, 주 5일) 일하는 월급제 근로자는 월 환산액 2,236,300원 이상이어야 합니다. 이 금액에는 주휴수당 8시간분 85,600원이 포함돼 있습니다. 주휴수당을 따로 받는 시급제는 소정근로 40시간분 428,000원에 주휴수당 85,600원을 더해 주 513,600원이 됩니다."
+    },
+    {
+      "q": "수습 기간에는 최저임금을 덜 줘도 되나요?",
+      "a": "1년 이상 근로계약을 맺고 수습을 시작한 날부터 3개월 이내인 근로자에 한해 10%를 감액해 시간급 9,630원까지 줄 수 있습니다. 계약 기간이 1년 미만이거나 단순노무 종사자(한국표준직업분류 대분류 9)는 수습이라도 100%를 지급해야 합니다."
+    },
+    {
+      "q": "주 15시간 미만 아르바이트도 주휴수당을 받나요?",
+      "a": "아니요. 4주 평균 1주 소정근로시간이 15시간 이상이고 소정근로일을 개근해야 주휴수당이 발생합니다. 5인 미만 사업장도 주휴수당은 적용됩니다. 지각·조퇴·연차 사용은 결근으로 보지 않습니다."
+    },
+    {
+      "q": "최저임금 위반인지 어떻게 확인하나요?",
+      "a": "월급도 최저임금법 시행령 제5조에 따라 시간급으로 환산해 10,700원과 비교합니다. 매월 정기 지급 임금(상여금·식비·교통비 포함)에서 연장·야간·휴일 가산수당, 연차 미사용수당 등 산입 제외 임금을 뺀 뒤 실제 적용기준 시간 수로 나눕니다."
+    }
+  ]
+}

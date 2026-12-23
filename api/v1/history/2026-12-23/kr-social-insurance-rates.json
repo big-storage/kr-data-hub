@@ -1,0 +1,359 @@
+{
+  "dataset": "kr-social-insurance-rates",
+  "title": "2026~2027년 4대보험료율·기준소득월액",
+  "description": "2026년과 2027년 국민연금·건강보험·장기요양·고용보험·산재보험료율, 국민연금 기준소득월액 상·하한(2026.7~2027.6), 2027년 확정·미확정 사항과 월급 300만 원 계산 예시를 정리했습니다.",
+  "updated_at": "2026-12-23T23:59:00+09:00",
+  "source_policy": "모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.",
+  "schema_version": "1.0",
+  "item_count": 22,
+  "items": [
+    {
+      "id": "si-2026-nps",
+      "title": "2026년 국민연금 보험료율 9.5% — 근로자 4.75%·사업주 4.75%",
+      "category": "국민연금",
+      "region": "전국",
+      "summary": "2026년 국민연금 보험료율은 기준소득월액의 9.5%이고, 사업장가입자는 근로자와 사업주가 4.75%씩 절반을 부담합니다.",
+      "deadline_or_schedule": "2026-01-01~2026-12-31",
+      "benefit_or_price": "9.5% (근로자 4.75%)",
+      "conditions": "기준소득월액의 9.5%",
+      "source_url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0097M0.do",
+      "verified_at": "2026-12-23",
+      "host": "국민연금공단"
+    },
+    {
+      "id": "si-2027-nps",
+      "title": "2027년 1월부터 국민연금 10% — 근로자 5%·사업주 5%",
+      "category": "국민연금",
+      "region": "전국",
+      "summary": "2027년 1월 1일부터 국민연금 보험료율이 9.5%에서 10%로 0.5%포인트 올라 근로자·사업주가 각 5%를 부담합니다.",
+      "deadline_or_schedule": "2027-01-01~2027-12-31",
+      "benefit_or_price": "10% (근로자 5%)",
+      "conditions": "국민연금법 부칙(법률 제20903호)",
+      "source_url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0097M0.do",
+      "verified_at": "2026-12-23",
+      "host": "국민연금공단·국민연금법"
+    },
+    {
+      "id": "si-nps-roadmap",
+      "title": "국민연금 단계적 인상 — 매년 0.5%p, 2033년 13%",
+      "category": "국민연금",
+      "region": "전국",
+      "summary": "2025년 연금개혁으로 2025년 9%에서 2026년 9.5%를 시작으로 매년 0.5%포인트씩 8년간 올려 2033년 13%에 도달합니다.",
+      "deadline_or_schedule": "2026~2033년",
+      "benefit_or_price": "2033년 13%",
+      "conditions": "2025년 국민연금법 개정",
+      "source_url": "https://www.mohw.go.kr/menu.es?mid=a10714010100",
+      "verified_at": "2026-12-23",
+      "host": "보건복지부"
+    },
+    {
+      "id": "si-nps-limits",
+      "title": "국민연금 기준소득월액 상한 659만 원·하한 41만 원 (2026.7~2027.6)",
+      "category": "국민연금",
+      "region": "전국",
+      "summary": "신고 소득월액이 41만 원보다 적으면 41만 원을, 659만 원보다 많으면 659만 원을 기준소득월액으로 해 보험료를 냅니다. 상·하한은 매년 7월 바뀝니다.",
+      "deadline_or_schedule": "2026-07-01~2027-06-30",
+      "benefit_or_price": "하한 410,000원·상한 6,590,000원",
+      "conditions": "국민연금 사업장·지역가입자",
+      "source_url": "https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do",
+      "verified_at": "2026-12-23",
+      "host": "4대사회보험 정보연계센터"
+    },
+    {
+      "id": "si-nps-example",
+      "title": "월 소득 300만 원 직장인 — 국민연금 2026년 142,500원 → 2027년 150,000원",
+      "category": "국민연금",
+      "region": "전국",
+      "summary": "기준소득월액 300만 원이면 2026년 근로자 부담 142,500원(4.75%)에서 2027년 150,000원(5%)으로 7,500원 늘어납니다. 지역가입자는 285,000원에서 300,000원으로 15,000원 늘어납니다.",
+      "deadline_or_schedule": "2027-01-01부터",
+      "benefit_or_price": "+7,500원/월(직장인)",
+      "conditions": "기준소득월액 그대로 가정",
+      "source_url": "https://www.mohw.go.kr/menu.es?mid=a10714010100",
+      "verified_at": "2026-12-23",
+      "host": "보건복지부·국민연금공단"
+    },
+    {
+      "id": "si-2026-health",
+      "title": "2026년 건강보험료율 7.19% — 근로자·사업주 각 3.595%",
+      "category": "건강보험",
+      "region": "전국",
+      "summary": "2026년 건강보험료율은 보수월액의 7.19%이고 근로자와 사업주가 3.595%씩 절반을 부담합니다. 근로자 부담분 장기요양보험료는 이 건강보험료에 비율을 곱해 냅니다.",
+      "deadline_or_schedule": "2026-01-01~2026-12-31",
+      "benefit_or_price": "7.19% (근로자 3.595%)",
+      "conditions": "보수월액 기준",
+      "source_url": "https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do",
+      "verified_at": "2026-12-23",
+      "host": "4대사회보험 정보연계센터"
+    },
+    {
+      "id": "si-2027-health",
+      "title": "2027년 건강보험료율 7.19% 동결 — 건정심 의결(2026-09-08)",
+      "category": "건강보험",
+      "region": "전국",
+      "summary": "2026년 제15차 건강보험정책심의위원회가 2027년도 건강보험료율을 올해와 같은 7.19%로 동결했습니다. 지역가입자 재산보험료부과점수당 금액도 211.5원으로 유지됩니다.",
+      "deadline_or_schedule": "2027-01-01~2027-12-31",
+      "benefit_or_price": "7.19% 동결",
+      "conditions": "건정심 의결(2026-09-08)",
+      "source_url": "https://mohw.go.kr/gallery.es?act=view&bid=0003&list_no=380402&mid=a10605040000",
+      "verified_at": "2026-12-23",
+      "host": "보건복지부"
+    },
+    {
+      "id": "si-health-limits",
+      "title": "건강보험료 상한 월 9,183,480원·하한 20,160원 (2026년, 노사 합계)",
+      "category": "건강보험",
+      "region": "전국",
+      "summary": "직장가입자 보수월액보험료에는 상한과 하한이 있습니다. 2026년에는 근로자·사업주 합계로 월 9,183,480원이 상한, 20,160원이 하한이고 근로자는 절반을 냅니다.",
+      "deadline_or_schedule": "2026년",
+      "benefit_or_price": "상한 9,183,480원·하한 20,160원",
+      "conditions": "보수월액보험료(노사 합계)",
+      "source_url": "https://fincalc.kr/insurance-rates/",
+      "verified_at": "2026-12-23",
+      "host": "fincalc 정리"
+    },
+    {
+      "id": "si-ltc-2026",
+      "title": "2026년 장기요양보험료율 0.9448% — 건강보험료의 13.14%",
+      "category": "장기요양",
+      "region": "전국",
+      "summary": "장기요양보험료는 건강보험료에 비율을 곱해 계산합니다. 2026년은 소득 대비 0.9448%, 건강보험료 대비 13.14%입니다.",
+      "deadline_or_schedule": "2026-01-01~2026-12-31",
+      "benefit_or_price": "건강보험료의 13.14%",
+      "conditions": "노인장기요양보험법",
+      "source_url": "https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do",
+      "verified_at": "2026-12-23",
+      "host": "4대사회보험 정보연계센터"
+    },
+    {
+      "id": "si-ltc-2026-1114",
+      "title": "2026년 11월분부터 장기요양보험료 = 건강보험료 × 0.1314",
+      "category": "장기요양",
+      "region": "전국",
+      "summary": "법률 제21690호에 따라 2026년 11월분부터는 비율을 소수점 다섯째 자리에서 반올림한 0.1314를 곱합니다.",
+      "deadline_or_schedule": "2026년 11월분부터",
+      "benefit_or_price": "건강보험료 × 0.1314",
+      "conditions": "법률 제21690호 부칙",
+      "source_url": "https://fincalc.kr/insurance-rates/",
+      "verified_at": "2026-12-23",
+      "host": "fincalc 정리"
+    },
+    {
+      "id": "si-ltc-2027",
+      "title": "2027년 장기요양보험료율 0.9994% — 건강보험료의 13.90%",
+      "category": "장기요양",
+      "region": "전국",
+      "summary": "장기요양위원회가 2027년 소득 대비 장기요양보험료율을 0.9994%(건강보험료 대비 13.90%)로 의결했습니다. 대통령령 개정 절차가 남아 있습니다.",
+      "deadline_or_schedule": "2027-01-01 예정",
+      "benefit_or_price": "건강보험료의 13.90%",
+      "conditions": "장기요양위원회 의결(2026-10-30)",
+      "source_url": "https://www.mohw.go.kr/gallery.es?act=view&bid=0003&list_no=380579&mid=a10607030000",
+      "verified_at": "2026-12-23",
+      "host": "보건복지부"
+    },
+    {
+      "id": "si-ltc-2027-example",
+      "title": "건강보험료 월 10만 원 → 장기요양보험료 13,900원 (2027년)",
+      "category": "장기요양",
+      "region": "전국",
+      "summary": "2027년 장기요양보험료율 13.90%를 적용하면 건강보험료가 월 10만 원일 때 장기요양보험료는 13,900원입니다.",
+      "deadline_or_schedule": "2027년",
+      "benefit_or_price": "13,900원",
+      "conditions": "건강보험료 100,000원 기준",
+      "source_url": "https://www.mohw.go.kr/gallery.es?act=view&bid=0003&list_no=380579&mid=a10607030000",
+      "verified_at": "2026-12-23",
+      "host": "보건복지부"
+    },
+    {
+      "id": "si-ltc-2027-avg",
+      "title": "세대당 월평균 장기요양보험료 19,029원 → 20,129원 (+1,100원)",
+      "category": "장기요양",
+      "region": "전국",
+      "summary": "보건복지부 전망으로 가입자 세대당 월평균 장기요양보험료가 2026년 19,029원에서 2027년 20,129원으로 1,100원 늘어납니다.",
+      "deadline_or_schedule": "2027년",
+      "benefit_or_price": "+1,100원/월(세대 평균)",
+      "conditions": "가입자 세대 기준",
+      "source_url": "https://www.mohw.go.kr/gallery.es?act=view&bid=0003&list_no=380579&mid=a10607030000",
+      "verified_at": "2026-12-23",
+      "host": "보건복지부"
+    },
+    {
+      "id": "si-2026-employment",
+      "title": "2026년 고용보험 실업급여 1.8% — 근로자 0.9%·사업주 0.9%",
+      "category": "고용보험",
+      "region": "전국",
+      "summary": "실업급여 보험료는 1.8%이고 근로자와 사업주가 0.9%씩 부담합니다. 사업주는 여기에 고용안정·직업능력개발 부담금을 더합니다.",
+      "deadline_or_schedule": "2026-01-01~2026-12-31",
+      "benefit_or_price": "1.8% (근로자 0.9%)",
+      "conditions": "보험료징수법 시행령 제12조",
+      "source_url": "https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do",
+      "verified_at": "2026-12-23",
+      "host": "4대사회보험 정보연계센터"
+    },
+    {
+      "id": "si-employment-employer",
+      "title": "사업주 고용안정·직업능력개발 부담금 0.25~0.85% (규모별)",
+      "category": "고용보험",
+      "region": "전국",
+      "summary": "150인 미만 0.25%, 150인 이상 우선지원대상기업 0.45%, 150~1,000인 미만 0.65%, 1,000인 이상·국가·지자체 0.85%입니다. 우선지원대상기업은 업종별 500·300·200·100인 이하 기준입니다.",
+      "deadline_or_schedule": "2026년",
+      "benefit_or_price": "0.25~0.85%",
+      "conditions": "사업주만 부담",
+      "source_url": "https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do",
+      "verified_at": "2026-12-23",
+      "host": "4대사회보험 정보연계센터"
+    },
+    {
+      "id": "si-2027-employment-proposal",
+      "title": "2027년 고용보험 실업급여 2.0% 인상안 — 입법예고 단계(미확정)",
+      "category": "고용보험",
+      "region": "전국",
+      "summary": "실업급여 요율을 1.8%에서 2.0%(근로자 0.9%→1.0%)로 올리는 시행령 개정안이 2026-09-22 입법예고됐습니다. 2026년 12월 기준 공포 전이라 1.8%가 적용 중입니다.",
+      "deadline_or_schedule": "2027년(예정)",
+      "benefit_or_price": "1.8% → 2.0% (입법예고)",
+      "conditions": "시행령 개정·공포 전",
+      "source_url": "https://durucalc.com/tools/social-insurance/",
+      "verified_at": "2026-12-23",
+      "host": "두루계산 정리"
+    },
+    {
+      "id": "si-2026-workers",
+      "title": "산재보험은 사업주 전액 부담 — 업종별 요율",
+      "category": "산재보험",
+      "region": "전국",
+      "summary": "산재보험료는 근로자 부담이 없고 사업주가 전액 냅니다. 요율은 업종별로 크게 달라 2026년 고시(제2025-91호)는 2026년 12월 31일까지 효력을 가집니다.",
+      "deadline_or_schedule": "2026년",
+      "benefit_or_price": "사업주 전액 부담",
+      "conditions": "업종별 요율",
+      "source_url": "https://fincalc.kr/insurance-rates/",
+      "verified_at": "2026-12-23",
+      "host": "fincalc 정리"
+    },
+    {
+      "id": "si-2026-example-300",
+      "title": "월 보수 300만 원 근로자 부담 2026년 291,520원",
+      "category": "계산 예시",
+      "region": "전국",
+      "summary": "국민연금 142,500원 + 건강보험 107,850원 + 장기요양 14,170원 + 고용보험 27,000원 = 월 291,520원입니다. 비과세 수당이 없다고 가정한 값입니다.",
+      "deadline_or_schedule": "2026년 기준",
+      "benefit_or_price": "근로자 월 291,520원",
+      "conditions": "월 과세급여 300만 원",
+      "source_url": "https://fincalc.kr/insurance-rates/",
+      "verified_at": "2026-12-23",
+      "host": "fincalc 2026년 요율표"
+    },
+    {
+      "id": "si-2027-example-300",
+      "title": "월 보수 300만 원 근로자 부담 2027년 — 국민연금 +7,500원",
+      "category": "계산 예시",
+      "region": "전국",
+      "summary": "국민연금은 142,500원에서 150,000원으로 오릅니다. 건강보험은 107,850원 그대로, 장기요양은 의결대로면 약 14,990원, 고용보험은 인상안이 확정되면 27,000원에서 30,000원이 됩니다.",
+      "deadline_or_schedule": "2027년 1월분부터",
+      "benefit_or_price": "국민연금 150,000원·건강보험 107,850원",
+      "conditions": "월 과세급여 300만 원",
+      "source_url": "https://fincalc.kr/insurance-rates/",
+      "verified_at": "2026-12-23",
+      "host": "fincalc 2027년 요율 전망"
+    },
+    {
+      "id": "si-calc-basis",
+      "title": "보험료 계산 기준 — 과세 급여의 비과세 식대 등 제외, 10원 미만 절사",
+      "category": "공통",
+      "region": "전국",
+      "summary": "건강보험·고용보험은 비과세 식대(월 20만 원까지) 등을 뺀 보수(과세 급여)에 요율을 곱하고 10원 미만은 버립니다. 국민연금은 공단이 정한 기준소득월액에 요율을 곱합니다.",
+      "deadline_or_schedule": "매월",
+      "benefit_or_price": "보수·기준소득월액 기준",
+      "conditions": "실제 고지액은 공단 고지서 기준",
+      "source_url": "https://durucalc.com/tools/social-insurance/",
+      "verified_at": "2026-12-23",
+      "host": "두루계산 정리"
+    },
+    {
+      "id": "si-local-nps",
+      "title": "지역가입자는 국민연금 10% 전액 본인 부담",
+      "category": "국민연금",
+      "region": "전국",
+      "summary": "사업장가입자가 아닌 지역가입자·임의가입자는 회사 부담이 없어 2027년 10%를 본인이 모두 냅니다. 월 소득 300만 원이면 285,000원에서 300,000원으로 오릅니다.",
+      "deadline_or_schedule": "2027-01-01부터",
+      "benefit_or_price": "10% 전액 본인 부담",
+      "conditions": "지역가입자·임의가입자",
+      "source_url": "https://www.mohw.go.kr/menu.es?mid=a10714010100",
+      "verified_at": "2026-12-23",
+      "host": "보건복지부"
+    },
+    {
+      "id": "si-modal",
+      "title": "4대사회보험료 모의계산 — 4대사회보험 정보연계센터",
+      "category": "확인 방법",
+      "region": "전국",
+      "summary": "국민연금·건강보험·장기요양·고용보험 보험료를 월급 기준으로 모의 계산할 수 있습니다. 2026년 기준이며 실제 금액은 공단 고지서를 확인해야 합니다.",
+      "deadline_or_schedule": "상시",
+      "benefit_or_price": "무료 모의계산",
+      "conditions": "4대사회보험 정보연계센터",
+      "source_url": "https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do",
+      "verified_at": "2026-12-23",
+      "host": "4대사회보험 정보연계센터"
+    }
+  ],
+  "short_title": "2026~2027 4대보험료율",
+  "keywords": [
+    "4대보험료율",
+    "2027 국민연금 10%",
+    "건강보험료율 7.19%",
+    "장기요양보험료율",
+    "고용보험료율",
+    "기준소득월액",
+    "4대보험 계산"
+  ],
+  "sources": [
+    {
+      "name": "4대사회보험 정보연계센터 — 4대사회보험료 모의계산 (2026년 기준)",
+      "url": "https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do"
+    },
+    {
+      "name": "국민연금공단 — 4대 보험 보험료율 안내 (2026.1월 기준)",
+      "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0097M0.do"
+    },
+    {
+      "name": "보건복지부 — 2027년도 건강보험료율 7.19% 동결 (2026-09-08)",
+      "url": "https://mohw.go.kr/gallery.es?act=view&bid=0003&list_no=380402&mid=a10605040000"
+    },
+    {
+      "name": "보건복지부 — 2026년 제5차 장기요양위원회: 2027년 보험료율 0.9994% (2026-10-30)",
+      "url": "https://www.mohw.go.kr/gallery.es?act=view&bid=0003&list_no=380579&mid=a10607030000"
+    },
+    {
+      "name": "보건복지부 — 가입대상 및 연금보험료 (2026-06-30 최종수정)",
+      "url": "https://www.mohw.go.kr/menu.es?mid=a10714010100"
+    },
+    {
+      "name": "fincalc — 2026년 4대보험 요율표 (2026-12-12 확인)",
+      "url": "https://fincalc.kr/insurance-rates/"
+    },
+    {
+      "name": "두루계산 — 4대보험 계산기·적용 기준 (2026-12-21 확인)",
+      "url": "https://durucalc.com/tools/social-insurance/"
+    },
+    {
+      "name": "국가법령정보센터 — 국민연금법 부칙(법률 제20903호)·보험료징수법 시행령",
+      "url": "https://www.law.go.kr"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "2027년 1월부터 4대보험료가 얼마나 오르나요?",
+      "a": "확정된 것은 국민연금뿐입니다. 보험료율이 9.5%에서 10%로 오르면서 직장인은 월 소득 300만 원 기준 142,500원에서 150,000원으로 7,500원 늘어납니다. 건강보험료율은 7.19%로 동결됐습니다. 장기요양은 위원회 의결(0.9994%) 후 대통령령 개정 절차가 남아 있고, 고용보험은 인상안이 입법예고 단계입니다."
+    },
+    {
+      "q": "2027년 장기요양보험료는 얼마인가요?",
+      "a": "장기요양위원회가 2027년 소득 대비 0.9994%(건강보험료의 13.90%)로 의결했습니다. 건강보험료가 월 10만 원이면 장기요양보험료는 13,900원입니다. 가입자 세대당 월평균은 19,029원(2026년)에서 20,129원(2027년)으로 1,100원 늘어날 것으로 예상합니다."
+    },
+    {
+      "q": "국민연금 보험료는 왜 매년 오르나요?",
+      "a": "2025년 연금개혁으로 2025년 9%에서 2026년부터 매년 0.5%포인트씩 8년간 올려 2033년 13%에 도달하도록 정했습니다. 사업장가입자는 근로자와 사업주가 절반씩 부담해 2026년 각 4.75%, 2027년 각 5%입니다."
+    },
+    {
+      "q": "고용보험료는 2026년과 2027년이 어떻게 다른가요?",
+      "a": "2026년은 실업급여 1.8%(근로자 0.9%·사업주 0.9%)입니다. 2027년 2.0%(근로자 1.0%)로 올리는 시행령 개정안이 입법예고됐지만 2026년 12월 현재 공포 전이라 확정되지 않았습니다."
+    }
+  ]
+}

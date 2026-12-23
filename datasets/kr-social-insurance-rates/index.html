@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026~2027년 4대보험료율·기준소득월액 — 한국 로컬 데이터 허브</title>
+<meta name="description" content="2026년과 2027년 국민연금·건강보험·장기요양·고용보험·산재보험료율, 국민연금 기준소득월액 상·하한(2026.7~2027.6), 2027년 확정·미확정 사항과 월급 300만 원 계산 예시를 정리했습니다.">
+<link rel="canonical" href="https://big-storage.github.io/kr-data-hub/datasets/kr-social-insurance-rates/">
+<meta property="og:title" content="2026~2027년 4대보험료율·기준소득월액 — 한국 로컬 데이터 허브">
+<meta property="og:description" content="2026년과 2027년 국민연금·건강보험·장기요양·고용보험·산재보험료율, 국민연금 기준소득월액 상·하한(2026.7~2027.6), 2027년 확정·미확정 사항과 월급 300만 원 계산 예시를 정리했습니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://big-storage.github.io/kr-data-hub/datasets/kr-social-insurance-rates/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<style>
+:root{--bg:#f6f7f9;--panel:#ffffff;--ink:#14181f;--sub:#55606f;--line:#dde2e8;--accent:#1558d6;--accent-soft:#e8f0fe;--chip:#eef1f5;--ok:#0b7a4b;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+@media (prefers-color-scheme: dark){:root{--bg:#0f1216;--panel:#171c22;--ink:#e8edf3;--sub:#9aa6b5;--line:#2a323c;--accent:#7fb0ff;--accent-soft:#1c2a42;--chip:#232b35;--ok:#5fd39b;}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",Segoe UI,Roboto,sans-serif;line-height:1.55;font-size:15px;-webkit-text-size-adjust:100%}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+header.top{background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;flex-wrap:wrap}
+.brand{font-weight:700;color:var(--ink);font-size:16px;letter-spacing:-.01em}
+.brand small{color:var(--sub);font-weight:500;margin-left:6px;font-size:12px}
+nav.top a{color:var(--sub);margin-left:14px;font-size:13px;white-space:nowrap}
+nav.top a:hover{color:var(--accent)}
+main{padding:26px 0 60px}
+h1{font-size:28px;line-height:1.25;letter-spacing:-.02em;margin:0 0 8px}
+h2{font-size:19px;letter-spacing:-.01em;margin:34px 0 12px}
+h3{font-size:15px;margin:0 0 4px;letter-spacing:-.01em}
+.lede{color:var(--sub);margin:0 0 18px;max-width:820px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chip{display:inline-block;background:var(--chip);color:var(--sub);border-radius:999px;padding:3px 10px;font-size:12px;white-space:nowrap}
+.chip.ok{color:var(--ok)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card:hover{border-color:var(--accent)}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.card h2{margin:0;font-size:17px}
+.card h2 a{color:var(--ink)}
+.card p{margin:0;color:var(--sub);font-size:13.5px}
+.card .links{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;margin-top:auto;padding-top:6px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-width:120px;flex:1 1 120px}
+.stat b{display:block;font-size:22px;letter-spacing:-.02em}
+.stat span{color:var(--sub);font-size:12px}
+code,pre{font-family:var(--mono);font-size:12.5px}
+pre{background:#0d1117;color:#e6edf3;border-radius:10px;padding:14px 16px;overflow:auto;line-height:1.5;border:1px solid #222b36}
+:root:not(.dark) pre{background:#121821}
+code{background:var(--chip);padding:1px 5px;border-radius:4px}
+pre code{background:none;padding:0}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 10px}
+.toolbar input[type=search]{flex:1 1 240px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar select{padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar .count{color:var(--sub);font-size:12.5px;white-space:nowrap}
+.table-wrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{background:var(--chip);color:var(--sub);font-size:12px;font-weight:600;white-space:nowrap;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td.title{min-width:220px}
+td.title a{font-weight:600}
+td .sub{display:block;color:var(--sub);font-size:12.5px;margin-top:3px}
+td .lab{display:none}
+.badge{display:inline-block;font-size:11.5px;background:var(--chip);color:var(--sub);padding:1px 7px;border-radius:999px;margin-right:4px;white-space:nowrap}
+.answer{display:block;margin-top:5px;color:var(--ok);font-size:12.5px}
+.empty{padding:22px;text-align:center;color:var(--sub)}
+details.faq{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:8px 0}
+details.faq summary{cursor:pointer;font-weight:600}
+details.faq p{margin:8px 0 0;color:var(--sub)}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--sub);font-size:12.5px;background:var(--panel)}
+ul.sources{padding-left:18px;margin:6px 0}
+ul.sources li{margin:3px 0;font-size:13px}
+@media (max-width:760px){
+  h1{font-size:23px}
+  body{font-size:14.5px}
+  table,thead,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  .table-wrap{border:0;background:transparent;overflow:visible}
+  tr{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:6px 2px}
+  td{border:0;padding:6px 14px;display:grid;grid-template-columns:72px 1fr;gap:8px}
+  td.title{min-width:0;border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:4px;display:block}
+  td.title .lab{display:none}
+  td .lab{display:block;color:var(--sub);font-size:11.5px;padding-top:2px}
+  td > .v{min-width:0;overflow-wrap:anywhere}
+  td:empty{display:none}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "2026~2027년 4대보험료율·기준소득월액", "description": "2026년과 2027년 국민연금·건강보험·장기요양·고용보험·산재보험료율, 국민연금 기준소득월액 상·하한(2026.7~2027.6), 2027년 확정·미확정 사항과 월급 300만 원 계산 예시를 정리했습니다.", "url": "https://big-storage.github.io/kr-data-hub/datasets/kr-social-insurance-rates/", "identifier": "kr-social-insurance-rates", "version": "1.0", "dateModified": "2026-12-23T23:59:00+09:00", "inLanguage": "ko", "isAccessibleForFree": true, "creator": {"@type": "Organization", "name": "한국 로컬 데이터 허브", "url": "https://big-storage.github.io/kr-data-hub/"}, "keywords": ["4대보험료율", "2027 국민연금 10%", "건강보험료율 7.19%", "장기요양보험료율", "고용보험료율", "기준소득월액", "4대보험 계산"], "license": "https://big-storage.github.io/kr-data-hub/datasets/kr-social-insurance-rates/#이용-안내", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://big-storage.github.io/kr-data-hub/api/v1/kr-social-insurance-rates.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://big-storage.github.io/kr-data-hub/data/kr-social-insurance-rates.csv"}], "variableMeasured": ["id", "title", "category", "region", "summary", "deadline_or_schedule", "benefit_or_price", "conditions", "source_url", "verified_at"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebAPI", "name": "2026~2027년 4대보험료율·기준소득월액 JSON API", "description": "2026년과 2027년 국민연금·건강보험·장기요양·고용보험·산재보험료율, 국민연금 기준소득월액 상·하한(2026.7~2027.6), 2027년 확정·미확정 사항과 월급 300만 원 계산 예시를 정리했습니다.", "url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-social-insurance-rates.json", "documentation": "https://big-storage.github.io/kr-data-hub/datasets/kr-social-insurance-rates/", "termsOfService": "https://big-storage.github.io/kr-data-hub/llms.txt", "provider": {"@type": "Organization", "name": "한국 로컬 데이터 허브", "url": "https://big-storage.github.io/kr-data-hub/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "2027년 1월부터 4대보험료가 얼마나 오르나요?", "acceptedAnswer": {"@type": "Answer", "text": "확정된 것은 국민연금뿐입니다. 보험료율이 9.5%에서 10%로 오르면서 직장인은 월 소득 300만 원 기준 142,500원에서 150,000원으로 7,500원 늘어납니다. 건강보험료율은 7.19%로 동결됐습니다. 장기요양은 위원회 의결(0.9994%) 후 대통령령 개정 절차가 남아 있고, 고용보험은 인상안이 입법예고 단계입니다."}}, {"@type": "Question", "name": "2027년 장기요양보험료는 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "장기요양위원회가 2027년 소득 대비 0.9994%(건강보험료의 13.90%)로 의결했습니다. 건강보험료가 월 10만 원이면 장기요양보험료는 13,900원입니다. 가입자 세대당 월평균은 19,029원(2026년)에서 20,129원(2027년)으로 1,100원 늘어날 것으로 예상합니다."}}, {"@type": "Question", "name": "국민연금 보험료는 왜 매년 오르나요?", "acceptedAnswer": {"@type": "Answer", "text": "2025년 연금개혁으로 2025년 9%에서 2026년부터 매년 0.5%포인트씩 8년간 올려 2033년 13%에 도달하도록 정했습니다. 사업장가입자는 근로자와 사업주가 절반씩 부담해 2026년 각 4.75%, 2027년 각 5%입니다."}}, {"@type": "Question", "name": "고용보험료는 2026년과 2027년이 어떻게 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년은 실업급여 1.8%(근로자 0.9%·사업주 0.9%)입니다. 2027년 2.0%(근로자 1.0%)로 올리는 시행령 개정안이 입법예고됐지만 2026년 12월 현재 공포 전이라 확정되지 않았습니다."}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../index.html">한국 로컬 데이터 허브 <small>KR Data Hub</small></a>
+  <nav class="top">
+    <a href="../../index.html#datasets">데이터셋</a>
+    <a href="../../api/v1/manifest.json">manifest.json</a>
+    <a href="../../llms.txt">llms.txt</a>
+    <a href="../../openapi.json">openapi.json</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+<p style="margin:0 0 6px"><a href="../../index.html">← 전체 데이터셋</a></p>
+<h1>2026~2027년 4대보험료율·기준소득월액</h1>
+<p class="lede">2026년과 2027년 국민연금·건강보험·장기요양·고용보험·산재보험료율, 국민연금 기준소득월액 상·하한(2026.7~2027.6), 2027년 확정·미확정 사항과 월급 300만 원 계산 예시를 정리했습니다.</p>
+<div class="meta-row">
+  <span class="chip">총 22건</span>
+  <span class="chip">갱신 2026-12-23T23:59:00+09:00</span>
+  <span class="chip">schema v1.0</span>
+  <span class="chip">확인일 기준 · 공개 출처만</span>
+</div>
+<div class="panel">
+  <h3>바로 받기</h3>
+  <p style="margin:4px 0 10px;color:var(--sub);font-size:13.5px">
+    JSON API <a href="../../api/v1/kr-social-insurance-rates.json">/api/v1/kr-social-insurance-rates.json</a> ·
+    CSV <a href="../../data/kr-social-insurance-rates.csv">/data/kr-social-insurance-rates.csv</a> ·
+    날짜별 스냅샷 <code>/api/v1/history/YYYY-MM-DD/kr-social-insurance-rates.json</code> ·
+    전체 목록 <a href="../../api/v1/manifest.json">/api/v1/manifest.json</a>
+  </p>
+  <pre><code>curl -s https://big-storage.github.io/kr-data-hub/api/v1/kr-social-insurance-rates.json | python3 -m json.tool | head -40</code></pre>
+</div>
+<h2 id="items">항목 22건</h2>
+<div class="toolbar">
+  <input type="search" id="q" placeholder="제목·지역·요약·조건 검색" aria-label="검색">
+  <select id="fCat" aria-label="분류 필터"><option value="">전체 분류</option><option value="건강보험">건강보험</option><option value="계산 예시">계산 예시</option><option value="고용보험">고용보험</option><option value="공통">공통</option><option value="국민연금">국민연금</option><option value="산재보험">산재보험</option><option value="장기요양">장기요양</option><option value="확인 방법">확인 방법</option></select>
+  <select id="fReg" aria-label="지역 필터"><option value="">전체 지역</option><option value="전국">전국</option></select>
+  <span class="count" id="cnt">총 22건</span>
+</div>
+<div class="table-wrap">
+<table id="tbl">
+<thead><tr><th>항목</th><th>요약</th><th>기간·일정</th><th>혜택·가격</th><th>조건</th><th>확인일</th></tr></thead>
+<tbody>
+<tr data-q="2026년 국민연금 보험료율 9.5% — 근로자 4.75%·사업주 4.75% 국민연금 전국 2026년 국민연금 보험료율은 기준소득월액의 9.5%이고, 사업장가입자는 근로자와 사업주가 4.75%씩 절반을 부담합니다. 기준소득월액의 9.5%" data-cat="국민연금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0097M0.do" rel="nofollow noopener" target="_blank">2026년 국민연금 보험료율 9.5% — 근로자 4.75%·사업주 4.75%</a><span class="sub"><span class="badge">국민연금</span><span class="badge">전국</span></span><span class="sub">국민연금공단</span></td><td><span class="lab">요약</span><div class="v">2026년 국민연금 보험료율은 기준소득월액의 9.5%이고, 사업장가입자는 근로자와 사업주가 4.75%씩 절반을 부담합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-01-01~2026-12-31</div></td><td><span class="lab">혜택·가격</span><div class="v">9.5% (근로자 4.75%)</div></td><td><span class="lab">조건</span><div class="v">기준소득월액의 9.5%</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="2027년 1월부터 국민연금 10% — 근로자 5%·사업주 5% 국민연금 전국 2027년 1월 1일부터 국민연금 보험료율이 9.5%에서 10%로 0.5%포인트 올라 근로자·사업주가 각 5%를 부담합니다. 국민연금법 부칙(법률 제20903호)" data-cat="국민연금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0097M0.do" rel="nofollow noopener" target="_blank">2027년 1월부터 국민연금 10% — 근로자 5%·사업주 5%</a><span class="sub"><span class="badge">국민연금</span><span class="badge">전국</span></span><span class="sub">국민연금공단·국민연금법</span></td><td><span class="lab">요약</span><div class="v">2027년 1월 1일부터 국민연금 보험료율이 9.5%에서 10%로 0.5%포인트 올라 근로자·사업주가 각 5%를 부담합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2027-01-01~2027-12-31</div></td><td><span class="lab">혜택·가격</span><div class="v">10% (근로자 5%)</div></td><td><span class="lab">조건</span><div class="v">국민연금법 부칙(법률 제20903호)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="국민연금 단계적 인상 — 매년 0.5%p, 2033년 13% 국민연금 전국 2025년 연금개혁으로 2025년 9%에서 2026년 9.5%를 시작으로 매년 0.5%포인트씩 8년간 올려 2033년 13%에 도달합니다. 2025년 국민연금법 개정" data-cat="국민연금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.mohw.go.kr/menu.es?mid=a10714010100" rel="nofollow noopener" target="_blank">국민연금 단계적 인상 — 매년 0.5%p, 2033년 13%</a><span class="sub"><span class="badge">국민연금</span><span class="badge">전국</span></span><span class="sub">보건복지부</span></td><td><span class="lab">요약</span><div class="v">2025년 연금개혁으로 2025년 9%에서 2026년 9.5%를 시작으로 매년 0.5%포인트씩 8년간 올려 2033년 13%에 도달합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026~2033년</div></td><td><span class="lab">혜택·가격</span><div class="v">2033년 13%</div></td><td><span class="lab">조건</span><div class="v">2025년 국민연금법 개정</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="국민연금 기준소득월액 상한 659만 원·하한 41만 원 (2026.7~2027.6) 국민연금 전국 신고 소득월액이 41만 원보다 적으면 41만 원을, 659만 원보다 많으면 659만 원을 기준소득월액으로 해 보험료를 냅니다. 상·하한은 매년 7월 바뀝니다. 국민연금 사업장·지역가입자" data-cat="국민연금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do" rel="nofollow noopener" target="_blank">국민연금 기준소득월액 상한 659만 원·하한 41만 원 (2026.7~2027.6)</a><span class="sub"><span class="badge">국민연금</span><span class="badge">전국</span></span><span class="sub">4대사회보험 정보연계센터</span></td><td><span class="lab">요약</span><div class="v">신고 소득월액이 41만 원보다 적으면 41만 원을, 659만 원보다 많으면 659만 원을 기준소득월액으로 해 보험료를 냅니다. 상·하한은 매년 7월 바뀝니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-07-01~2027-06-30</div></td><td><span class="lab">혜택·가격</span><div class="v">하한 410,000원·상한 6,590,000원</div></td><td><span class="lab">조건</span><div class="v">국민연금 사업장·지역가입자</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="월 소득 300만 원 직장인 — 국민연금 2026년 142,500원 → 2027년 150,000원 국민연금 전국 기준소득월액 300만 원이면 2026년 근로자 부담 142,500원(4.75%)에서 2027년 150,000원(5%)으로 7,500원 늘어납니다. 지역가입자는 285,000원에서 300,000원으로 15,000원 늘어납니다. 기준소득월액 그대로 가정" data-cat="국민연금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.mohw.go.kr/menu.es?mid=a10714010100" rel="nofollow noopener" target="_blank">월 소득 300만 원 직장인 — 국민연금 2026년 142,500원 → 2027년 150,000원</a><span class="sub"><span class="badge">국민연금</span><span class="badge">전국</span></span><span class="sub">보건복지부·국민연금공단</span></td><td><span class="lab">요약</span><div class="v">기준소득월액 300만 원이면 2026년 근로자 부담 142,500원(4.75%)에서 2027년 150,000원(5%)으로 7,500원 늘어납니다. 지역가입자는 285,000원에서 300,000원으로 15,000원 늘어납니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2027-01-01부터</div></td><td><span class="lab">혜택·가격</span><div class="v">+7,500원/월(직장인)</div></td><td><span class="lab">조건</span><div class="v">기준소득월액 그대로 가정</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="2026년 건강보험료율 7.19% — 근로자·사업주 각 3.595% 건강보험 전국 2026년 건강보험료율은 보수월액의 7.19%이고 근로자와 사업주가 3.595%씩 절반을 부담합니다. 근로자 부담분 장기요양보험료는 이 건강보험료에 비율을 곱해 냅니다. 보수월액 기준" data-cat="건강보험" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do" rel="nofollow noopener" target="_blank">2026년 건강보험료율 7.19% — 근로자·사업주 각 3.595%</a><span class="sub"><span class="badge">건강보험</span><span class="badge">전국</span></span><span class="sub">4대사회보험 정보연계센터</span></td><td><span class="lab">요약</span><div class="v">2026년 건강보험료율은 보수월액의 7.19%이고 근로자와 사업주가 3.595%씩 절반을 부담합니다. 근로자 부담분 장기요양보험료는 이 건강보험료에 비율을 곱해 냅니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-01-01~2026-12-31</div></td><td><span class="lab">혜택·가격</span><div class="v">7.19% (근로자 3.595%)</div></td><td><span class="lab">조건</span><div class="v">보수월액 기준</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="2027년 건강보험료율 7.19% 동결 — 건정심 의결(2026-09-08) 건강보험 전국 2026년 제15차 건강보험정책심의위원회가 2027년도 건강보험료율을 올해와 같은 7.19%로 동결했습니다. 지역가입자 재산보험료부과점수당 금액도 211.5원으로 유지됩니다. 건정심 의결(2026-09-08)" data-cat="건강보험" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://mohw.go.kr/gallery.es?act=view&amp;bid=0003&amp;list_no=380402&amp;mid=a10605040000" rel="nofollow noopener" target="_blank">2027년 건강보험료율 7.19% 동결 — 건정심 의결(2026-09-08)</a><span class="sub"><span class="badge">건강보험</span><span class="badge">전국</span></span><span class="sub">보건복지부</span></td><td><span class="lab">요약</span><div class="v">2026년 제15차 건강보험정책심의위원회가 2027년도 건강보험료율을 올해와 같은 7.19%로 동결했습니다. 지역가입자 재산보험료부과점수당 금액도 211.5원으로 유지됩니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2027-01-01~2027-12-31</div></td><td><span class="lab">혜택·가격</span><div class="v">7.19% 동결</div></td><td><span class="lab">조건</span><div class="v">건정심 의결(2026-09-08)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="건강보험료 상한 월 9,183,480원·하한 20,160원 (2026년, 노사 합계) 건강보험 전국 직장가입자 보수월액보험료에는 상한과 하한이 있습니다. 2026년에는 근로자·사업주 합계로 월 9,183,480원이 상한, 20,160원이 하한이고 근로자는 절반을 냅니다. 보수월액보험료(노사 합계)" data-cat="건강보험" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://fincalc.kr/insurance-rates/" rel="nofollow noopener" target="_blank">건강보험료 상한 월 9,183,480원·하한 20,160원 (2026년, 노사 합계)</a><span class="sub"><span class="badge">건강보험</span><span class="badge">전국</span></span><span class="sub">fincalc 정리</span></td><td><span class="lab">요약</span><div class="v">직장가입자 보수월액보험료에는 상한과 하한이 있습니다. 2026년에는 근로자·사업주 합계로 월 9,183,480원이 상한, 20,160원이 하한이고 근로자는 절반을 냅니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년</div></td><td><span class="lab">혜택·가격</span><div class="v">상한 9,183,480원·하한 20,160원</div></td><td><span class="lab">조건</span><div class="v">보수월액보험료(노사 합계)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="2026년 장기요양보험료율 0.9448% — 건강보험료의 13.14% 장기요양 전국 장기요양보험료는 건강보험료에 비율을 곱해 계산합니다. 2026년은 소득 대비 0.9448%, 건강보험료 대비 13.14%입니다. 노인장기요양보험법" data-cat="장기요양" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do" rel="nofollow noopener" target="_blank">2026년 장기요양보험료율 0.9448% — 건강보험료의 13.14%</a><span class="sub"><span class="badge">장기요양</span><span class="badge">전국</span></span><span class="sub">4대사회보험 정보연계센터</span></td><td><span class="lab">요약</span><div class="v">장기요양보험료는 건강보험료에 비율을 곱해 계산합니다. 2026년은 소득 대비 0.9448%, 건강보험료 대비 13.14%입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-01-01~2026-12-31</div></td><td><span class="lab">혜택·가격</span><div class="v">건강보험료의 13.14%</div></td><td><span class="lab">조건</span><div class="v">노인장기요양보험법</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="2026년 11월분부터 장기요양보험료 = 건강보험료 × 0.1314 장기요양 전국 법률 제21690호에 따라 2026년 11월분부터는 비율을 소수점 다섯째 자리에서 반올림한 0.1314를 곱합니다. 법률 제21690호 부칙" data-cat="장기요양" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://fincalc.kr/insurance-rates/" rel="nofollow noopener" target="_blank">2026년 11월분부터 장기요양보험료 = 건강보험료 × 0.1314</a><span class="sub"><span class="badge">장기요양</span><span class="badge">전국</span></span><span class="sub">fincalc 정리</span></td><td><span class="lab">요약</span><div class="v">법률 제21690호에 따라 2026년 11월분부터는 비율을 소수점 다섯째 자리에서 반올림한 0.1314를 곱합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 11월분부터</div></td><td><span class="lab">혜택·가격</span><div class="v">건강보험료 × 0.1314</div></td><td><span class="lab">조건</span><div class="v">법률 제21690호 부칙</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="2027년 장기요양보험료율 0.9994% — 건강보험료의 13.90% 장기요양 전국 장기요양위원회가 2027년 소득 대비 장기요양보험료율을 0.9994%(건강보험료 대비 13.90%)로 의결했습니다. 대통령령 개정 절차가 남아 있습니다. 장기요양위원회 의결(2026-10-30)" data-cat="장기요양" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.mohw.go.kr/gallery.es?act=view&amp;bid=0003&amp;list_no=380579&amp;mid=a10607030000" rel="nofollow noopener" target="_blank">2027년 장기요양보험료율 0.9994% — 건강보험료의 13.90%</a><span class="sub"><span class="badge">장기요양</span><span class="badge">전국</span></span><span class="sub">보건복지부</span></td><td><span class="lab">요약</span><div class="v">장기요양위원회가 2027년 소득 대비 장기요양보험료율을 0.9994%(건강보험료 대비 13.90%)로 의결했습니다. 대통령령 개정 절차가 남아 있습니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2027-01-01 예정</div></td><td><span class="lab">혜택·가격</span><div class="v">건강보험료의 13.90%</div></td><td><span class="lab">조건</span><div class="v">장기요양위원회 의결(2026-10-30)</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="건강보험료 월 10만 원 → 장기요양보험료 13,900원 (2027년) 장기요양 전국 2027년 장기요양보험료율 13.90%를 적용하면 건강보험료가 월 10만 원일 때 장기요양보험료는 13,900원입니다. 건강보험료 100,000원 기준" data-cat="장기요양" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.mohw.go.kr/gallery.es?act=view&amp;bid=0003&amp;list_no=380579&amp;mid=a10607030000" rel="nofollow noopener" target="_blank">건강보험료 월 10만 원 → 장기요양보험료 13,900원 (2027년)</a><span class="sub"><span class="badge">장기요양</span><span class="badge">전국</span></span><span class="sub">보건복지부</span></td><td><span class="lab">요약</span><div class="v">2027년 장기요양보험료율 13.90%를 적용하면 건강보험료가 월 10만 원일 때 장기요양보험료는 13,900원입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2027년</div></td><td><span class="lab">혜택·가격</span><div class="v">13,900원</div></td><td><span class="lab">조건</span><div class="v">건강보험료 100,000원 기준</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="세대당 월평균 장기요양보험료 19,029원 → 20,129원 (+1,100원) 장기요양 전국 보건복지부 전망으로 가입자 세대당 월평균 장기요양보험료가 2026년 19,029원에서 2027년 20,129원으로 1,100원 늘어납니다. 가입자 세대 기준" data-cat="장기요양" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.mohw.go.kr/gallery.es?act=view&amp;bid=0003&amp;list_no=380579&amp;mid=a10607030000" rel="nofollow noopener" target="_blank">세대당 월평균 장기요양보험료 19,029원 → 20,129원 (+1,100원)</a><span class="sub"><span class="badge">장기요양</span><span class="badge">전국</span></span><span class="sub">보건복지부</span></td><td><span class="lab">요약</span><div class="v">보건복지부 전망으로 가입자 세대당 월평균 장기요양보험료가 2026년 19,029원에서 2027년 20,129원으로 1,100원 늘어납니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2027년</div></td><td><span class="lab">혜택·가격</span><div class="v">+1,100원/월(세대 평균)</div></td><td><span class="lab">조건</span><div class="v">가입자 세대 기준</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="2026년 고용보험 실업급여 1.8% — 근로자 0.9%·사업주 0.9% 고용보험 전국 실업급여 보험료는 1.8%이고 근로자와 사업주가 0.9%씩 부담합니다. 사업주는 여기에 고용안정·직업능력개발 부담금을 더합니다. 보험료징수법 시행령 제12조" data-cat="고용보험" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do" rel="nofollow noopener" target="_blank">2026년 고용보험 실업급여 1.8% — 근로자 0.9%·사업주 0.9%</a><span class="sub"><span class="badge">고용보험</span><span class="badge">전국</span></span><span class="sub">4대사회보험 정보연계센터</span></td><td><span class="lab">요약</span><div class="v">실업급여 보험료는 1.8%이고 근로자와 사업주가 0.9%씩 부담합니다. 사업주는 여기에 고용안정·직업능력개발 부담금을 더합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026-01-01~2026-12-31</div></td><td><span class="lab">혜택·가격</span><div class="v">1.8% (근로자 0.9%)</div></td><td><span class="lab">조건</span><div class="v">보험료징수법 시행령 제12조</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="사업주 고용안정·직업능력개발 부담금 0.25~0.85% (규모별) 고용보험 전국 150인 미만 0.25%, 150인 이상 우선지원대상기업 0.45%, 150~1,000인 미만 0.65%, 1,000인 이상·국가·지자체 0.85%입니다. 우선지원대상기업은 업종별 500·300·200·100인 이하 기준입니다. 사업주만 부담" data-cat="고용보험" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do" rel="nofollow noopener" target="_blank">사업주 고용안정·직업능력개발 부담금 0.25~0.85% (규모별)</a><span class="sub"><span class="badge">고용보험</span><span class="badge">전국</span></span><span class="sub">4대사회보험 정보연계센터</span></td><td><span class="lab">요약</span><div class="v">150인 미만 0.25%, 150인 이상 우선지원대상기업 0.45%, 150~1,000인 미만 0.65%, 1,000인 이상·국가·지자체 0.85%입니다. 우선지원대상기업은 업종별 500·300·200·100인 이하 기준입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년</div></td><td><span class="lab">혜택·가격</span><div class="v">0.25~0.85%</div></td><td><span class="lab">조건</span><div class="v">사업주만 부담</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="2027년 고용보험 실업급여 2.0% 인상안 — 입법예고 단계(미확정) 고용보험 전국 실업급여 요율을 1.8%에서 2.0%(근로자 0.9%→1.0%)로 올리는 시행령 개정안이 2026-09-22 입법예고됐습니다. 2026년 12월 기준 공포 전이라 1.8%가 적용 중입니다. 시행령 개정·공포 전" data-cat="고용보험" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://durucalc.com/tools/social-insurance/" rel="nofollow noopener" target="_blank">2027년 고용보험 실업급여 2.0% 인상안 — 입법예고 단계(미확정)</a><span class="sub"><span class="badge">고용보험</span><span class="badge">전국</span></span><span class="sub">두루계산 정리</span></td><td><span class="lab">요약</span><div class="v">실업급여 요율을 1.8%에서 2.0%(근로자 0.9%→1.0%)로 올리는 시행령 개정안이 2026-09-22 입법예고됐습니다. 2026년 12월 기준 공포 전이라 1.8%가 적용 중입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2027년(예정)</div></td><td><span class="lab">혜택·가격</span><div class="v">1.8% → 2.0% (입법예고)</div></td><td><span class="lab">조건</span><div class="v">시행령 개정·공포 전</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="산재보험은 사업주 전액 부담 — 업종별 요율 산재보험 전국 산재보험료는 근로자 부담이 없고 사업주가 전액 냅니다. 요율은 업종별로 크게 달라 2026년 고시(제2025-91호)는 2026년 12월 31일까지 효력을 가집니다. 업종별 요율" data-cat="산재보험" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://fincalc.kr/insurance-rates/" rel="nofollow noopener" target="_blank">산재보험은 사업주 전액 부담 — 업종별 요율</a><span class="sub"><span class="badge">산재보험</span><span class="badge">전국</span></span><span class="sub">fincalc 정리</span></td><td><span class="lab">요약</span><div class="v">산재보험료는 근로자 부담이 없고 사업주가 전액 냅니다. 요율은 업종별로 크게 달라 2026년 고시(제2025-91호)는 2026년 12월 31일까지 효력을 가집니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년</div></td><td><span class="lab">혜택·가격</span><div class="v">사업주 전액 부담</div></td><td><span class="lab">조건</span><div class="v">업종별 요율</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="월 보수 300만 원 근로자 부담 2026년 291,520원 계산 예시 전국 국민연금 142,500원 + 건강보험 107,850원 + 장기요양 14,170원 + 고용보험 27,000원 = 월 291,520원입니다. 비과세 수당이 없다고 가정한 값입니다. 월 과세급여 300만 원" data-cat="계산 예시" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://fincalc.kr/insurance-rates/" rel="nofollow noopener" target="_blank">월 보수 300만 원 근로자 부담 2026년 291,520원</a><span class="sub"><span class="badge">계산 예시</span><span class="badge">전국</span></span><span class="sub">fincalc 2026년 요율표</span></td><td><span class="lab">요약</span><div class="v">국민연금 142,500원 + 건강보험 107,850원 + 장기요양 14,170원 + 고용보험 27,000원 = 월 291,520원입니다. 비과세 수당이 없다고 가정한 값입니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2026년 기준</div></td><td><span class="lab">혜택·가격</span><div class="v">근로자 월 291,520원</div></td><td><span class="lab">조건</span><div class="v">월 과세급여 300만 원</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="월 보수 300만 원 근로자 부담 2027년 — 국민연금 +7,500원 계산 예시 전국 국민연금은 142,500원에서 150,000원으로 오릅니다. 건강보험은 107,850원 그대로, 장기요양은 의결대로면 약 14,990원, 고용보험은 인상안이 확정되면 27,000원에서 30,000원이 됩니다. 월 과세급여 300만 원" data-cat="계산 예시" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://fincalc.kr/insurance-rates/" rel="nofollow noopener" target="_blank">월 보수 300만 원 근로자 부담 2027년 — 국민연금 +7,500원</a><span class="sub"><span class="badge">계산 예시</span><span class="badge">전국</span></span><span class="sub">fincalc 2027년 요율 전망</span></td><td><span class="lab">요약</span><div class="v">국민연금은 142,500원에서 150,000원으로 오릅니다. 건강보험은 107,850원 그대로, 장기요양은 의결대로면 약 14,990원, 고용보험은 인상안이 확정되면 27,000원에서 30,000원이 됩니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2027년 1월분부터</div></td><td><span class="lab">혜택·가격</span><div class="v">국민연금 150,000원·건강보험 107,850원</div></td><td><span class="lab">조건</span><div class="v">월 과세급여 300만 원</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="보험료 계산 기준 — 과세 급여의 비과세 식대 등 제외, 10원 미만 절사 공통 전국 건강보험·고용보험은 비과세 식대(월 20만 원까지) 등을 뺀 보수(과세 급여)에 요율을 곱하고 10원 미만은 버립니다. 국민연금은 공단이 정한 기준소득월액에 요율을 곱합니다. 실제 고지액은 공단 고지서 기준" data-cat="공통" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://durucalc.com/tools/social-insurance/" rel="nofollow noopener" target="_blank">보험료 계산 기준 — 과세 급여의 비과세 식대 등 제외, 10원 미만 절사</a><span class="sub"><span class="badge">공통</span><span class="badge">전국</span></span><span class="sub">두루계산 정리</span></td><td><span class="lab">요약</span><div class="v">건강보험·고용보험은 비과세 식대(월 20만 원까지) 등을 뺀 보수(과세 급여)에 요율을 곱하고 10원 미만은 버립니다. 국민연금은 공단이 정한 기준소득월액에 요율을 곱합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">매월</div></td><td><span class="lab">혜택·가격</span><div class="v">보수·기준소득월액 기준</div></td><td><span class="lab">조건</span><div class="v">실제 고지액은 공단 고지서 기준</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="지역가입자는 국민연금 10% 전액 본인 부담 국민연금 전국 사업장가입자가 아닌 지역가입자·임의가입자는 회사 부담이 없어 2027년 10%를 본인이 모두 냅니다. 월 소득 300만 원이면 285,000원에서 300,000원으로 오릅니다. 지역가입자·임의가입자" data-cat="국민연금" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.mohw.go.kr/menu.es?mid=a10714010100" rel="nofollow noopener" target="_blank">지역가입자는 국민연금 10% 전액 본인 부담</a><span class="sub"><span class="badge">국민연금</span><span class="badge">전국</span></span><span class="sub">보건복지부</span></td><td><span class="lab">요약</span><div class="v">사업장가입자가 아닌 지역가입자·임의가입자는 회사 부담이 없어 2027년 10%를 본인이 모두 냅니다. 월 소득 300만 원이면 285,000원에서 300,000원으로 오릅니다.</div></td><td><span class="lab">기간·일정</span><div class="v">2027-01-01부터</div></td><td><span class="lab">혜택·가격</span><div class="v">10% 전액 본인 부담</div></td><td><span class="lab">조건</span><div class="v">지역가입자·임의가입자</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+<tr data-q="4대사회보험료 모의계산 — 4대사회보험 정보연계센터 확인 방법 전국 국민연금·건강보험·장기요양·고용보험 보험료를 월급 기준으로 모의 계산할 수 있습니다. 2026년 기준이며 실제 금액은 공단 고지서를 확인해야 합니다. 4대사회보험 정보연계센터" data-cat="확인 방법" data-reg="전국"><td class="title"><span class="lab">항목</span><a href="https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do" rel="nofollow noopener" target="_blank">4대사회보험료 모의계산 — 4대사회보험 정보연계센터</a><span class="sub"><span class="badge">확인 방법</span><span class="badge">전국</span></span><span class="sub">4대사회보험 정보연계센터</span></td><td><span class="lab">요약</span><div class="v">국민연금·건강보험·장기요양·고용보험 보험료를 월급 기준으로 모의 계산할 수 있습니다. 2026년 기준이며 실제 금액은 공단 고지서를 확인해야 합니다.</div></td><td><span class="lab">기간·일정</span><div class="v">상시</div></td><td><span class="lab">혜택·가격</span><div class="v">무료 모의계산</div></td><td><span class="lab">조건</span><div class="v">4대사회보험 정보연계센터</div></td><td><span class="lab">확인일</span><div class="v"><span class="chip">2026-12-23</span></div></td></tr>
+</tbody>
+</table>
+<div class="empty" id="empty" hidden>조건에 맞는 항목이 없습니다.</div>
+</div>
+<h2 id="faq">자주 묻는 질문</h2>
+<details class="faq"><summary>2027년 1월부터 4대보험료가 얼마나 오르나요?</summary><p>확정된 것은 국민연금뿐입니다. 보험료율이 9.5%에서 10%로 오르면서 직장인은 월 소득 300만 원 기준 142,500원에서 150,000원으로 7,500원 늘어납니다. 건강보험료율은 7.19%로 동결됐습니다. 장기요양은 위원회 의결(0.9994%) 후 대통령령 개정 절차가 남아 있고, 고용보험은 인상안이 입법예고 단계입니다.</p></details>
+<details class="faq"><summary>2027년 장기요양보험료는 얼마인가요?</summary><p>장기요양위원회가 2027년 소득 대비 0.9994%(건강보험료의 13.90%)로 의결했습니다. 건강보험료가 월 10만 원이면 장기요양보험료는 13,900원입니다. 가입자 세대당 월평균은 19,029원(2026년)에서 20,129원(2027년)으로 1,100원 늘어날 것으로 예상합니다.</p></details>
+<details class="faq"><summary>국민연금 보험료는 왜 매년 오르나요?</summary><p>2025년 연금개혁으로 2025년 9%에서 2026년부터 매년 0.5%포인트씩 8년간 올려 2033년 13%에 도달하도록 정했습니다. 사업장가입자는 근로자와 사업주가 절반씩 부담해 2026년 각 4.75%, 2027년 각 5%입니다.</p></details>
+<details class="faq"><summary>고용보험료는 2026년과 2027년이 어떻게 다른가요?</summary><p>2026년은 실업급여 1.8%(근로자 0.9%·사업주 0.9%)입니다. 2027년 2.0%(근로자 1.0%)로 올리는 시행령 개정안이 입법예고됐지만 2026년 12월 현재 공포 전이라 확정되지 않았습니다.</p></details>
+<h2 id="sources">출처</h2>
+<ul class="sources"><li><a href="https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do" rel="nofollow noopener" target="_blank">4대사회보험 정보연계센터 — 4대사회보험료 모의계산 (2026년 기준)</a></li>
+<li><a href="https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0097M0.do" rel="nofollow noopener" target="_blank">국민연금공단 — 4대 보험 보험료율 안내 (2026.1월 기준)</a></li>
+<li><a href="https://mohw.go.kr/gallery.es?act=view&amp;bid=0003&amp;list_no=380402&amp;mid=a10605040000" rel="nofollow noopener" target="_blank">보건복지부 — 2027년도 건강보험료율 7.19% 동결 (2026-09-08)</a></li>
+<li><a href="https://www.mohw.go.kr/gallery.es?act=view&amp;bid=0003&amp;list_no=380579&amp;mid=a10607030000" rel="nofollow noopener" target="_blank">보건복지부 — 2026년 제5차 장기요양위원회: 2027년 보험료율 0.9994% (2026-10-30)</a></li>
+<li><a href="https://www.mohw.go.kr/menu.es?mid=a10714010100" rel="nofollow noopener" target="_blank">보건복지부 — 가입대상 및 연금보험료 (2026-06-30 최종수정)</a></li>
+<li><a href="https://fincalc.kr/insurance-rates/" rel="nofollow noopener" target="_blank">fincalc — 2026년 4대보험 요율표 (2026-12-12 확인)</a></li>
+<li><a href="https://durucalc.com/tools/social-insurance/" rel="nofollow noopener" target="_blank">두루계산 — 4대보험 계산기·적용 기준 (2026-12-21 확인)</a></li>
+<li><a href="https://www.law.go.kr" rel="nofollow noopener" target="_blank">국가법령정보센터 — 국민연금법 부칙(법률 제20903호)·보험료징수법 시행령</a></li></ul>
+<h2 id="이용-안내">이용 안내</h2>
+<p style="color:var(--sub);font-size:13.5px">모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.</p>
+</div></main>
+<script>
+(function(){
+  var q=document.getElementById('q'),fc=document.getElementById('fCat'),fr=document.getElementById('fReg'),cnt=document.getElementById('cnt'),empty=document.getElementById('empty');
+  var rows=[].slice.call(document.querySelectorAll('#tbl tbody tr'));
+  function apply(){
+    var t=q.value.trim().toLowerCase(),c=fc.value,r=fr.value,n=0;
+    rows.forEach(function(tr){
+      var ok=(!t||tr.dataset.q.indexOf(t)>-1)&&(!c||tr.dataset.cat===c)&&(!r||tr.dataset.reg===r);
+      tr.style.display=ok?'':'none'; if(ok)n++;
+    });
+    cnt.textContent='총 '+n+'건'; empty.hidden=n>0;
+  }
+  q.addEventListener('input',apply);fc.addEventListener('change',apply);fr.addEventListener('change',apply);
+})();
+</script>
+<footer><div class="wrap">
+  <p>한국 로컬 데이터 허브 · 공개 출처에서 확인한 사실만 정리합니다. 항목마다 확인일(verified_at)과 원문 링크(source_url)가 있습니다. 신청·이용 전에 원문의 최신 조건을 확인하세요.</p>
+  <p>API·AI 안내: <a href="../../llms.txt">llms.txt</a> · <a href="../../llms-full.txt">llms-full.txt</a> · <a href="../../openapi.json">openapi.json</a> · <a href="../../api/v1/manifest.json">manifest.json</a> · <a href="../../sitemap.xml">sitemap.xml</a></p>
+</div></footer>
+</body>
+</html>

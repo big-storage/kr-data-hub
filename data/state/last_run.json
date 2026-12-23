@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-22T22:20:58+09:00",
-  "date": "2026-12-22",
+  "checked_at": "2026-12-23T05:32:51+09:00",
+  "date": "2026-12-23",
   "watch": [
     {
       "name": "소비자24 리콜뉴스 (파서: 새 리콜 공고 추출)",
       "url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do",
-      "status": "ok",
-      "changed": true
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "식품안전나라 회수·판매중지 (변화 감지용)",
       "url": "https://impfood.mfds.go.kr/CFCFF01F01/",
-      "status": "ok",
-      "changed": true
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "응급의료포털 달빛어린이병원 (변화 감지용)",
@@ -29,8 +29,8 @@
     {
       "name": "국세청 보도자료 — 연말정산 일괄제공 안내 (변화 감지용)",
       "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1356610",
-      "status": "ok",
-      "changed": false
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "코레일 승차권예매 (변화 감지용)",
@@ -54,13 +54,13 @@
       "name": "인천국제공항 주차요금 (변화 감지용)",
       "url": "https://www.airport.kr/ap_ko/969/subview.do?gubun=m",
       "status": "ok",
-      "changed": false
+      "changed": true
     },
     {
       "name": "서울시 기후동행패스 FAQ (변화 감지용)",
       "url": "https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-climatepass",
       "status": "ok",
-      "changed": false
+      "changed": true
     },
     {
       "name": "국민건강보험공단 일반건강검진 안내 (변화 감지용)",
@@ -72,34 +72,39 @@
       "name": "넷플릭스 고객센터 (변화 감지용)",
       "url": "https://help.netflix.com/ko/",
       "status": "ok",
-      "changed": false
+      "changed": true
     },
     {
       "name": "하이원리조트 공식 (변화 감지용)",
       "url": "https://www.high1.com/",
       "status": "ok",
-      "changed": false
+      "changed": true
     },
     {
       "name": "큐넷 국가자격시험 (변화 감지용)",
       "url": "https://www.q-net.or.kr",
       "status": "ok",
       "changed": false
+    },
+    {
+      "name": "오늘 이벤트 노트",
+      "url": "/workspace/scheduled-actions/📋-오늘의-이벤트-리스트업/notes-2026-12-23.md",
+      "status": "missing"
     }
   ],
   "added": {
-    "consumer-recalls-safety": 0,
     "public-events-quizzes": 0
   },
   "errors": [],
-  "parsed_local_items": 31,
+  "parsed_local_items": 16,
   "build": {
     "returncode": 0,
-    "stdout": "items  updated=2026-12-22T18:40:08+09:00\n  yearend-tax-guide-kr          18 items  updated=2026-12-22T22:30:00+09:00\n  kr-rail-highway-info          19 items  updated=2026-12-22T22:30:00+09:00\n  kr-holidays-2027              23 items  updated=2026-12-22T22:30:00+09:00\n  kr-savings-rates              24 items  updated=2026-12-22T22:30:00+09:00\n  kr-parking-rates              23 items  updated=2026-12-22T22:30:00+09:00\n  kr-transit-passes             18 items  updated=2026-12-22T22:30:00+09:00\n  kr-health-checkups            23 items  updated=2026-12-22T22:30:00+09:00\n  kr-subscription-plans         23 items  updated=2026-12-22T22:30:00+09:00\n  kr-winter-resorts             15 items  updated=2026-12-22T22:30:00+09:00\n  kr-exam-schedules-2027        23 items  updated=2026-12-22T22:30:00+09:00",
+    "stdout": "items  updated=2026-12-22T18:40:08+09:00\n  yearend-tax-guide-kr          18 items  updated=2026-12-22T22:30:00+09:00\n  kr-rail-highway-info          19 items  updated=2026-12-22T22:30:00+09:00\n  kr-holidays-2027              23 items  updated=2026-12-22T22:30:00+09:00\n  kr-savings-rates              24 items  updated=2026-12-22T22:30:00+09:00\n  kr-parking-rates              23 items  updated=2026-12-22T22:30:00+09:00\n  kr-transit-passes             20 items  updated=2026-12-22T22:30:00+09:00\n  kr-health-checkups            23 items  updated=2026-12-22T22:30:00+09:00\n  kr-subscription-plans         23 items  updated=2026-12-22T22:30:00+09:00\n  kr-winter-resorts             15 items  updated=2026-12-22T22:30:00+09:00\n  kr-exam-schedules-2027        23 items  updated=2026-12-22T22:30:00+09:00",
     "stderr": ""
   },
   "git": {
     "changed": true,
-    "commit": " create mode 100644 datasets/yearend-tax-guide-kr/index.html"
+    "commit": " create mode 100644 api/v1/history/2026-12-23/youth-welfare-grants.json",
+    "push": "fatal: unable to access 'https://github.com/big-storage/kr-data-hub.git/': The requested URL returned error: 403"
   }
 }

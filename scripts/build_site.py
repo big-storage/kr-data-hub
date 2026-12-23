@@ -48,6 +48,16 @@ ORDER = [
     "kr-subscription-plans",
     "kr-winter-resorts",
     "kr-exam-schedules-2027",
+    "kr-tax-calendar-2027",
+    "kr-minimum-wage-2027",
+    "kr-social-insurance-rates",
+    "kr-electricity-gas-rates",
+    "kr-parcel-postal-rates",
+    "kr-national-recreation-forests",
+    "kr-passport-guide",
+    "kr-traffic-fines",
+    "kr-car-inspection",
+    "kr-waste-disposal-guide",
 ]
 
 COMMON_FIELDS = [
