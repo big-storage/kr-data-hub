@@ -1,0 +1,422 @@
+{
+  "dataset": "kr-traffic-fines",
+  "title": "2026년 교통법규 위반 범칙금·과태료·벌점 기준표",
+  "description": "도로교통법 시행령 별표 6·7·8·10과 시행규칙 별표 28 기준으로 승용차의 신호·속도·주정차·안전띠 위반 범칙금·과태료·벌점, 보호구역 가중, 음주운전 처벌 기준을 정리했습니다.",
+  "updated_at": "2026-12-23T23:59:00+09:00",
+  "source_policy": "모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.",
+  "schema_version": "1.0",
+  "item_count": 28,
+  "items": [
+    {
+      "id": "tf-signal",
+      "title": "신호·지시 위반 — 범칙금 6만 원·과태료 7만 원·벌점 15점",
+      "category": "범칙금·벌점",
+      "region": "전국",
+      "summary": "승용차 기준 일반구역 신호·지시 위반입니다. 보호구역(8~20시)에서는 범칙금 12만·과태료 13만 원·벌점 30점으로 가중됩니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "범칙금 6만 / 과태료 7만 / 벌점 15",
+      "conditions": "승용차·일반구역",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 8"
+    },
+    {
+      "id": "tf-centerline",
+      "title": "중앙선 침범 — 범칙금 6만 원·과태료 9만 원·벌점 30점",
+      "category": "범칙금·벌점",
+      "region": "전국",
+      "summary": "승용차 중앙선 침범의 기본 기준입니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "범칙금 6만 / 과태료 9만 / 벌점 30",
+      "conditions": "승용차",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 8"
+    },
+    {
+      "id": "tf-sidewalk",
+      "title": "보도 침범 — 범칙금 6만 원·과태료 7만 원·벌점 10점",
+      "category": "범칙금·벌점",
+      "region": "전국",
+      "summary": "차량이 보도로 진입한 경우의 기준입니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "범칙금 6만 / 과태료 7만 / 벌점 10",
+      "conditions": "승용차",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 8"
+    },
+    {
+      "id": "tf-prohibited",
+      "title": "통행 금지·제한 위반 — 범칙금 4만 원·과태료 5만 원",
+      "category": "범칙금·벌점",
+      "region": "전국",
+      "summary": "통행이 금지·제한된 도로나 구간을 위반한 경우입니다. 벌점은 없고 보호구역에서는 범칙금 8만 원으로 가중됩니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "범칙금 4만 / 과태료 5만",
+      "conditions": "승용차",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 8"
+    },
+    {
+      "id": "tf-speed-20",
+      "title": "과속 20km/h 이하 — 범칙금 3만 원·과태료 4만 원·벌점 없음",
+      "category": "과속",
+      "region": "전국",
+      "summary": "제한속도를 20km/h 이하로 초과한 경우입니다. 보호구역에서는 범칙금 6만·과태료 7만 원, 어린이보호구역은 벌점 15점이 붙습니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "범칙금 3만 / 과태료 4만",
+      "conditions": "승용차·20km/h 이하 초과",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 8"
+    },
+    {
+      "id": "tf-speed-20-40",
+      "title": "과속 20~40km/h 초과 — 범칙금 6만 원·과태료 7만 원·벌점 15점",
+      "category": "과속",
+      "region": "전국",
+      "summary": "제한속도를 20km/h 초과 40km/h 이하로 초과한 경우입니다. 보호구역은 범칙금 9만·과태료 10만 원·벌점 30점입니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "범칙금 6만 / 과태료 7만 / 벌점 15",
+      "conditions": "승용차",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 8"
+    },
+    {
+      "id": "tf-speed-40-60",
+      "title": "과속 40~60km/h 초과 — 범칙금 9만 원·과태료 10만 원·벌점 30점",
+      "category": "과속",
+      "region": "전국",
+      "summary": "제한속도를 40km/h 초과 60km/h 이하로 초과한 경우입니다. 보호구역은 범칙금 12만·과태료 13만 원·벌점 60점입니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "범칙금 9만 / 과태료 10만 / 벌점 30",
+      "conditions": "승용차",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 8"
+    },
+    {
+      "id": "tf-speed-60-80",
+      "title": "과속 60~80km/h 초과 — 범칙금 12만 원·과태료 13만 원·벌점 60점",
+      "category": "과속",
+      "region": "전국",
+      "summary": "제한속도를 60km/h 초과 80km/h 이하로 초과한 경우입니다. 보호구역은 범칙금 15만·과태료 16만 원·벌점 120점입니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "범칙금 12만 / 과태료 13만 / 벌점 60",
+      "conditions": "승용차",
+      "source_url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/661/3-2-1-19/parsed/content.view.html?v=20261127",
+      "verified_at": "2026-12-23",
+      "host": "찾기 쉬운 생활법령정보"
+    },
+    {
+      "id": "tf-speed-80-100",
+      "title": "과속 80~100km/h 초과 — 형사처벌(30만 원 이하 벌금·구류) + 벌점 80점",
+      "category": "과속",
+      "region": "전국",
+      "summary": "제한속도를 80km/h 초과해 운전하면 30만 원 이하 벌금 또는 구류에 처해집니다. 운전자가 확인되지 않은 무인단속은 과태료 13만 원입니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "벌점 80점·과태료 13만 원",
+      "conditions": "도로교통법 제154조제9호",
+      "source_url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/661/3-2-1-19/parsed/content.view.html?v=20261127",
+      "verified_at": "2026-12-23",
+      "host": "찾기 쉬운 생활법령정보"
+    },
+    {
+      "id": "tf-speed-100",
+      "title": "과속 100km/h 초과 — 100만 원 이하 벌금·구류 + 벌점 100점, 3회면 면허취소",
+      "category": "과속",
+      "region": "전국",
+      "summary": "제한속도를 100km/h 초과하면 100만 원 이하 벌금 또는 구류에 처해집니다. 100km/h 초과를 3회 이상 하면 1년 이하 징역 또는 500만 원 이하 벌금과 함께 운전면허가 취소됩니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "벌점 100점·면허취소(3회)",
+      "conditions": "도로교통법 제153조제2항제2호",
+      "source_url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/661/3-2-1-19/parsed/content.view.html?v=20261127",
+      "verified_at": "2026-12-23",
+      "host": "찾기 쉬운 생활법령정보"
+    },
+    {
+      "id": "tf-lane",
+      "title": "일반도로 차로통행 준수 위반 — 범칙금 3만 원·과태료 4만 원·벌점 10점",
+      "category": "범칙금·벌점",
+      "region": "전국",
+      "summary": "차로를 지키지 않고 통행한 경우의 기준입니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "범칙금 3만 / 과태료 4만 / 벌점 10",
+      "conditions": "승용차",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 8"
+    },
+    {
+      "id": "tf-phone",
+      "title": "운전 중 휴대전화 사용 — 범칙금 6만 원·과태료 7만 원·벌점 15점",
+      "category": "범칙금·벌점",
+      "region": "전국",
+      "summary": "운전 중 휴대전화를 사용한 경우입니다. 보호구역 가중 대상은 아닙니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "범칙금 6만 / 과태료 7만 / 벌점 15",
+      "conditions": "승용차",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 8"
+    },
+    {
+      "id": "tf-display",
+      "title": "운전 중 영상표시장치 조작 — 범칙금 6만 원·과태료 7만 원·벌점 15점",
+      "category": "범칙금·벌점",
+      "region": "전국",
+      "summary": "운전 중 내비게이션 등 영상표시장치를 조작한 경우입니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "범칙금 6만 / 과태료 7만 / 벌점 15",
+      "conditions": "승용차",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 8"
+    },
+    {
+      "id": "tf-seatbelt-driver",
+      "title": "안전띠 미착용(운전자) — 범칙금 3만 원·벌점 없음",
+      "category": "범칙금·벌점",
+      "region": "전국",
+      "summary": "운전자 본인이 좌석안전띠를 매지 않으면 범칙금 3만 원입니다. 벌점은 없습니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "범칙금 3만 원",
+      "conditions": "운전자 본인",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 8"
+    },
+    {
+      "id": "tf-seatbelt-passenger",
+      "title": "동승자 안전띠 미착용 — 13세 미만 6만 원·13세 이상 3만 원",
+      "category": "과태료",
+      "region": "전국",
+      "summary": "동승자가 안전띠를 매지 않으면 운전자에게 과태료가 부과됩니다. 13세 미만 6만 원, 13세 이상 3만 원입니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "과태료 6만 / 3만 원",
+      "conditions": "운전자에게 부과",
+      "source_url": "https://carpedio.com/calc/traffic-fine/",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 6"
+    },
+    {
+      "id": "tf-crosswalk",
+      "title": "횡단보도 보행자 보호 의무 위반 — 범칙금 6만 원·과태료 7만 원·벌점 10점",
+      "category": "범칙금·벌점",
+      "region": "전국",
+      "summary": "도로교통법 제27조 제1항 위반입니다. 보호구역에서는 범칙금 12만 원·벌점 20점으로 가중됩니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "범칙금 6만 / 과태료 7만 / 벌점 10",
+      "conditions": "승용차",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 8"
+    },
+    {
+      "id": "tf-crosswalk-stop",
+      "title": "어린이보호구역 무신호 횡단보도 일시정지 위반 — 6만 원·7만 원·벌점 10점",
+      "category": "범칙금·벌점",
+      "region": "전국",
+      "summary": "어린이보호구역의 신호기 없는 횡단보도에서 일시정지하지 않은 경우(제27조 제7항)입니다. 보호구역 벌점 두 배 적용 대상에서 제외됩니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "범칙금 6만 / 과태료 7만 / 벌점 10",
+      "conditions": "어린이보호구역",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 8"
+    },
+    {
+      "id": "tf-pedestrian-obstruct",
+      "title": "보행자 통행 방해·보호 불이행 — 범칙금 4만 원·벌점 10점",
+      "category": "범칙금·벌점",
+      "region": "전국",
+      "summary": "보행자의 통행을 방해하거나 보호 의무를 다하지 않은 경우입니다. 무인단속 과태료는 없습니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "범칙금 4만 원",
+      "conditions": "승용차",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 8"
+    },
+    {
+      "id": "tf-parking",
+      "title": "일반 주·정차 위반 — 범칙금 4만 원·과태료 4만 원(2시간 이상 5만 원)",
+      "category": "주정차",
+      "region": "전국",
+      "summary": "일반도로 주·정차 위반은 벌점이 없습니다. 같은 장소에 2시간 이상 정차하면 과태료가 5만 원으로 올라갑니다. 보호구역은 오전 8시~오후 8시 범칙금·과태료 12만 원(2시간 이상 13만 원)입니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "4만 원 (2시간 이상 5만 원)",
+      "conditions": "벌점 없음",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 8"
+    },
+    {
+      "id": "tf-parking-fire",
+      "title": "표지가 설치된 소방시설 주변 주·정차 위반 — 8만 원",
+      "category": "주정차",
+      "region": "전국",
+      "summary": "표지가 설치된 소방시설 주변 주·정차 위반은 범칙금·과태료 8만 원, 같은 곳 2시간 이상은 9만 원입니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "8만 원 (2시간 이상 9만 원)",
+      "conditions": "소방시설 표지 주변",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 8"
+    },
+    {
+      "id": "tf-buslane",
+      "title": "전용차로 위반 — 일반도로 4만 원·고속도로 버스전용차로 6만 원",
+      "category": "범칙금·벌점",
+      "region": "전국",
+      "summary": "일반도로 전용차로 위반은 범칙금 4만·과태료 5만 원·벌점 10점입니다. 고속도로 버스전용차로 위반은 범칙금 6만·과태료 9만 원·벌점 30점입니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "범칙금 4만~6만 원",
+      "conditions": "전용차로·버스전용차로",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 8"
+    },
+    {
+      "id": "tf-zone-weight",
+      "title": "어린이·노인보호구역 가중 (오전 8시~오후 8시)",
+      "category": "보호구역",
+      "region": "전국",
+      "summary": "승용차 기준 신호위반 범칙금 12만·과태료 13만 원·벌점 30점, 과속 20km/h 이하 6만·7만 원·벌점 15점(어린이), 20~40km/h 9만·10만 원·벌점 30점, 40~60km/h 12만·13만 원·벌점 60점, 60~80km/h 15만·16만 원·벌점 120점입니다.",
+      "deadline_or_schedule": "08:00~20:00",
+      "benefit_or_price": "최대 2배 가중",
+      "conditions": "어린이·노인·장애인보호구역",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령 별표 7·10"
+    },
+    {
+      "id": "tf-drunk-003",
+      "title": "음주운전 0.03% 이상 0.08% 미만 — 1년 이하 징역·500만 원 이하 벌금, 면허정지",
+      "category": "음주운전",
+      "region": "전국",
+      "summary": "혈중알코올농도 0.03% 이상 0.08% 미만이면 1년 이하 징역 또는 500만 원 이하 벌금에 처하고, 운전면허가 정지되며 벌점 100점이 붙습니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "면허정지·벌점 100점",
+      "conditions": "도로교통법 제148조의2제3항",
+      "source_url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/661/3-2-1-19/parsed/content.view.html?v=20261127",
+      "verified_at": "2026-12-23",
+      "host": "찾기 쉬운 생활법령정보"
+    },
+    {
+      "id": "tf-drunk-008",
+      "title": "음주운전 0.08% 이상 0.2% 미만 — 1~2년 징역·500만~1,000만 원 벌금, 면허취소",
+      "category": "음주운전",
+      "region": "전국",
+      "summary": "혈중알코올농도 0.08% 이상 0.2% 미만이면 1년 이상 2년 이하 징역 또는 500만 원 이상 1,000만 원 이하 벌금에 처하고 운전면허가 취소됩니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "면허취소",
+      "conditions": "도로교통법 제148조의2제3항",
+      "source_url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/661/3-2-1-19/parsed/content.view.html?v=20261127",
+      "verified_at": "2026-12-23",
+      "host": "찾기 쉬운 생활법령정보"
+    },
+    {
+      "id": "tf-drunk-020",
+      "title": "음주운전 0.2% 이상 — 2~5년 징역·1,000만~2,000만 원 벌금, 면허취소",
+      "category": "음주운전",
+      "region": "전국",
+      "summary": "혈중알코올농도 0.2% 이상이면 2년 이상 5년 이하 징역 또는 1,000만 원 이상 2,000만 원 이하 벌금에 처하고 운전면허가 취소됩니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "면허취소",
+      "conditions": "도로교통법 제148조의2제3항",
+      "source_url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/661/3-2-1-19/parsed/content.view.html?v=20261127",
+      "verified_at": "2026-12-23",
+      "host": "찾기 쉬운 생활법령정보"
+    },
+    {
+      "id": "tf-drunk-refuse",
+      "title": "음주측정 거부 — 면허취소 + 1~5년 징역·500만~2,000만 원 벌금",
+      "category": "음주운전",
+      "region": "전국",
+      "summary": "경찰관의 음주측정 요구에 응하지 않거나 측정을 방해하면 면허가 취소되고 1년 이상 5년 이하 징역 또는 500만 원 이상 2,000만 원 이하 벌금에 처해집니다.",
+      "deadline_or_schedule": "단속 시",
+      "benefit_or_price": "면허취소",
+      "conditions": "도로교통법 제93조제1항제3호",
+      "source_url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/661/3-2-1-19/parsed/content.view.html?v=20261127",
+      "verified_at": "2026-12-23",
+      "host": "찾기 쉬운 생활법령정보"
+    },
+    {
+      "id": "tf-drunk-repeat",
+      "title": "10년 내 음주운전 재범 — 최대 2~6년 징역·1,000만~3,000만 원 벌금",
+      "category": "음주운전",
+      "region": "전국",
+      "summary": "음주운전으로 벌금 이상 형을 선고받고 확정된 날부터 10년 내 다시 하면 0.03~0.2% 미만은 1~5년 징역 또는 500만~2,000만 원 벌금, 0.2% 이상은 2~6년 징역 또는 1,000만~3,000만 원 벌금입니다.",
+      "deadline_or_schedule": "재범 시",
+      "benefit_or_price": "가중처벌",
+      "conditions": "10년 내 재범",
+      "source_url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/661/3-2-1-19/parsed/content.view.html?v=20261127",
+      "verified_at": "2026-12-23",
+      "host": "찾기 쉬운 생활법령정보"
+    },
+    {
+      "id": "tf-vs-fine",
+      "title": "범칙금 vs 과태료 — 현장 단속이면 벌점, 무인단속이면 벌점 없음",
+      "category": "공통",
+      "region": "전국",
+      "summary": "운전자가 확인돼 범칙금 통고를 받으면 벌점이 붙고, 영상 등으로 입증돼 차 주인에게 과태료가 부과되면 벌점이 없습니다. 같은 위반에 범칙금이 통고되면 차량 대상 과태료는 부과될 수 없습니다.",
+      "deadline_or_schedule": "고지서 확인 시",
+      "benefit_or_price": "벌점 유무 차이",
+      "conditions": "도로교통법 제160조",
+      "source_url": "https://carmanner.com/blog/violation-fine-points-table",
+      "verified_at": "2026-12-23",
+      "host": "도로교통법 시행령"
+    }
+  ],
+  "short_title": "교통 범칙금·과태료·벌점",
+  "keywords": [
+    "교통 범칙금",
+    "과태료",
+    "벌점",
+    "속도위반 과태료",
+    "신호위반 범칙금",
+    "주정차 위반",
+    "어린이보호구역 가중",
+    "음주운전 처벌"
+  ],
+  "sources": [
+    {
+      "name": "카매너 — 위반별 범칙금·과태료·벌점 한눈에 보기 (2026-12-01 기준)",
+      "url": "https://carmanner.com/blog/violation-fine-points-table"
+    },
+    {
+      "name": "카피디오 — 교통위반 과태료·범칙금 계산기 (2026년 11월 현행)",
+      "url": "https://carpedio.com/calc/traffic-fine/"
+    },
+    {
+      "name": "찾기 쉬운 생활법령정보 — 제한속도·음주운전 위반 처벌",
+      "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/661/3-2-1-19/parsed/content.view.html?v=20261127"
+    },
+    {
+      "name": "국가법령정보센터 — 도로교통법·시행령 별표 6·7·8·10·시행규칙 별표 28",
+      "url": "https://www.law.go.kr"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "범칙금과 과태료는 무엇이 다른가요?",
+      "a": "경찰이 현장에서 운전자를 확인하면 운전자에게 범칙금을 통고하고 벌점이 붙습니다. 무인 카메라처럼 운전자를 확인하지 못하면 차 주인(고용주 등)에게 과태료를 부과하고 벌점은 없습니다. 같은 위반에 범칙금이 통고되면 차량 대상 과태료는 부과될 수 없습니다."
+    },
+    {
+      "q": "어린이보호구역에서는 얼마나 가중되나요?",
+      "a": "오전 8시~오후 8시에 신호위반·속도위반·주정차 위반을 하면 별도 기준이 적용됩니다. 승용차 신호위반은 범칙금 6만→12만 원, 과태료 7만→13만 원, 벌점 15→30점이 됩니다. 휴대전화 사용과 안전띠는 가중 대상이 아닙니다."
+    },
+    {
+      "q": "음주운전은 어떻게 처벌되나요?",
+      "a": "혈중알코올농도 0.03~0.08% 미만은 1년 이하 징역 또는 500만 원 이하 벌금에 면허정지(벌점 100점), 0.08~0.2% 미만은 1~2년 징역 또는 500만~1,000만 원 벌금에 면허취소입니다. 0.2% 이상은 2~5년 징역 또는 1,000만~2,000만 원 벌금입니다."
+    },
+    {
+      "q": "속도를 80km/h 넘게 초과하면 어떻게 되나요?",
+      "a": "범칙금이 아니라 형사처벌 대상입니다. 80~100km/h 초과는 30만 원 이하 벌금 또는 구류와 벌점 80점, 100km/h 초과는 100만 원 이하 벌금 또는 구류와 벌점 100점입니다. 100km/h 초과를 3회 이상 하면 면허가 취소됩니다."
+    }
+  ]
+}

@@ -295,7 +295,7 @@
 ## 공공기관·지자체 무료 이벤트·퀴즈 마감 피드 (public-events-quizzes)
 
 - 설명: 공공기관·지자체·지역방송이 진행 중인 퀴즈·설문·투표·댓글 이벤트의 마감일, 경품, 참여 조건과 확인된 정답을 정리한 피드입니다. 개인정보는 담지 않습니다.
-- 갱신: 2026-12-24T05:34:33+09:00 · 항목 46건 · schema v1.0
+- 갱신: 2026-12-25T05:31:25+09:00 · 항목 49건 · schema v1.0
 - JSON: https://big-storage.github.io/kr-data-hub/api/v1/public-events-quizzes.json · CSV: https://big-storage.github.io/kr-data-hub/data/public-events-quizzes.csv · 페이지: https://big-storage.github.io/kr-data-hub/datasets/public-events-quizzes/
 - 출처 정책: 모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.
 
@@ -642,6 +642,24 @@
    - 혜택·가격: 모바일 상품권 5,000원 상당 10명
    - 조건: 참여 조건·정답은 공지 원문 확인
    - 출처: https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=384 (확인 2026-12-23)
+47. SK브로드밴드 「B world 리뉴얼 경품 이벤트(EVENT 1)」 [퀴즈/설문 / 전국]
+   - 요약: SK브로드밴드 「B world 리뉴얼 경품 이벤트(EVENT 1)」 — 경품: 맥북 에어 M5(512G) 1명·다이슨 에어랩 2명·네이버페이 5만원 30명·배민 3만원 73명 = 106명(발표 2027-01 초)
+   - 기간·일정: 기간 2026-12-03~12-31
+   - 혜택·가격: 맥북 에어 M5(512G) 1명·다이슨 에어랩 2명·네이버페이 5만원 30명·배민 3만원 73명 = 106명(발표 2027-01 초)
+   - 조건: 참여 조건·정답은 공지 원문 확인
+   - 출처: https://www.bworld.co.kr/benefit/event/bworld-renewal-entry (확인 2026-12-24)
+48. 지식재산처·한국지식재산보호원 「위조상품 확인 서비스 시범운영 이벤트」 [퀴즈/설문 / 전국]
+   - 요약: 지식재산처·한국지식재산보호원 「위조상품 확인 서비스 시범운영 이벤트」 — 경품: 투썸플레이스 5,000원권 100명(경품 발송 12월 말/종료 후 2주 내, 운영사 플락)
+   - 기간·일정: 기간 2026-12-21~12-27(폼 안내 12-14~27)
+   - 혜택·가격: 투썸플레이스 5,000원권 100명(경품 발송 12월 말/종료 후 2주 내, 운영사 플락)
+   - 조건: 참여 조건·정답은 공지 원문 확인
+   - 출처: https://docs.google.com/forms/d/e/1FAIpQLScxu1foz7vngWo5Lnc8kBQPL3QYOeDzvyoKMpp3FMWzRPANog/viewform (확인 2026-12-24)
+49. 한국만화영상진흥원 「2027년 한국만화영상진흥원 SNS에 바라는 점은?」 [퀴즈/설문 / 전국]
+   - 요약: 한국만화영상진흥원 「2027년 한국만화영상진흥원 SNS에 바라는 점은?」 — 경품: 아메리카노 커피 쿠폰 20명 추첨 · 발표 2026-12-29 개별 안내
+   - 기간·일정: 기간 2026-12-17 13:00~12-28 00:00(이벤트 12/21~27)
+   - 혜택·가격: 아메리카노 커피 쿠폰 20명 추첨 · 발표 2026-12-29 개별 안내
+   - 조건: 참여 조건·정답은 공지 원문 확인
+   - 출처: https://form.naver.com/response/OpDyFxnDr2 (확인 2026-12-24)
 
 ### 자주 묻는 질문
 - Q: 지금 참여할 수 있는 공공기관 이벤트는 어떻게 고르나요?
@@ -1732,7 +1750,7 @@
 ## 식약처·소비자원 제품 리콜·위해정보 요약 DB (consumer-recalls-safety)
 
 - 설명: 식품의약품안전처 회수·판매중지 공고, 소비자24 리콜뉴스, 산업통상부·국토교통부 리콜 정보 가운데 2026년 11~12월 최근 공개분을 제품명·업체·바코드·사유와 함께 정리했습니다.
-- 갱신: 2026-12-22T18:40:08+09:00 · 항목 26건 · schema v1.0
+- 갱신: 2026-12-25T05:31:25+09:00 · 항목 27건 · schema v1.0
 - JSON: https://big-storage.github.io/kr-data-hub/api/v1/consumer-recalls-safety.json · CSV: https://big-storage.github.io/kr-data-hub/data/consumer-recalls-safety.csv · 페이지: https://big-storage.github.io/kr-data-hub/datasets/consumer-recalls-safety/
 - 출처 정책: 모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.
 
@@ -1925,6 +1943,13 @@
    - 조건: 상세 제품·조치 내용은 소비자24 원문 확인
    - host: 식품의약품안전처
    - 출처: https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsView.do?recallNewsIdx=711&page=1&row=10&column=&search= (확인 2026-12-22)
+27. 알레르기 유발물질 미표시 ‘절임식품’ 회수 조치 [소비자24 리콜뉴스 / 전국]
+   - 요약: 식품의약품안전처가 2026-12-24 공개한 리콜뉴스.
+   - 기간·일정: 2026-12-24 공고
+   - 혜택·가격: 리콜·회수 조치 안내
+   - 조건: 상세 제품·조치 내용은 소비자24 원문 확인
+   - host: 식품의약품안전처
+   - 출처: https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsView.do?recallNewsIdx=725&page=1&row=10&column=&search= (확인 2026-12-25)
 
 ### 자주 묻는 질문
 - Q: 회수 등급 1등급과 3등급은 어떻게 다른가요?

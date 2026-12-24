@@ -13,7 +13,7 @@
       "name": "출처 표기 시 인용·가공 가능",
       "identifier": "CC-BY-4.0"
     },
-    "x-generated-at": "2026-12-24T05:35:33+09:00"
+    "x-generated-at": "2026-12-25T05:32:14+09:00"
   },
   "servers": [
     {
@@ -229,7 +229,7 @@
         ],
         "responses": {
           "200": {
-            "description": "46건 스냅샷 (2026-12-24T05:34:33+09:00)",
+            "description": "49건 스냅샷 (2026-12-25T05:31:25+09:00)",
             "content": {
               "application/json": {
                 "schema": {
@@ -239,8 +239,8 @@
             }
           }
         },
-        "x-item-count": 46,
-        "x-updated-at": "2026-12-24T05:34:33+09:00"
+        "x-item-count": 49,
+        "x-updated-at": "2026-12-25T05:31:25+09:00"
       }
     },
     "/api/v1/housing-subscriptions.json": {
@@ -397,7 +397,7 @@
         ],
         "responses": {
           "200": {
-            "description": "26건 스냅샷 (2026-12-22T18:40:08+09:00)",
+            "description": "27건 스냅샷 (2026-12-25T05:31:25+09:00)",
             "content": {
               "application/json": {
                 "schema": {
@@ -407,8 +407,8 @@
             }
           }
         },
-        "x-item-count": 26,
-        "x-updated-at": "2026-12-22T18:40:08+09:00"
+        "x-item-count": 27,
+        "x-updated-at": "2026-12-25T05:31:25+09:00"
       }
     },
     "/api/v1/yearend-tax-guide-kr.json": {

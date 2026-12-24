@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-23T05:32:51+09:00",
-  "date": "2026-12-23",
+  "checked_at": "2026-12-24T05:34:33+09:00",
+  "date": "2026-12-24",
   "watch": [
     {
       "name": "소비자24 리콜뉴스 (파서: 새 리콜 공고 추출)",
       "url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do",
-      "status": "error",
-      "error": "<urlopen error timed out>"
+      "status": "ok",
+      "changed": true
     },
     {
       "name": "식품안전나라 회수·판매중지 (변화 감지용)",
       "url": "https://impfood.mfds.go.kr/CFCFF01F01/",
-      "status": "error",
-      "error": "<urlopen error timed out>"
+      "status": "ok",
+      "changed": true
     },
     {
       "name": "응급의료포털 달빛어린이병원 (변화 감지용)",
@@ -29,14 +29,14 @@
     {
       "name": "국세청 보도자료 — 연말정산 일괄제공 안내 (변화 감지용)",
       "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1356610",
-      "status": "error",
-      "error": "<urlopen error timed out>"
+      "status": "ok",
+      "changed": true
     },
     {
       "name": "코레일 승차권예매 (변화 감지용)",
       "url": "https://www.letskorail.com",
       "status": "ok",
-      "changed": false
+      "changed": true
     },
     {
       "name": "한국천문연구원 2027년 달력자료 (변화 감지용)",
@@ -65,8 +65,8 @@
     {
       "name": "국민건강보험공단 일반건강검진 안내 (변화 감지용)",
       "url": "https://www.nhis.or.kr/nhis/healthin/retrieveMyHealthCareInfo.do",
-      "status": "ok",
-      "changed": false
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "넷플릭스 고객센터 (변화 감지용)",
@@ -87,24 +87,85 @@
       "changed": false
     },
     {
+      "name": "국세청 세무일정 2027년 (변화 감지용)",
+      "url": "https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=&taxMonth=&taxYear=2027",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "최저임금위원회 연도별 결정현황 (변화 감지용)",
+      "url": "http://minimumwage.go.kr/minWage/policy/decisionMain.do",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "4대사회보험 정보연계센터 모의계산 (변화 감지용)",
+      "url": "https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do",
+      "status": "error",
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "name": "한국전력 연료비조정단가 공지 (변화 감지용)",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2759",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "우체국 소포 요금안내 (변화 감지용)",
+      "url": "https://parcel.epost.go.kr/parcel/use_guide/charge_1.jsp",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "숲나들e 추첨 이용안내 (변화 감지용)",
+      "url": "https://www.foresttrip.go.kr/rep/drlts/drltsUseGdnc.do",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "외교부 여권안내 수수료 (변화 감지용)",
+      "url": "https://passport.go.kr/home/kor/contents.do?menuPos=41",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "찾기 쉬운 생활법령정보 교통 위반 처벌 (변화 감지용)",
+      "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/661/3-2-1-19/parsed/content.view.html?v=20261127",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "TS한국교통안전공단 자동차검사 (변화 감지용)",
+      "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=01010101",
+      "status": "ok",
+      "changed": false
+    },
+    {
+      "name": "서울시 물가정보 쓰레기봉투 (변화 감지용)",
+      "url": "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200015",
+      "status": "ok",
+      "changed": false
+    },
+    {
       "name": "오늘 이벤트 노트",
-      "url": "/workspace/scheduled-actions/📋-오늘의-이벤트-리스트업/notes-2026-12-23.md",
+      "url": "/workspace/scheduled-actions/📋-오늘의-이벤트-리스트업/notes-2026-12-24.md",
       "status": "missing"
     }
   ],
   "added": {
-    "public-events-quizzes": 0
+    "consumer-recalls-safety": 0,
+    "public-events-quizzes": 1
   },
   "errors": [],
-  "parsed_local_items": 16,
+  "parsed_local_items": 8,
   "build": {
     "returncode": 0,
-    "stdout": "items  updated=2026-12-22T18:40:08+09:00\n  yearend-tax-guide-kr          18 items  updated=2026-12-22T22:30:00+09:00\n  kr-rail-highway-info          19 items  updated=2026-12-22T22:30:00+09:00\n  kr-holidays-2027              23 items  updated=2026-12-22T22:30:00+09:00\n  kr-savings-rates              24 items  updated=2026-12-22T22:30:00+09:00\n  kr-parking-rates              23 items  updated=2026-12-22T22:30:00+09:00\n  kr-transit-passes             20 items  updated=2026-12-22T22:30:00+09:00\n  kr-health-checkups            23 items  updated=2026-12-22T22:30:00+09:00\n  kr-subscription-plans         23 items  updated=2026-12-22T22:30:00+09:00\n  kr-winter-resorts             15 items  updated=2026-12-22T22:30:00+09:00\n  kr-exam-schedules-2027        23 items  updated=2026-12-22T22:30:00+09:00",
+    "stdout": "ems  updated=2026-12-22T22:30:00+09:00\n  kr-tax-calendar-2027          28 items  updated=2026-12-23T23:59:00+09:00\n  kr-minimum-wage-2027          19 items  updated=2026-12-23T23:59:00+09:00\n  kr-social-insurance-rates     22 items  updated=2026-12-23T23:59:00+09:00\n  kr-electricity-gas-rates      23 items  updated=2026-12-23T23:59:00+09:00\n  kr-parcel-postal-rates        23 items  updated=2026-12-23T23:59:00+09:00\n  kr-national-recreation-forests  23 items  updated=2026-12-23T23:59:00+09:00\n  kr-passport-guide             25 items  updated=2026-12-23T23:59:00+09:00\n  kr-traffic-fines              28 items  updated=2026-12-23T23:59:00+09:00\n  kr-car-inspection             19 items  updated=2026-12-23T23:59:00+09:00\n  kr-waste-disposal-guide       24 items  updated=2026-12-23T23:59:00+09:00",
     "stderr": ""
   },
   "git": {
     "changed": true,
-    "commit": " create mode 100644 api/v1/history/2026-12-23/youth-welfare-grants.json",
+    "commit": " create mode 100644 api/v1/history/2026-12-24/youth-welfare-grants.json",
     "push": "fatal: unable to access 'https://github.com/big-storage/kr-data-hub.git/': The requested URL returned error: 403"
   }
 }

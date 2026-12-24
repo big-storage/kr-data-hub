@@ -2,10 +2,10 @@
   "dataset": "public-events-quizzes",
   "title": "공공기관·지자체 무료 이벤트·퀴즈 마감 피드",
   "description": "공공기관·지자체·지역방송이 진행 중인 퀴즈·설문·투표·댓글 이벤트의 마감일, 경품, 참여 조건과 확인된 정답을 정리한 피드입니다. 개인정보는 담지 않습니다.",
-  "updated_at": "2026-12-24T05:34:33+09:00",
+  "updated_at": "2026-12-25T05:31:25+09:00",
   "source_policy": "모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.",
   "schema_version": "1.0",
-  "item_count": 46,
+  "item_count": 49,
   "items": [
     {
       "id": "kepco-quiz-2nd",
@@ -642,6 +642,45 @@
       "conditions": "참여 조건·정답은 공지 원문 확인",
       "source_url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=384",
       "verified_at": "2026-12-23",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-9195d0a9",
+      "title": "SK브로드밴드 「B world 리뉴얼 경품 이벤트(EVENT 1)」",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "SK브로드밴드 「B world 리뉴얼 경품 이벤트(EVENT 1)」 — 경품: 맥북 에어 M5(512G) 1명·다이슨 에어랩 2명·네이버페이 5만원 30명·배민 3만원 73명 = 106명(발표 2027-01 초)",
+      "deadline_or_schedule": "기간 2026-12-03~12-31",
+      "benefit_or_price": "맥북 에어 M5(512G) 1명·다이슨 에어랩 2명·네이버페이 5만원 30명·배민 3만원 73명 = 106명(발표 2027-01 초)",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://www.bworld.co.kr/benefit/event/bworld-renewal-entry",
+      "verified_at": "2026-12-24",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-f3b8b722",
+      "title": "지식재산처·한국지식재산보호원 「위조상품 확인 서비스 시범운영 이벤트」",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "지식재산처·한국지식재산보호원 「위조상품 확인 서비스 시범운영 이벤트」 — 경품: 투썸플레이스 5,000원권 100명(경품 발송 12월 말/종료 후 2주 내, 운영사 플락)",
+      "deadline_or_schedule": "기간 2026-12-21~12-27(폼 안내 12-14~27)",
+      "benefit_or_price": "투썸플레이스 5,000원권 100명(경품 발송 12월 말/종료 후 2주 내, 운영사 플락)",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://docs.google.com/forms/d/e/1FAIpQLScxu1foz7vngWo5Lnc8kBQPL3QYOeDzvyoKMpp3FMWzRPANog/viewform",
+      "verified_at": "2026-12-24",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-6acae41a",
+      "title": "한국만화영상진흥원 「2027년 한국만화영상진흥원 SNS에 바라는 점은?」",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "한국만화영상진흥원 「2027년 한국만화영상진흥원 SNS에 바라는 점은?」 — 경품: 아메리카노 커피 쿠폰 20명 추첨 · 발표 2026-12-29 개별 안내",
+      "deadline_or_schedule": "기간 2026-12-17 13:00~12-28 00:00(이벤트 12/21~27)",
+      "benefit_or_price": "아메리카노 커피 쿠폰 20명 추첨 · 발표 2026-12-29 개별 안내",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://form.naver.com/response/OpDyFxnDr2",
+      "verified_at": "2026-12-24",
       "feed_source": "local-quiz-notes"
     }
   ],

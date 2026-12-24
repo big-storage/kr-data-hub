@@ -3,7 +3,7 @@
   "title": "식약처·소비자원 제품 리콜·위해정보 요약 DB",
   "short_title": "리콜·안전",
   "description": "식품의약품안전처 회수·판매중지 공고, 소비자24 리콜뉴스, 산업통상부·국토교통부 리콜 정보 가운데 2026년 11~12월 최근 공개분을 제품명·업체·바코드·사유와 함께 정리했습니다.",
-  "updated_at": "2026-12-22T18:40:08+09:00",
+  "updated_at": "2026-12-25T05:31:25+09:00",
   "schema_version": "1.0",
   "keywords": [
     "리콜",
@@ -397,7 +397,21 @@
       "verified_at": "2026-12-22",
       "host": "식품의약품안전처",
       "recall_idx": "711"
+    },
+    {
+      "id": "c24-recall-725",
+      "title": "알레르기 유발물질 미표시 ‘절임식품’ 회수 조치",
+      "category": "소비자24 리콜뉴스",
+      "region": "전국",
+      "summary": "식품의약품안전처가 2026-12-24 공개한 리콜뉴스.",
+      "deadline_or_schedule": "2026-12-24 공고",
+      "benefit_or_price": "리콜·회수 조치 안내",
+      "conditions": "상세 제품·조치 내용은 소비자24 원문 확인",
+      "source_url": "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsView.do?recallNewsIdx=725&page=1&row=10&column=&search=",
+      "verified_at": "2026-12-25",
+      "host": "식품의약품안전처",
+      "recall_idx": "725"
     }
   ],
-  "item_count": 26
+  "item_count": 27
 }
