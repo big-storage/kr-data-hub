@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-24T05:34:33+09:00",
-  "date": "2026-12-24",
+  "checked_at": "2026-12-25T05:31:25+09:00",
+  "date": "2026-12-25",
   "watch": [
     {
       "name": "소비자24 리콜뉴스 (파서: 새 리콜 공고 추출)",
@@ -65,8 +65,8 @@
     {
       "name": "국민건강보험공단 일반건강검진 안내 (변화 감지용)",
       "url": "https://www.nhis.or.kr/nhis/healthin/retrieveMyHealthCareInfo.do",
-      "status": "error",
-      "error": "<urlopen error timed out>"
+      "status": "ok",
+      "changed": true
     },
     {
       "name": "넷플릭스 고객센터 (변화 감지용)",
@@ -96,7 +96,7 @@
       "name": "최저임금위원회 연도별 결정현황 (변화 감지용)",
       "url": "http://minimumwage.go.kr/minWage/policy/decisionMain.do",
       "status": "ok",
-      "changed": false
+      "changed": true
     },
     {
       "name": "4대사회보험 정보연계센터 모의계산 (변화 감지용)",
@@ -108,19 +108,19 @@
       "name": "한국전력 연료비조정단가 공지 (변화 감지용)",
       "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2759",
       "status": "ok",
-      "changed": false
+      "changed": true
     },
     {
       "name": "우체국 소포 요금안내 (변화 감지용)",
       "url": "https://parcel.epost.go.kr/parcel/use_guide/charge_1.jsp",
       "status": "ok",
-      "changed": false
+      "changed": true
     },
     {
       "name": "숲나들e 추첨 이용안내 (변화 감지용)",
       "url": "https://www.foresttrip.go.kr/rep/drlts/drltsUseGdnc.do",
       "status": "ok",
-      "changed": false
+      "changed": true
     },
     {
       "name": "외교부 여권안내 수수료 (변화 감지용)",
@@ -148,16 +148,16 @@
     },
     {
       "name": "오늘 이벤트 노트",
-      "url": "/workspace/scheduled-actions/📋-오늘의-이벤트-리스트업/notes-2026-12-24.md",
+      "url": "/workspace/scheduled-actions/📋-오늘의-이벤트-리스트업/notes-2026-12-25.md",
       "status": "missing"
     }
   ],
   "added": {
-    "consumer-recalls-safety": 0,
-    "public-events-quizzes": 1
+    "consumer-recalls-safety": 1,
+    "public-events-quizzes": 3
   },
   "errors": [],
-  "parsed_local_items": 8,
+  "parsed_local_items": 4,
   "build": {
     "returncode": 0,
     "stdout": "ems  updated=2026-12-22T22:30:00+09:00\n  kr-tax-calendar-2027          28 items  updated=2026-12-23T23:59:00+09:00\n  kr-minimum-wage-2027          19 items  updated=2026-12-23T23:59:00+09:00\n  kr-social-insurance-rates     22 items  updated=2026-12-23T23:59:00+09:00\n  kr-electricity-gas-rates      23 items  updated=2026-12-23T23:59:00+09:00\n  kr-parcel-postal-rates        23 items  updated=2026-12-23T23:59:00+09:00\n  kr-national-recreation-forests  23 items  updated=2026-12-23T23:59:00+09:00\n  kr-passport-guide             25 items  updated=2026-12-23T23:59:00+09:00\n  kr-traffic-fines              28 items  updated=2026-12-23T23:59:00+09:00\n  kr-car-inspection             19 items  updated=2026-12-23T23:59:00+09:00\n  kr-waste-disposal-guide       24 items  updated=2026-12-23T23:59:00+09:00",
@@ -165,7 +165,7 @@
   },
   "git": {
     "changed": true,
-    "commit": " create mode 100644 api/v1/history/2026-12-24/youth-welfare-grants.json",
-    "push": "fatal: unable to access 'https://github.com/big-storage/kr-data-hub.git/': The requested URL returned error: 403"
+    "commit": " create mode 100644 api/v1/history/2026-12-25/youth-welfare-grants.json",
+    "push": "ok"
   }
 }
