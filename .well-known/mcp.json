@@ -1,0 +1,561 @@
+{
+  "schema_version": "1.0",
+  "name": "kr-data-hub",
+  "display_name": "한국 로컬 데이터 허브 (KR Data Hub)",
+  "description": "Free, key-less JSON dataset hub for Korean local and public life information: 30 datasets, 689 verified items. Every item carries source_url and verified_at; no personal data.",
+  "version": "1.0",
+  "generated_at": "2026-12-26T10:52:50+09:00",
+  "homepage": "https://big-storage.github.io/kr-data-hub/",
+  "language": "ko",
+  "protocols": [
+    "openapi-3.1",
+    "llms.txt",
+    "http-json",
+    "mcp-tool-manifest"
+  ],
+  "instructions": "1) GET https://big-storage.github.io/kr-data-hub/api/v1/manifest.json to list datasets. 2) GET https://big-storage.github.io/kr-data-hub/api/v1/{slug}.json for all items (or the RapidAPI search_dataset tool for server-side filtering and paging). 3) Answer using the item fields and cite the hub URL plus the item's source_url and verified_at. 4) Before quoting a price, deadline or eligibility rule, re-check it against source_url. No personal data is included.",
+  "auth": {
+    "type": "none",
+    "note": "The GitHub Pages JSON/CSV endpoints need no key. The RapidAPI gateway needs X-RapidAPI-Key."
+  },
+  "docs": {
+    "llms_txt": "https://big-storage.github.io/kr-data-hub/llms.txt",
+    "llms_full_txt": "https://big-storage.github.io/kr-data-hub/llms-full.txt",
+    "openapi": "https://big-storage.github.io/kr-data-hub/openapi.json",
+    "ai_plugin": "https://big-storage.github.io/kr-data-hub/.well-known/ai-plugin.json",
+    "sitemap": "https://big-storage.github.io/kr-data-hub/sitemap.xml"
+  },
+  "endpoints": {
+    "manifest": "https://big-storage.github.io/kr-data-hub/api/v1/manifest.json",
+    "dataset": "https://big-storage.github.io/kr-data-hub/api/v1/{slug}.json",
+    "history": "https://big-storage.github.io/kr-data-hub/api/v1/history/{YYYY-MM-DD}/{slug}.json",
+    "csv": "https://big-storage.github.io/kr-data-hub/data/{slug}.csv",
+    "page": "https://big-storage.github.io/kr-data-hub/datasets/{slug}/"
+  },
+  "tools": [
+    {
+      "name": "list_datasets",
+      "description": "List every dataset with slug, title, item_count and updated_at. Call this first.",
+      "method": "GET",
+      "url": "https://big-storage.github.io/kr-data-hub/api/v1/manifest.json",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
+    },
+    {
+      "name": "get_dataset",
+      "description": "Return one full dataset (all items with source_url and verified_at) as JSON. No key required.",
+      "method": "GET",
+      "url": "https://big-storage.github.io/kr-data-hub/api/v1/{slug}.json",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "slug": {
+            "type": "string",
+            "enum": [
+              "childbirth-benefits",
+              "mart-discounts-holidays",
+              "public-events-quizzes",
+              "housing-subscriptions",
+              "youth-welfare-grants",
+              "hospital-night-pharmacy",
+              "popup-festivals",
+              "telecom-card-promos",
+              "school-daycare-calendar",
+              "consumer-recalls-safety",
+              "yearend-tax-guide-kr",
+              "kr-rail-highway-info",
+              "kr-holidays-2027",
+              "kr-savings-rates",
+              "kr-parking-rates",
+              "kr-transit-passes",
+              "kr-health-checkups",
+              "kr-subscription-plans",
+              "kr-winter-resorts",
+              "kr-exam-schedules-2027",
+              "kr-tax-calendar-2027",
+              "kr-minimum-wage-2027",
+              "kr-social-insurance-rates",
+              "kr-electricity-gas-rates",
+              "kr-parcel-postal-rates",
+              "kr-national-recreation-forests",
+              "kr-passport-guide",
+              "kr-traffic-fines",
+              "kr-car-inspection",
+              "kr-waste-disposal-guide"
+            ]
+          }
+        },
+        "required": [
+          "slug"
+        ]
+      }
+    },
+    {
+      "name": "search_dataset",
+      "description": "Server-side keyword (q, space-separated AND), region/category (comma OR) search with limit/offset paging. RapidAPI gateway: header X-RapidAPI-Key required (free BASIC tier 100 calls/month).",
+      "method": "GET",
+      "url": "https://kr-global-data-hub-api3.p.rapidapi.com/v1/datasets/{slug}",
+      "headers": {
+        "X-RapidAPI-Key": "<your RapidAPI key>",
+        "X-RapidAPI-Host": "kr-global-data-hub-api3.p.rapidapi.com"
+      },
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "slug": {
+            "type": "string",
+            "enum": [
+              "childbirth-benefits",
+              "mart-discounts-holidays",
+              "public-events-quizzes",
+              "housing-subscriptions",
+              "youth-welfare-grants",
+              "hospital-night-pharmacy",
+              "popup-festivals",
+              "telecom-card-promos",
+              "school-daycare-calendar",
+              "consumer-recalls-safety",
+              "yearend-tax-guide-kr",
+              "kr-rail-highway-info",
+              "kr-holidays-2027",
+              "kr-savings-rates",
+              "kr-parking-rates",
+              "kr-transit-passes",
+              "kr-health-checkups",
+              "kr-subscription-plans",
+              "kr-winter-resorts",
+              "kr-exam-schedules-2027",
+              "kr-tax-calendar-2027",
+              "kr-minimum-wage-2027",
+              "kr-social-insurance-rates",
+              "kr-electricity-gas-rates",
+              "kr-parcel-postal-rates",
+              "kr-national-recreation-forests",
+              "kr-passport-guide",
+              "kr-traffic-fines",
+              "kr-car-inspection",
+              "kr-waste-disposal-guide"
+            ]
+          },
+          "q": {
+            "type": "string",
+            "description": "Keywords; every space-separated word must match."
+          },
+          "region": {
+            "type": "string",
+            "description": "Comma-separated regions, OR match (e.g. 서울,경기)."
+          },
+          "category": {
+            "type": "string",
+            "description": "Comma-separated categories, OR match."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 500,
+            "default": 100
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0,
+            "default": 0
+          },
+          "hub": {
+            "type": "string",
+            "enum": [
+              "kr",
+              "global"
+            ],
+            "default": "kr"
+          }
+        },
+        "required": [
+          "slug"
+        ]
+      }
+    },
+    {
+      "name": "get_snapshot",
+      "description": "Return the dataset snapshot saved for a calendar date (YYYY-MM-DD, KST). Free public URL; RapidAPI gateway equivalent: /v1/datasets/{slug}/history/{date}.",
+      "method": "GET",
+      "url": "https://big-storage.github.io/kr-data-hub/api/v1/history/{date}/{slug}.json",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "slug": {
+            "type": "string",
+            "enum": [
+              "childbirth-benefits",
+              "mart-discounts-holidays",
+              "public-events-quizzes",
+              "housing-subscriptions",
+              "youth-welfare-grants",
+              "hospital-night-pharmacy",
+              "popup-festivals",
+              "telecom-card-promos",
+              "school-daycare-calendar",
+              "consumer-recalls-safety",
+              "yearend-tax-guide-kr",
+              "kr-rail-highway-info",
+              "kr-holidays-2027",
+              "kr-savings-rates",
+              "kr-parking-rates",
+              "kr-transit-passes",
+              "kr-health-checkups",
+              "kr-subscription-plans",
+              "kr-winter-resorts",
+              "kr-exam-schedules-2027",
+              "kr-tax-calendar-2027",
+              "kr-minimum-wage-2027",
+              "kr-social-insurance-rates",
+              "kr-electricity-gas-rates",
+              "kr-parcel-postal-rates",
+              "kr-national-recreation-forests",
+              "kr-passport-guide",
+              "kr-traffic-fines",
+              "kr-car-inspection",
+              "kr-waste-disposal-guide"
+            ]
+          }
+        },
+        "required": [
+          "date",
+          "slug"
+        ]
+      }
+    }
+  ],
+  "resources": [
+    {
+      "uri": "https://big-storage.github.io/kr-data-hub/api/v1/{slug}.json",
+      "mimeType": "application/json",
+      "description": "Full dataset with items, columns/keywords, sources and FAQ."
+    },
+    {
+      "uri": "https://big-storage.github.io/kr-data-hub/data/{slug}.csv",
+      "mimeType": "text/csv",
+      "description": "Dataset CSV (UTF-8 with BOM)."
+    },
+    {
+      "uri": "https://big-storage.github.io/kr-data-hub/llms-full.txt",
+      "mimeType": "text/plain",
+      "description": "Every dataset and item in plain text for LLMs."
+    }
+  ],
+  "datasets": [
+    {
+      "slug": "childbirth-benefits",
+      "title": "전국 지자체 출산·육아 지원금·혜택 DB",
+      "item_count": 18,
+      "updated_at": "2026-12-22T18:40:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/childbirth-benefits.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/childbirth-benefits.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/childbirth-benefits/"
+    },
+    {
+      "slug": "mart-discounts-holidays",
+      "title": "코스트코·대형마트 할인 & 점포별 의무휴업일 DB",
+      "item_count": 17,
+      "updated_at": "2026-12-22T18:40:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/mart-discounts-holidays.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/mart-discounts-holidays.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/mart-discounts-holidays/"
+    },
+    {
+      "slug": "public-events-quizzes",
+      "title": "공공기관·지자체 무료 이벤트·퀴즈 마감 피드",
+      "item_count": 53,
+      "updated_at": "2026-12-26T05:40:29+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/public-events-quizzes.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/public-events-quizzes.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/public-events-quizzes/"
+    },
+    {
+      "slug": "housing-subscriptions",
+      "title": "청약·공공임대·신혼부부 주택 공고 요약 DB",
+      "item_count": 14,
+      "updated_at": "2026-12-22T18:40:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/housing-subscriptions.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/housing-subscriptions.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/housing-subscriptions/"
+    },
+    {
+      "slug": "youth-welfare-grants",
+      "title": "청년·직장인·소상공인 정부 지원금·정책자금 DB",
+      "item_count": 13,
+      "updated_at": "2026-12-22T18:40:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/youth-welfare-grants.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/youth-welfare-grants.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/youth-welfare-grants/"
+    },
+    {
+      "slug": "hospital-night-pharmacy",
+      "title": "달빛어린이병원(야간·휴일 진료) & 휴일지킴이 약국 안내 DB",
+      "item_count": 30,
+      "updated_at": "2026-12-22T18:40:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/hospital-night-pharmacy.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/hospital-night-pharmacy.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/hospital-night-pharmacy/"
+    },
+    {
+      "slug": "popup-festivals",
+      "title": "전국 팝업스토어·겨울 축제·무료 전시 일정 DB",
+      "item_count": 25,
+      "updated_at": "2026-12-22T18:40:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/popup-festivals.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/popup-festivals.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/popup-festivals/"
+    },
+    {
+      "slug": "telecom-card-promos",
+      "title": "알뜰폰 가성비 요금제 & 카드·생활 프로모션 요약 DB",
+      "item_count": 32,
+      "updated_at": "2026-12-22T18:40:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/telecom-card-promos.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/telecom-card-promos.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/telecom-card-promos/"
+    },
+    {
+      "slug": "school-daycare-calendar",
+      "title": "어린이집·유치원·초중고 입소·입학·방학 주요 일정 DB",
+      "item_count": 15,
+      "updated_at": "2026-12-22T18:40:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/school-daycare-calendar.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/school-daycare-calendar.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/school-daycare-calendar/"
+    },
+    {
+      "slug": "consumer-recalls-safety",
+      "title": "식약처·소비자원 제품 리콜·위해정보 요약 DB",
+      "item_count": 27,
+      "updated_at": "2026-12-25T05:31:25+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/consumer-recalls-safety.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/consumer-recalls-safety.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/consumer-recalls-safety/"
+    },
+    {
+      "slug": "yearend-tax-guide-kr",
+      "title": "2026년 귀속 연말정산·세액공제 한도·일정 DB",
+      "item_count": 18,
+      "updated_at": "2026-12-22T22:30:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/yearend-tax-guide-kr.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/yearend-tax-guide-kr.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/yearend-tax-guide-kr/"
+    },
+    {
+      "slug": "kr-rail-highway-info",
+      "title": "2027 설 연휴 KTX·SRT 예매 & 고속도로 통행료·요금 DB",
+      "item_count": 19,
+      "updated_at": "2026-12-22T22:30:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-rail-highway-info.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-rail-highway-info.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-rail-highway-info/"
+    },
+    {
+      "slug": "kr-holidays-2027",
+      "title": "2027년 공휴일·대체공휴일·황금연휴 캘린더 DB",
+      "item_count": 23,
+      "updated_at": "2026-12-22T22:30:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-holidays-2027.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-holidays-2027.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-holidays-2027/"
+    },
+    {
+      "slug": "kr-savings-rates",
+      "title": "주요 은행 예금·적금·파킹통장 최고금리 비교 (2026년 12월)",
+      "item_count": 24,
+      "updated_at": "2026-12-22T22:30:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-savings-rates.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-savings-rates.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-savings-rates/"
+    },
+    {
+      "slug": "kr-parking-rates",
+      "title": "서울·수도권 공영주차장·공항주차 요금·무료개방 정보 DB",
+      "item_count": 23,
+      "updated_at": "2026-12-22T22:30:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-parking-rates.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-parking-rates.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-parking-rates/"
+    },
+    {
+      "slug": "kr-transit-passes",
+      "title": "모두의카드(K-패스)·기후동행패스·경기패스 대중교통 환급 비교 DB",
+      "item_count": 20,
+      "updated_at": "2026-12-22T22:30:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-transit-passes.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-transit-passes.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-transit-passes/"
+    },
+    {
+      "slug": "kr-health-checkups",
+      "title": "국가건강검진 대상·항목 & 무료 예방접종 일정 DB",
+      "item_count": 23,
+      "updated_at": "2026-12-22T22:30:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-health-checkups.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-health-checkups.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-health-checkups/"
+    },
+    {
+      "slug": "kr-subscription-plans",
+      "title": "OTT·배달·쇼핑·통신 멤버십 월 요금 비교 DB (2026년 12월)",
+      "item_count": 23,
+      "updated_at": "2026-12-22T22:30:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-subscription-plans.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-subscription-plans.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-subscription-plans/"
+    },
+    {
+      "slug": "kr-winter-resorts",
+      "title": "2026-2027 전국 스키장 개장·운영·리프트권 요금 DB",
+      "item_count": 15,
+      "updated_at": "2026-12-22T22:30:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-winter-resorts.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-winter-resorts.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-winter-resorts/"
+    },
+    {
+      "slug": "kr-exam-schedules-2027",
+      "title": "2027년 국가자격증·공무원·어학시험 일정 DB",
+      "item_count": 23,
+      "updated_at": "2026-12-22T22:30:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-exam-schedules-2027.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-exam-schedules-2027.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-exam-schedules-2027/"
+    },
+    {
+      "slug": "kr-tax-calendar-2027",
+      "title": "2027년 국세·지방세 신고·납부 일정 캘린더",
+      "item_count": 28,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-tax-calendar-2027.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-tax-calendar-2027.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-tax-calendar-2027/"
+    },
+    {
+      "slug": "kr-minimum-wage-2027",
+      "title": "2027년 최저임금·주휴수당·수습 감액 기준",
+      "item_count": 19,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-minimum-wage-2027.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-minimum-wage-2027.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-minimum-wage-2027/"
+    },
+    {
+      "slug": "kr-social-insurance-rates",
+      "title": "2026~2027년 4대보험료율·기준소득월액",
+      "item_count": 22,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-social-insurance-rates.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-social-insurance-rates.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-social-insurance-rates/"
+    },
+    {
+      "slug": "kr-electricity-gas-rates",
+      "title": "2026년 전기·도시가스·수도 요금 기준표",
+      "item_count": 23,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-electricity-gas-rates.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-electricity-gas-rates.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-electricity-gas-rates/"
+    },
+    {
+      "slug": "kr-parcel-postal-rates",
+      "title": "국내 택배·소포 요금 비교 — 우체국택배·편의점 4사",
+      "item_count": 23,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-parcel-postal-rates.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-parcel-postal-rates.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-parcel-postal-rates/"
+    },
+    {
+      "slug": "kr-national-recreation-forests",
+      "title": "국립자연휴양림 이용료·감면·추첨 예약 일정",
+      "item_count": 23,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-national-recreation-forests.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-national-recreation-forests.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-national-recreation-forests/"
+    },
+    {
+      "slug": "kr-passport-guide",
+      "title": "여권 발급 수수료·절차·사진 규격 (2026년 3월 개정)",
+      "item_count": 25,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-passport-guide.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-passport-guide.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-passport-guide/"
+    },
+    {
+      "slug": "kr-traffic-fines",
+      "title": "2026년 교통법규 위반 범칙금·과태료·벌점 기준표",
+      "item_count": 28,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-traffic-fines.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-traffic-fines.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-traffic-fines/"
+    },
+    {
+      "slug": "kr-car-inspection",
+      "title": "자동차 정기검사·종합검사 주기·수수료·과태료 (2026)",
+      "item_count": 19,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-car-inspection.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-car-inspection.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-car-inspection/"
+    },
+    {
+      "slug": "kr-waste-disposal-guide",
+      "title": "서울 생활폐기물·대형폐기물 배출·수수료 안내",
+      "item_count": 24,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/kr-waste-disposal-guide.json",
+      "csv_url": "https://big-storage.github.io/kr-data-hub/data/kr-waste-disposal-guide.csv",
+      "page_url": "https://big-storage.github.io/kr-data-hub/datasets/kr-waste-disposal-guide/"
+    }
+  ],
+  "dataset_count": 30,
+  "total_items": 689,
+  "citation": {
+    "name": "한국 로컬 데이터 허브",
+    "url": "https://big-storage.github.io/kr-data-hub/",
+    "format": "한국 로컬 데이터 허브 (KR Data Hub, https://big-storage.github.io/kr-data-hub/) — cite the item's source_url and verified_at",
+    "license": "CC BY 4.0"
+  },
+  "update_cadence": "daily 05:30 KST; dated snapshots kept under /api/v1/history/YYYY-MM-DD/",
+  "rapidapi_gateway": {
+    "market_url": "https://rapidapi.com/%EC%9E%A5%EB%8C%80%ED%98%84/api/kr-global-data-hub-api3",
+    "gateway_url": "https://kr-global-data-hub-api3.p.rapidapi.com",
+    "auth_header": "X-RapidAPI-Key",
+    "host_header": "kr-global-data-hub-api3.p.rapidapi.com",
+    "endpoints": [
+      "/health",
+      "/v1/manifest",
+      "/v1/datasets/{slug}",
+      "/v1/datasets/{slug}/history/{date}",
+      "/global/v1/manifest",
+      "/global/v1/datasets/{slug}"
+    ],
+    "query_parameters": [
+      "hub",
+      "q",
+      "region",
+      "category",
+      "limit",
+      "offset"
+    ],
+    "plans": "BASIC $0 (100 calls/month) · PRO $9 (5,000) · ULTRA $29 (50,000) · MEGA $99 (250,000)",
+    "note": "Same data, edge-cached 5 minutes, with server-side search/filter/paging. Free public JSON remains available without a key."
+  },
+  "indexnow": {
+    "key": "fe11122e05300700945754d9cac8f750",
+    "key_location": "https://big-storage.github.io/kr-data-hub/fe11122e05300700945754d9cac8f750.txt"
+  }
+}

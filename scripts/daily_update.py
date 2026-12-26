@@ -258,10 +258,60 @@ def git(args, cwd=ROOT):
     return subprocess.run(["git"] + args, cwd=str(cwd), capture_output=True, text=True)
 
 
+INDEXNOW_ENDPOINT = "https://api.indexnow.org/indexnow"
+SITE_BASE = "https://big-storage.github.io/kr-data-hub"
+SITE_HOST = "big-storage.github.io"
+INDEXNOW_CORE_PATHS = [
+    "", "llms.txt", "llms-full.txt", "openapi.json", "sitemap.xml", "robots.txt",
+    "api/v1/manifest.json", ".well-known/ai-plugin.json", ".well-known/mcp.json",
+]
+
+
+def submit_indexnow(changed_slugs=()):
+    """IndexNow(Bing·ChatGPT Search·Copilot 등)에 갱신 URL 제출. 실패해도 예외를 밖으로 던지지 않는다.
+
+    GitHub Pages 프로젝트 사이트는 호스트 루트에 파일을 둘 수 없으므로 keyLocation(= {SITE_BASE}/{key}.txt)을 함께 보낸다.
+    """
+    cfg_path = ROOT / "config" / "indexnow.json"
+    if not cfg_path.exists():
+        return {"status": "skipped", "reason": "config/indexnow.json 없음"}
+    try:
+        cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
+    except Exception as e:  # noqa: BLE001
+        return {"status": "skipped", "reason": f"config 오류: {e}"}
+    key = str(cfg.get("key", "")).strip()
+    if cfg.get("enabled") is False or not re.fullmatch(r"[A-Za-z0-9-]{8,128}", key):
+        return {"status": "skipped", "reason": "key 없음/비활성"}
+    key_location = str(cfg.get("key_location") or f"{SITE_BASE}/{key}.txt")
+    paths = list(INDEXNOW_CORE_PATHS)
+    for slug in changed_slugs:
+        paths += [f"datasets/{slug}/", f"api/v1/{slug}.json", f"data/{slug}.csv"]
+    urls = [f"{SITE_BASE}/{p}" for p in paths]
+    payload = {"host": SITE_HOST, "key": key, "keyLocation": key_location, "urlList": urls}
+    req = urllib.request.Request(
+        INDEXNOW_ENDPOINT,
+        data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+        headers={"Content-Type": "application/json; charset=utf-8", "User-Agent": UA},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return {"submitted": len(urls), "status": r.status, "key_location": key_location}
+    except urllib.error.HTTPError as e:
+        try:
+            body = e.read().decode("utf-8", "replace")[:300]
+        except Exception:  # noqa: BLE001
+            body = ""
+        return {"submitted": len(urls), "status": e.code, "error": body, "key_location": key_location}
+    except (urllib.error.URLError, TimeoutError, OSError) as e:
+        return {"submitted": len(urls), "status": "error", "error": str(e)[:200], "key_location": key_location}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="파일·git 변경 없이 점검 결과만 출력")
     ap.add_argument("--no-push", action="store_true")
+    ap.add_argument("--no-indexnow", action="store_true", help="IndexNow 제출 생략")
     ap.add_argument("--date", default=None, help="기준 날짜(YYYY-MM-DD, KST). 기본 오늘")
     ap.add_argument("--workspace", default=os.environ.get("KR_DATA_HUB_WORKSPACE", "/workspace"))
     a = ap.parse_args()
@@ -343,6 +393,9 @@ def main():
         if not a.no_push:
             p = git(["push", "origin", "HEAD"])
             report["git"]["push"] = "ok" if p.returncode == 0 else (p.stderr.strip()[-200:] or "failed")
+            if p.returncode == 0 and not a.no_indexnow:
+                changed_slugs = [s for s, n in report.get("added", {}).items() if n]
+                report["indexnow"] = submit_indexnow(changed_slugs)
     save_json(state_dir / "last_run.json", report)
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return 0

@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-25T05:31:25+09:00",
-  "date": "2026-12-25",
+  "checked_at": "2026-12-26T05:40:29+09:00",
+  "date": "2026-12-26",
   "watch": [
     {
       "name": "소비자24 리콜뉴스 (파서: 새 리콜 공고 추출)",
@@ -36,7 +36,7 @@
       "name": "코레일 승차권예매 (변화 감지용)",
       "url": "https://www.letskorail.com",
       "status": "ok",
-      "changed": true
+      "changed": false
     },
     {
       "name": "한국천문연구원 2027년 달력자료 (변화 감지용)",
@@ -148,16 +148,16 @@
     },
     {
       "name": "오늘 이벤트 노트",
-      "url": "/workspace/scheduled-actions/📋-오늘의-이벤트-리스트업/notes-2026-12-25.md",
+      "url": "/workspace/scheduled-actions/📋-오늘의-이벤트-리스트업/notes-2026-12-26.md",
       "status": "missing"
     }
   ],
   "added": {
-    "consumer-recalls-safety": 1,
-    "public-events-quizzes": 3
+    "consumer-recalls-safety": 0,
+    "public-events-quizzes": 4
   },
   "errors": [],
-  "parsed_local_items": 4,
+  "parsed_local_items": 9,
   "build": {
     "returncode": 0,
     "stdout": "ems  updated=2026-12-22T22:30:00+09:00\n  kr-tax-calendar-2027          28 items  updated=2026-12-23T23:59:00+09:00\n  kr-minimum-wage-2027          19 items  updated=2026-12-23T23:59:00+09:00\n  kr-social-insurance-rates     22 items  updated=2026-12-23T23:59:00+09:00\n  kr-electricity-gas-rates      23 items  updated=2026-12-23T23:59:00+09:00\n  kr-parcel-postal-rates        23 items  updated=2026-12-23T23:59:00+09:00\n  kr-national-recreation-forests  23 items  updated=2026-12-23T23:59:00+09:00\n  kr-passport-guide             25 items  updated=2026-12-23T23:59:00+09:00\n  kr-traffic-fines              28 items  updated=2026-12-23T23:59:00+09:00\n  kr-car-inspection             19 items  updated=2026-12-23T23:59:00+09:00\n  kr-waste-disposal-guide       24 items  updated=2026-12-23T23:59:00+09:00",
@@ -165,7 +165,7 @@
   },
   "git": {
     "changed": true,
-    "commit": " create mode 100644 api/v1/history/2026-12-25/youth-welfare-grants.json",
-    "push": "ok"
+    "commit": " create mode 100644 api/v1/history/2026-12-26/youth-welfare-grants.json",
+    "push": "fatal: unable to access 'https://github.com/big-storage/kr-data-hub.git/': The requested URL returned error: 403"
   }
 }

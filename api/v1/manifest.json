@@ -2,7 +2,7 @@
   "name": "한국 로컬 데이터 허브",
   "name_en": "KR Data Hub",
   "base_url": "https://big-storage.github.io/kr-data-hub",
-  "generated_at": "2026-12-26T05:41:16+09:00",
+  "generated_at": "2026-12-26T10:52:50+09:00",
   "schema_version": "1.0",
   "dataset_count": 30,
   "total_items": 689,
@@ -26,7 +26,12 @@
     "llms": "/llms.txt",
     "llms_full": "/llms-full.txt",
     "openapi": "/openapi.json",
-    "sitemap": "/sitemap.xml"
+    "sitemap": "/sitemap.xml",
+    "ai_plugin": "/.well-known/ai-plugin.json",
+    "mcp": "/.well-known/mcp.json",
+    "rapidapi_gateway": "https://kr-global-data-hub-api3.p.rapidapi.com",
+    "rapidapi_market": "https://rapidapi.com/%EC%9E%A5%EB%8C%80%ED%98%84/api/kr-global-data-hub-api3",
+    "indexnow_key": "/fe11122e05300700945754d9cac8f750.txt"
   },
   "datasets": [
     {
