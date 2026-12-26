@@ -2,10 +2,10 @@
   "dataset": "public-events-quizzes",
   "title": "공공기관·지자체 무료 이벤트·퀴즈 마감 피드",
   "description": "공공기관·지자체·지역방송이 진행 중인 퀴즈·설문·투표·댓글 이벤트의 마감일, 경품, 참여 조건과 확인된 정답을 정리한 피드입니다. 개인정보는 담지 않습니다.",
-  "updated_at": "2026-12-26T05:40:29+09:00",
+  "updated_at": "2026-12-27T05:39:22+09:00",
   "source_policy": "모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.",
   "schema_version": "1.0",
-  "item_count": 53,
+  "item_count": 55,
   "items": [
     {
       "id": "kepco-quiz-2nd",
@@ -733,6 +733,32 @@
       "conditions": "참여 조건·정답은 공지 원문 확인",
       "source_url": "https://form.naver.com/response/j36IRASjSb",
       "verified_at": "2026-12-25",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-30cf963a",
+      "title": "성남시장애인가족지원센터 「행복을 잇는 가로세로 퀴즈」(장애인식개선 낱말퀴즈)",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "성남시장애인가족지원센터 「행복을 잇는 가로세로 퀴즈」(장애인식개선 낱말퀴즈) — 경품: 다이소 모바일 상품권 5,000원권 선착순 200명(정답자) · 발송 12/29(화)",
+      "deadline_or_schedule": "기간 2026-12-21 10:00~12-27 24:00",
+      "benefit_or_price": "다이소 모바일 상품권 5,000원권 선착순 200명(정답자) · 발송 12/29(화)",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://forms.gle/N9G5fJgRE18RRhTb9",
+      "verified_at": "2026-12-26",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-a8ace866",
+      "title": "광주시가족센터(경기 광주시) 「2026년 광주시가족센터 종합(경영)만족도 조사」",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "광주시가족센터(경기 광주시) 「2026년 광주시가족센터 종합(경영)만족도 조사」 — 경품: 기념품 10명 추첨(센터 방문 수령)",
+      "deadline_or_schedule": "기간 2026-12-16~12-29",
+      "benefit_or_price": "기념품 10명 추첨(센터 방문 수령)",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://form.naver.com/response/BRttfUa5P5a",
+      "verified_at": "2026-12-26",
       "feed_source": "local-quiz-notes"
     }
   ],

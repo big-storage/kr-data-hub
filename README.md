@@ -67,7 +67,7 @@ curl -s "https://kr-global-data-hub-api3.p.rapidapi.com/v1/datasets/ai-api-prici
 |---:|---|---|---:|---|
 | 1 | `childbirth-benefits` | 전국 지자체 출산·육아 지원금·혜택 DB | 18 | 2026-12-22 |
 | 2 | `mart-discounts-holidays` | 코스트코·대형마트 할인 & 점포별 의무휴업일 DB | 17 | 2026-12-22 |
-| 3 | `public-events-quizzes` | 공공기관·지자체 무료 이벤트·퀴즈 마감 피드 | 53 | 2026-12-26 |
+| 3 | `public-events-quizzes` | 공공기관·지자체 무료 이벤트·퀴즈 마감 피드 | 55 | 2026-12-27 |
 | 4 | `housing-subscriptions` | 청약·공공임대·신혼부부 주택 공고 요약 DB | 14 | 2026-12-22 |
 | 5 | `youth-welfare-grants` | 청년·직장인·소상공인 정부 지원금·정책자금 DB | 13 | 2026-12-22 |
 | 6 | `hospital-night-pharmacy` | 달빛어린이병원(야간·휴일 진료) & 휴일지킴이 약국 안내 DB | 30 | 2026-12-22 |
@@ -96,7 +96,7 @@ curl -s "https://kr-global-data-hub-api3.p.rapidapi.com/v1/datasets/ai-api-prici
 | 29 | `kr-car-inspection` | 자동차 정기검사·종합검사 주기·수수료·과태료 (2026) | 19 | 2026-12-23 |
 | 30 | `kr-waste-disposal-guide` | 서울 생활폐기물·대형폐기물 배출·수수료 안내 | 24 | 2026-12-23 |
 
-**합계: 30종 · 689건** (빌드 2026-12-26T10:52:50+09:00)
+**합계: 30종 · 691건** (빌드 2026-12-27T05:40:20+09:00)
 <!-- DATASETS-TABLE:END -->
 
 ## 원칙

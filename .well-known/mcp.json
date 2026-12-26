@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "name": "kr-data-hub",
   "display_name": "한국 로컬 데이터 허브 (KR Data Hub)",
-  "description": "Free, key-less JSON dataset hub for Korean local and public life information: 30 datasets, 689 verified items. Every item carries source_url and verified_at; no personal data.",
+  "description": "Free, key-less JSON dataset hub for Korean local and public life information: 30 datasets, 691 verified items. Every item carries source_url and verified_at; no personal data.",
   "version": "1.0",
-  "generated_at": "2026-12-26T10:52:50+09:00",
+  "generated_at": "2026-12-27T05:40:20+09:00",
   "homepage": "https://big-storage.github.io/kr-data-hub/",
   "language": "ko",
   "protocols": [
@@ -271,8 +271,8 @@
     {
       "slug": "public-events-quizzes",
       "title": "공공기관·지자체 무료 이벤트·퀴즈 마감 피드",
-      "item_count": 53,
-      "updated_at": "2026-12-26T05:40:29+09:00",
+      "item_count": 55,
+      "updated_at": "2026-12-27T05:39:22+09:00",
       "json_url": "https://big-storage.github.io/kr-data-hub/api/v1/public-events-quizzes.json",
       "csv_url": "https://big-storage.github.io/kr-data-hub/data/public-events-quizzes.csv",
       "page_url": "https://big-storage.github.io/kr-data-hub/datasets/public-events-quizzes/"
@@ -522,7 +522,7 @@
     }
   ],
   "dataset_count": 30,
-  "total_items": 689,
+  "total_items": 691,
   "citation": {
     "name": "한국 로컬 데이터 허브",
     "url": "https://big-storage.github.io/kr-data-hub/",

@@ -1,143 +1,142 @@
 {
   "https://www.consumer.go.kr/user/ftc/consumer/recallnews/801/selectRecallNewsList.do": {
-    "sha256": "f7e471acc35ab00b263168020177c5566b1ca8f881de94501e1e4e8bfb2a798c",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "sha256": "8a2a1796d1c068d4364b7ce2c2589169bbe69969dc4460718202d7176223681f",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 263660
   },
   "https://impfood.mfds.go.kr/CFCFF01F01/": {
-    "sha256": "2cc059ad6e4a49747da8167d031cf65a17721fccae5223bf1b765909aefb4944",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "sha256": "0ed26643ddf7a6c130667e83b6db2418c18e2b21bbd233847377be0d6386399c",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
-    "bytes": 580194
+    "bytes": 578434
   },
   "https://www.e-gen.or.kr/moonlight/main.do": {
     "sha256": "",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "error"
   },
   "https://www.costco.co.kr/store-finder": {
     "sha256": "6da08a2e6e347ac013577ca52d6869846a420cb3708c7f685838e0a5f22d90cc",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 58821
   },
   "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1356610": {
-    "sha256": "9f7612709f30f0bb73ad6c9e1936b74a58d0c04e260c986085b0e78de6c129a2",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "sha256": "a15aecba7c88f1b377b657e16b60924b91f151b9d68e0e33473e0c2266601e5d",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 175495
   },
   "https://www.letskorail.com": {
     "sha256": "0bb0e5427096e3061a7a88d14964ae28731615b135a19a1d34fe61de03deb9f5",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 8567
   },
   "https://astro.kasi.re.kr/life/post/calendarData?search_year=2027": {
     "sha256": "29f0ef571f2961d063a9845f1d202d53780e6b3b2308d16e5cb488fcbebce311",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 32974
   },
   "https://portal.kfb.or.kr/compare/interest_rate.php": {
     "sha256": "1486fb9a025fbd7c12f8a0496b1d89bfeeebc36be220a2fbfefc40c469ef5d32",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 2099
   },
   "https://www.airport.kr/ap_ko/969/subview.do?gubun=m": {
-    "sha256": "96c5d901a62c46df2d8d3cd7b9d2053b0ea58a0a5dc21bf35e334df29b269064",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "sha256": "563c354afdb0d5ca3eb744fe31e5148e423d0353b4fc4045ce330be331cd0c78",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 84551
   },
   "https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-climatepass": {
-    "sha256": "e860c70e91d871c18acade52a8b9ff5d26cb645f9f8f2626843ac73ad18db8c6",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "sha256": "a28cc7070cfb957a3717919feee5d3e066e5c4ab6f3c48e6243914c48c899b6c",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 138185
   },
   "https://www.nhis.or.kr/nhis/healthin/retrieveMyHealthCareInfo.do": {
-    "sha256": "2295891e527e0ee596caa6596412e073cf65651d8c71c2268eb1a54a9fcff7c1",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "sha256": "487b615738c6785cc8d276a9d0f433dd7a25d44a849f1257e74549f3819f3e18",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 329012
   },
   "https://help.netflix.com/ko/": {
-    "sha256": "0b50c22699da41e3da30aa7993f21e2eacdee3cb7fd10323e747f507d01dfdcc",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "sha256": "5eadedc916d9c077e263be2d40dd7d55ef9de2437ceb323fa610d4ff6b429b2a",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 39341
   },
   "https://www.high1.com/": {
     "sha256": "eab3a4b88b25adcacbee920dd20271662a6d67fd45499175b4bfab51fa4f1e0f",
-    "checked_at": "2026-12-26T05:40:29+09:00",
-    "status": "ok",
-    "bytes": 108545
+    "checked_at": "2026-12-27T05:39:22+09:00",
+    "status": "error"
   },
   "https://www.q-net.or.kr": {
     "sha256": "fb161437bd542fe9a40276d0303b3dfda075d359206d781cb74fa2be5f651ba5",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 359
   },
   "https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=&taxMonth=&taxYear=2027": {
     "sha256": "fe1b71c14a546a0d33a5186bb320c245b124db2a0dc72fc77eeeb4832db14d8c",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 334596
   },
   "http://minimumwage.go.kr/minWage/policy/decisionMain.do": {
-    "sha256": "42143c39911788546a305b387d5277917a0f121b99efd7f2fdca2f1c5fa8777a",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "sha256": "7073fe89f3ec4885448784c96ce8d11f9daab78fd50a876bc8b2a39aca84cf5a",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 64544
   },
   "https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do": {
     "sha256": "",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "error"
   },
   "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2759": {
-    "sha256": "1d7d800b6b18985d2c6738e2de07f6f0d51c6832ef4601fcd77a8346b1cb2d66",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "sha256": "3f0ad58e81573f9407715ec95166257e63b8f869fc544797ca2190995934d242",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 308611
   },
   "https://parcel.epost.go.kr/parcel/use_guide/charge_1.jsp": {
-    "sha256": "df544b5858ef34591a760214a35b724be8198175c1584deda1254008604f6fe7",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "sha256": "d42b5e10733908870ab5242429f21f8985984f987c4fe7a77af6899588d1d04d",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 111198
   },
   "https://www.foresttrip.go.kr/rep/drlts/drltsUseGdnc.do": {
-    "sha256": "d2776e30a7b57363c74307386b85ed732809a0fe22b990ad3bba7e2bd5f85725",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "sha256": "4578f2728c4ffb975145e09faae1c1817f7d155501999f54cedb88d7688c073e",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 81087
   },
   "https://passport.go.kr/home/kor/contents.do?menuPos=41": {
     "sha256": "a6318fe5e3bf56d4ee8265997ac99683dda8e88a52fd212675f98ee0104602f4",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 113174
   },
   "https://www.easylaw.go.kr/CSA/template/hwp/csm/661/3-2-1-19/parsed/content.view.html?v=20261127": {
     "sha256": "fb636650557194766679b74041e0ec0b505fc8baf22ceea16828eeeebd5809a9",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 62288
   },
   "https://main.kotsa.or.kr/portal/contents.do?menuCode=01010101": {
     "sha256": "e85825e1c6835acb2bd5aadbbf3880fc919d34bedc74e7bf4fee851a884bbb29",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 71043
   },
   "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200015": {
     "sha256": "ec669b717222c2c13343f0afa19902d0138335e3b70ee6321c8691ad2d0be14a",
-    "checked_at": "2026-12-26T05:40:29+09:00",
+    "checked_at": "2026-12-27T05:39:22+09:00",
     "status": "ok",
     "bytes": 16390
   }

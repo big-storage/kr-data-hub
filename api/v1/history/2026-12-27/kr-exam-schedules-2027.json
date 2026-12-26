@@ -1,0 +1,375 @@
+{
+  "dataset": "kr-exam-schedules-2027",
+  "title": "2027년 국가자격증·공무원·어학시험 일정 DB",
+  "description": "큐넷 국가기술자격, 인사혁신처 공무원 공채·PSAT, 한국사능력검정시험, 공인중개사, 토익·토익스피킹·오픽의 2027년 원서접수·시험일·발표일을 공식 공고 기준으로 정리했습니다.",
+  "updated_at": "2026-12-22T22:30:00+09:00",
+  "source_policy": "모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.",
+  "schema_version": "1.0",
+  "item_count": 23,
+  "items": [
+    {
+      "id": "exam-2027-g9",
+      "title": "9급 국가공무원 공채 — 접수 1/25~29·필기 3/27·최종 6/16",
+      "category": "공무원",
+      "region": "전국",
+      "summary": "2027년도 9급 공개경쟁채용시험 일정입니다. 필기시험은 3월 27일(토)에 치르고, 면접은 5월 27일~6월 1일입니다.",
+      "deadline_or_schedule": "원서접수 2027-01-25 09:00~01-29 18:00 · 필기 03-27 · 필기발표 04-30 · 면접 05-27~06-01 · 최종 06-16",
+      "benefit_or_price": "필기 3과목 + 면접",
+      "conditions": "2027년부터 한국사 과목은 한국사능력검정시험 3급 이상으로 대체 · 필기시험 전날까지 발표된 등급만 인정",
+      "source_url": "https://www.mpm.go.kr/mpm/comm/noti/mpmNotice/?boardId=bbs_0000000000000205&category=&cntId=1134&mode=view&pageIdx=1",
+      "verified_at": "2026-12-22",
+      "host": "인사혁신처"
+    },
+    {
+      "id": "exam-2027-g7",
+      "title": "7급 국가공무원 공채 — 채용 접수 7/12~16·2차 10/2·최종 12/9",
+      "category": "공무원",
+      "region": "전국",
+      "summary": "2027년도 7급 공개경쟁채용시험 일정입니다. 1차 시험은 공직적격성평가(PSAT) '기본' 성적 등으로 대체됩니다.",
+      "deadline_or_schedule": "PSAT 기본 접수 05-17~21 · 시험 07-10 · 성적 08-03 / 채용 접수 07-12 09:00~07-16 18:00 · 1차 발표 08-20 · 2차 10-02 · 2차 발표 11-09 · 3차 면접 11-24~27 · 최종 12-09",
+      "benefit_or_price": "1차: PSAT 기본 + 영어·한국사 능력검정시험 대체 · 2차 전공필기 · 3차 면접",
+      "conditions": "PSAT 기본 접수와 채용시험 원서를 별도로 접수해야 함 · 영어·한국사 성적은 원서접수 마감일(7/16)까지 발표분 인정",
+      "source_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148975475",
+      "verified_at": "2026-12-22",
+      "host": "인사혁신처"
+    },
+    {
+      "id": "exam-2027-g5-admin",
+      "title": "5급(행정) 공채 — 채용 접수 3/4~8·2차 7/13~17·최종 11/5",
+      "category": "공무원",
+      "region": "전국",
+      "summary": "2027년도 5급(행정) 공개경쟁채용시험 일정입니다. 1차 시험은 PSAT '심화' 성적과 헌법 등으로 대체됩니다.",
+      "deadline_or_schedule": "PSAT 심화 접수 01-18~22 · 시험 02-27 · 성적 03-23 / 채용 접수 03-04 09:00~03-08 18:00 · 1차 발표 04-16 · 2차 07-13~17 · 2차 발표 09-24 · 3차 10-21~22 · 최종 11-05",
+      "benefit_or_price": "1차: PSAT 심화 + 영어·한국사 대체 · 2차 논술 · 3차 면접",
+      "conditions": "PSAT 심화 접수와 채용 원서를 별도 접수 · 영어·한국사 성적은 3/8까지 발표분 인정",
+      "source_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148975475",
+      "verified_at": "2026-12-22",
+      "host": "인사혁신처"
+    },
+    {
+      "id": "exam-2027-g5-sci",
+      "title": "5급(과학기술) 공채 — 2차 7/20~23·3차 10/23·최종 11/5",
+      "category": "공무원",
+      "region": "전국",
+      "summary": "2027년도 5급(과학기술) 공개경쟁채용시험 일정입니다. 5급(행정)과 접수·1차 일정은 같고 2·3차 시험일이 다릅니다.",
+      "deadline_or_schedule": "PSAT 심화 02-27 · 채용 접수 03-04~08 · 1차 발표 04-16 · 2차 07-20~23 · 2차 발표 09-24 · 3차 10-23 · 최종 11-05",
+      "benefit_or_price": "1차: PSAT 심화 + 영어·한국사 대체 · 2차 논술 · 3차 면접",
+      "conditions": "2027년도 PSAT 성적만 활용",
+      "source_url": "https://www.mpm.go.kr/mpm/comm/noti/mpmNotice/?boardId=bbs_0000000000000205&category=&cntId=1134&mode=view&pageIdx=1",
+      "verified_at": "2026-12-22",
+      "host": "인사혁신처"
+    },
+    {
+      "id": "exam-2027-diplomat",
+      "title": "외교관후보자(일반외교) — 2차 7/13~17·3차 10/25·최종 11/5",
+      "category": "공무원",
+      "region": "전국",
+      "summary": "2027년도 외교관후보자 선발시험 일정입니다. 1차는 PSAT 심화 성적으로 대체됩니다.",
+      "deadline_or_schedule": "PSAT 심화 02-27 · 채용 접수 03-04~08 · 1차 발표 04-16 · 2차 07-13~17 · 2차 발표 09-24 · 3차 10-25 · 최종 11-05",
+      "benefit_or_price": "1차: PSAT 심화 + 영어·외국어·한국사 대체 · 2차 논술·면접",
+      "conditions": "7급 외무영사직 외국어 성적은 2차 시험 시행예정일 전날까지 인정",
+      "source_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148975475",
+      "verified_at": "2026-12-22",
+      "host": "인사혁신처"
+    },
+    {
+      "id": "exam-2027-psat-advanced",
+      "title": "공직적격성평가(PSAT) 심화 — 접수 1/18~22·시험 2/27·성적 3/23",
+      "category": "공무원",
+      "region": "전국",
+      "summary": "5급 공채·외교관후보자 1차를 대체하는 PSAT 심화 평가 일정입니다. 응시원서는 별도 수수료 없이 국가채용시스템에서 접수합니다.",
+      "deadline_or_schedule": "접수 2027-01-18 09:00~01-22 18:00 · 시험장소 02-19 · 시험 02-27 · 성적 03-23",
+      "benefit_or_price": "언어논리·자료해석·상황판단 · 상·중·하 차등배점(3.5·2.5·1.5점)",
+      "conditions": "PSAT 접수와 별도로 5급·외교관 채용시험 원서도 접수해야 함",
+      "source_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148975475",
+      "verified_at": "2026-12-22",
+      "host": "인사혁신처"
+    },
+    {
+      "id": "exam-2027-psat-basic",
+      "title": "공직적격성평가(PSAT) 기본 — 접수 5/17~21·시험 7/10·성적 8/3",
+      "category": "공무원",
+      "region": "전국",
+      "summary": "7급 공채 1차를 대체하는 PSAT 기본 평가 일정입니다.",
+      "deadline_or_schedule": "접수 2027-05-17 09:00~05-21 18:00 · 시험장소 07-02 · 시험 07-10 · 성적 08-03",
+      "benefit_or_price": "언어논리·자료해석·상황판단 · 상·중·하 차등배점(5·4·3점)",
+      "conditions": "PSAT 접수와 별도로 7급 채용시험 원서도 접수해야 함",
+      "source_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148975475",
+      "verified_at": "2026-12-22",
+      "host": "인사혁신처"
+    },
+    {
+      "id": "exam-2027-info1",
+      "title": "정보처리기사 1회 — 필기 접수 1/18~21·필기 2/12~3/2·실기 4/17~5/4",
+      "category": "국가기술자격",
+      "region": "전국",
+      "summary": "2027년 정보처리기사 1회 필기·실기 일정입니다. 필기시험은 2월 12일~3월 2일 기간 중 지정된 날에 치릅니다.",
+      "deadline_or_schedule": "필기 접수 01-18~01-21 · 필기 02-12~03-02 · 발표 03-10 / 실기 접수 03-22~25 · 실기 04-17~05-04 · 발표 06-11",
+      "benefit_or_price": "필기 5과목(평균 60점 이상) · 실기(60점 이상)",
+      "conditions": "큐넷 원서접수 · 시험일·시험장은 수험표 확인",
+      "source_url": "https://www.q-net.or.kr",
+      "verified_at": "2026-12-22",
+      "host": "한국산업인력공단"
+    },
+    {
+      "id": "exam-2027-info2",
+      "title": "정보처리기사 2회 — 접수 4/12~15·필기 5/7·발표 6/2",
+      "category": "국가기술자격",
+      "region": "전국",
+      "summary": "2027년 정보처리기사 2회 일정입니다.",
+      "deadline_or_schedule": "필기 접수 04-12~04-15 · 필기 05-07 · 발표 06-02",
+      "benefit_or_price": "필기·실기",
+      "conditions": "실기 일정은 큐넷 종목별 일정 확인",
+      "source_url": "https://www.q-net.or.kr",
+      "verified_at": "2026-12-22",
+      "host": "한국산업인력공단"
+    },
+    {
+      "id": "exam-2027-info3",
+      "title": "정보처리기사 3회 — 접수 7/20~23·필기 8/13·발표 9/8",
+      "category": "국가기술자격",
+      "region": "전국",
+      "summary": "2027년 정보처리기사 3회 일정입니다.",
+      "deadline_or_schedule": "필기 접수 07-20~07-23 · 필기 08-13 · 발표 09-08",
+      "benefit_or_price": "필기·실기",
+      "conditions": "실기 일정은 큐넷 종목별 일정 확인",
+      "source_url": "https://www.q-net.or.kr",
+      "verified_at": "2026-12-22",
+      "host": "한국산업인력공단"
+    },
+    {
+      "id": "exam-2027-engineering-1",
+      "title": "2027년 국가기술자격 1회 필기 원서접수 — 기능사 1/5~8·기사 1/18~21",
+      "category": "국가기술자격",
+      "region": "전국",
+      "summary": "고용노동부 공고 기준 2027년 1회 필기 원서접수 기간입니다.",
+      "deadline_or_schedule": "정기 기능사·기능장·기술사 01-05~01-08 · 정기 기사·산업기사·서비스 01-18~01-21",
+      "benefit_or_price": "기능사·기능장·기술사 / 기사·산업기사·서비스",
+      "conditions": "종목별 회차 공고에서 접수 시각·시험장 확인",
+      "source_url": "https://www.q-net.or.kr",
+      "verified_at": "2026-12-22",
+      "host": "한국산업인력공단"
+    },
+    {
+      "id": "exam-2027-realestate",
+      "title": "공인중개사 제38회 — 접수 8/2~6·시험 10/30·발표 12/1",
+      "category": "국가전문자격",
+      "region": "전국",
+      "summary": "2027년 공인중개사 자격시험 제38회 일정입니다. 1·2차를 같은 날 동시 접수·시행합니다.",
+      "deadline_or_schedule": "정기접수 2027-08-02~08-06 · 빈자리 접수 09-30~10-01 · 시험 10-30(토) · 합격자 발표 12-01(수)",
+      "benefit_or_price": "1차·2차 동시 접수·시행·발표",
+      "conditions": "한국산업인력공단 국가전문자격시험 시행일정 사전공고 기준",
+      "source_url": "https://www.epass-adm.com",
+      "verified_at": "2026-12-22",
+      "host": "한국산업인력공단"
+    },
+    {
+      "id": "exam-2027-history82",
+      "title": "한국사능력검정시험 제82회 — 접수 1/12~19·시험 2/13(심화)",
+      "category": "한국사",
+      "region": "전국",
+      "summary": "2027년 제82회 한국사능력검정시험은 심화만 시행합니다.",
+      "deadline_or_schedule": "접수 2027-01-12~01-19 · 시험 02-13(토) · 발표 02-26(금)",
+      "benefit_or_price": "심화 시험만 시행",
+      "conditions": "국사편찬위원회 한국사능력검정시험 누리집에서 접수",
+      "source_url": "https://www.history.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "국사편찬위원회"
+    },
+    {
+      "id": "exam-2027-history83",
+      "title": "한국사능력검정시험 제83회 — 접수 4/20~27·시험 5/23",
+      "category": "한국사",
+      "region": "전국",
+      "summary": "2027년 제83회 한국사능력검정시험은 심화·기본 모두 시행합니다.",
+      "deadline_or_schedule": "접수 2027-04-20~04-27 · 시험 05-23(일) · 발표 06-04(금)",
+      "benefit_or_price": "심화·기본 시행",
+      "conditions": "9급 공무원 한국사 대체는 3급 이상",
+      "source_url": "https://www.history.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "국사편찬위원회"
+    },
+    {
+      "id": "exam-2027-history84",
+      "title": "한국사능력검정시험 제84회 — 접수 7/6~13·시험 8/7",
+      "category": "한국사",
+      "region": "전국",
+      "summary": "2027년 제84회 한국사능력검정시험은 심화·기본 모두 시행합니다.",
+      "deadline_or_schedule": "접수 2027-07-06~07-13 · 시험 08-07(토) · 발표 08-20(금)",
+      "benefit_or_price": "심화·기본 시행",
+      "conditions": "국사편찬위원회 누리집 접수",
+      "source_url": "https://www.history.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "국사편찬위원회"
+    },
+    {
+      "id": "exam-2027-history85",
+      "title": "한국사능력검정시험 제85회 — 접수 9/6~13·시험 10/16(심화)",
+      "category": "한국사",
+      "region": "전국",
+      "summary": "2027년 제85회 한국사능력검정시험은 심화만 시행합니다.",
+      "deadline_or_schedule": "접수 2027-09-06~09-13 · 시험 10-16(토) · 발표 10-29(금)",
+      "benefit_or_price": "심화 시험만 시행",
+      "conditions": "국사편찬위원회 누리집 접수",
+      "source_url": "https://www.history.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "국사편찬위원회"
+    },
+    {
+      "id": "exam-2027-history86",
+      "title": "한국사능력검정시험 제86회 — 접수 11/2~9·시험 11/27(심화)",
+      "category": "한국사",
+      "region": "전국",
+      "summary": "2027년 제86회 한국사능력검정시험은 심화만 시행합니다.",
+      "deadline_or_schedule": "접수 2027-11-02~11-09 · 시험 11-27(토) · 발표 12-10(금)",
+      "benefit_or_price": "심화 시험만 시행",
+      "conditions": "국사편찬위원회 누리집 접수",
+      "source_url": "https://www.history.go.kr",
+      "verified_at": "2026-12-22",
+      "host": "국사편찬위원회"
+    },
+    {
+      "id": "exam-2027-toeic",
+      "title": "토익(TOEIC) 2027년 정기시험 — 1/16~12/25 26회",
+      "category": "어학",
+      "region": "전국",
+      "summary": "YBM 한국TOEIC위원회는 2027년 토익 정기시험을 1월 16일부터 12월 25일까지 26회 시행합니다. 2월과 8월은 월 3회입니다.",
+      "deadline_or_schedule": "제587회 2027-01-16 · 제612회 2027-12-25 · 정기접수 마감은 시험일 약 2주 전 월요일 10시",
+      "benefit_or_price": "응시료·성적 발표일은 회차별 공식 공지 확인 · 성적 발표일 낮 12시",
+      "conditions": "특별추가접수는 정기접수 마감 후 회차별 운영(응시료 상이)",
+      "source_url": "https://www.toeic.co.kr",
+      "verified_at": "2026-12-22",
+      "host": "YBM 한국TOEIC위원회"
+    },
+    {
+      "id": "exam-2027-toeic-q1",
+      "title": "토익 2027년 1분기 일정 — 587회 1/16·588회 1/31·589회 2/14",
+      "category": "어학",
+      "region": "전국",
+      "summary": "2027년 1분기 토익 정기시험 회차별 접수 마감·성적 발표일입니다.",
+      "deadline_or_schedule": "587회 시험 01-16(접수마감 01-04, 발표 01-26) · 588회 01-31(01-18, 02-09) · 589회 02-14(02-01, 02-25) · 590회 02-21(02-08, 03-02) · 591회 02-28(02-15, 03-09)",
+      "benefit_or_price": "정기접수 마감 월요일 10:00 · 시험 오전 9:20 입실",
+      "conditions": "회차별 일정은 공식 사이트에서 최종 확인",
+      "source_url": "https://www.thefirstacademy.co.kr/news/2027-first-half-language-test-schedule.html",
+      "verified_at": "2026-12-22",
+      "host": "YBM 한국TOEIC위원회"
+    },
+    {
+      "id": "exam-2027-toeic-speak",
+      "title": "토익스피킹 2027년 — 1/2~6/27 52회·매주 토·일",
+      "category": "어학",
+      "region": "전국",
+      "summary": "2027년 토익스피킹 정기시험은 1월 2일부터 6월 27일까지 52회 일정이 공개됐습니다. 주로 토·일요일에 시행하며, 설 연휴 기간에는 2월 9일(화)에 시행합니다.",
+      "deadline_or_schedule": "2027-01-02~06-27 52회 공개 · 접수 마감 시험 3일 전 10:00 · 성적 5일 뒤 12:00",
+      "benefit_or_price": "응시료 84,000원 · 성적 유효기간 2년",
+      "conditions": "토요일 시험은 수요일 10시, 일요일 시험은 목요일 10시 접수 마감 · 7~12월 일정은 추후 공개",
+      "source_url": "https://www.toeic.co.kr",
+      "verified_at": "2026-12-22",
+      "host": "YBM 한국TOEIC위원회"
+    },
+    {
+      "id": "exam-2027-opic",
+      "title": "오픽(OPIc) 2027년 — 1/2~12/30 336일 시험",
+      "category": "어학",
+      "region": "전국",
+      "summary": "오픽은 2027년 1월 2일부터 12월 30일까지 336일 시험이 잡혀 있습니다. 거의 매일 원하는 날짜에 응시할 수 있습니다.",
+      "deadline_or_schedule": "2027-01-02~12-30 336일 · 접수 시작 시험 32일 전 · 마감 시험 2일 전 · 성적 5일 뒤",
+      "benefit_or_price": "응시료 84,000원 · 성적 유효기간 2년",
+      "conditions": "같은 언어 재응시는 최근 응시일부터 25일 경과 후 · 시험 없는 날 29일(설 연휴 2/6~8, 추석 9/14~16 등)",
+      "source_url": "https://www.opic.co.kr",
+      "verified_at": "2026-12-22",
+      "host": "멀티캠퍼스"
+    },
+    {
+      "id": "exam-2027-computer",
+      "title": "컴퓨터활용능력 2027년 상시시험 접수 1/4 시작",
+      "category": "국가기술자격",
+      "region": "전국",
+      "summary": "대한상공회의소가 시행하는 컴퓨터활용능력 상시시험의 2027년 접수가 1월 4일(월)부터 시작됩니다.",
+      "deadline_or_schedule": "2027-01-04(월) 상시시험 접수 시작",
+      "benefit_or_price": "1급·2급 상시시험",
+      "conditions": "대한상공회의소 자격평가사업단 누리집에서 접수·일정 확인",
+      "source_url": "https://license.korcham.net",
+      "verified_at": "2026-12-22",
+      "host": "대한상공회의소"
+    },
+    {
+      "id": "exam-2027-check",
+      "title": "시험 일정 확인처 — 큐넷·국사편찬위·인사혁신처·YBM·OPIc",
+      "category": "문의",
+      "region": "전국",
+      "summary": "시험 일정은 주관 기관 공식 공고가 우선입니다. 시행처 사정으로 일정이 바뀔 수 있으므로 접수 전 공식 누리집에서 다시 확인하세요.",
+      "deadline_or_schedule": "연중",
+      "benefit_or_price": "무료 조회",
+      "conditions": "큐넷 q-net.or.kr · 국사편찬위원회 history.go.kr · 인사혁신처 mpm.go.kr · 토익 toeic.co.kr · 오픽 opic.co.kr",
+      "source_url": "https://www.q-net.or.kr",
+      "verified_at": "2026-12-22",
+      "host": "각 주관 기관"
+    }
+  ],
+  "short_title": "2027 시험일정",
+  "keywords": [
+    "2027 시험일정",
+    "정보처리기사",
+    "한국사능력검정시험",
+    "공인중개사",
+    "9급 공무원",
+    "7급 공무원",
+    "PSAT",
+    "토익",
+    "오픽",
+    "토익스피킹"
+  ],
+  "sources": [
+    {
+      "name": "큐넷(Q-Net) — 한국산업인력공단 국가자격시험",
+      "url": "https://www.q-net.or.kr"
+    },
+    {
+      "name": "인사혁신처 공고 제2026-595호 — 2027년도 국가공무원 공개경쟁채용시험 등 일정(2026-11-05)",
+      "url": "https://www.mpm.go.kr/mpm/comm/noti/mpmNotice/?boardId=bbs_0000000000000205&category=&cntId=1134&mode=view&pageIdx=1"
+    },
+    {
+      "name": "대한민국 정책브리핑 — 2027년도 PSAT·국가공무원 공채시험 일정 발표(2026-11-11)",
+      "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148975475"
+    },
+    {
+      "name": "한국산업인력공단 — 2027년도 국가전문자격시험 시행일정 사전공고(2026-11-27)",
+      "url": "https://www.epass-adm.com"
+    },
+    {
+      "name": "TOEIC 공식 사이트 — 2027 시험일정",
+      "url": "https://www.toeic.co.kr"
+    },
+    {
+      "name": "OPIc 공식 사이트 — 시험일정",
+      "url": "https://www.opic.co.kr"
+    },
+    {
+      "name": "브랜드 에이아이 에듀 — 2027 자격증 시험일정 캘린더(2026-12-18)",
+      "url": "https://edu.brandaihub.com/p/2027-certificate-exam-dday-calendar/"
+    },
+    {
+      "name": "더퍼스트 교육뉴스 — 2027 상반기 어학시험 일정(2026-12-10)",
+      "url": "https://www.thefirstacademy.co.kr/news/2027-first-half-language-test-schedule.html"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "2027년 9급 공무원 시험은 언제인가요?",
+      "a": "원서접수는 2027년 1월 25일 9시~1월 29일 18시, 필기시험은 3월 27일, 필기 합격자 발표는 4월 30일, 면접은 5월 27일~6월 1일, 최종 합격자 발표는 6월 16일입니다. 2027년부터 필기 공통과목 한국사는 한국사능력검정시험 3급 이상으로 대체되며, 필기시험 전날까지 등급이 발표된 시험만 인정됩니다."
+    },
+    {
+      "q": "정보처리기사 2027년 시험 일정은?",
+      "a": "1회 필기 원서접수는 1월 18~21일, 필기시험은 2월 12일~3월 2일, 필기 발표는 3월 10일입니다. 1회 실기 접수는 3월 22~25일, 실기시험은 4월 17일~5월 4일, 발표는 6월 11일입니다. 2회 필기는 5월 7일(접수 4/12~15), 3회 필기는 8월 13일(접수 7/20~23) 시행 예정입니다."
+    },
+    {
+      "q": "한국사능력검정시험 2027년 회차는 몇 번인가요?",
+      "a": "2027년에는 제82회~86회 모두 5회 시행합니다. 82회는 접수 1월 12~19일·시험 2월 13일(심화), 83회는 4월 20~27일 접수·5월 23일 시험(심화·기본), 84회는 7월 6~13일 접수·8월 7일 시험(심화·기본), 85회는 9월 6~13일 접수·10월 16일 시험(심화), 86회는 11월 2~9일 접수·11월 27일 시험(심화)입니다."
+    },
+    {
+      "q": "토익과 오픽 2027년 일정은 어떻게 되나요?",
+      "a": "토익 정기시험은 2027년 1월 16일(제587회)부터 12월 25일(제612회)까지 26회 시행합니다. 토익스피킹은 1월 2일부터 6월 27일까지 52회 일정이 공개됐고, 매주 토·일요일에 시행합니다. 오픽은 1월 2일부터 12월 30일까지 336일 시험이 있고, 토익스피킹·오픽 응시료는 각 84,000원입니다."
+    }
+  ]
+}
