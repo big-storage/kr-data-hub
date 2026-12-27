@@ -2,10 +2,10 @@
   "dataset": "public-events-quizzes",
   "title": "공공기관·지자체 무료 이벤트·퀴즈 마감 피드",
   "description": "공공기관·지자체·지역방송이 진행 중인 퀴즈·설문·투표·댓글 이벤트의 마감일, 경품, 참여 조건과 확인된 정답을 정리한 피드입니다. 개인정보는 담지 않습니다.",
-  "updated_at": "2026-12-27T05:39:22+09:00",
+  "updated_at": "2026-12-28T05:33:11+09:00",
   "source_policy": "모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.",
   "schema_version": "1.0",
-  "item_count": 55,
+  "item_count": 57,
   "items": [
     {
       "id": "kepco-quiz-2nd",
@@ -759,6 +759,32 @@
       "conditions": "참여 조건·정답은 공지 원문 확인",
       "source_url": "https://form.naver.com/response/BRttfUa5P5a",
       "verified_at": "2026-12-26",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-e4f96496",
+      "title": "한국콘텐츠진흥원(KOCCA) 「2026년 SNS 이용 만족도 및 정책사업 체감도 조사」",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "한국콘텐츠진흥원(KOCCA) 「2026년 SNS 이용 만족도 및 정책사업 체감도 조사」 — 경품: 네이버페이 포인트 1만원권 250명 추첨",
+      "deadline_or_schedule": "기간 2026-12-21 10:00~12-30 23:59(폼 표기 12.17 16:01~12.31 00:00)",
+      "benefit_or_price": "네이버페이 포인트 1만원권 250명 추첨",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://form.naver.com/response/9y1ZKj5HJeS",
+      "verified_at": "2026-12-27",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-56d492bb",
+      "title": "해태제과 「버터링&사브레 사연공모 이벤트」 12월 회차",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "해태제과 「버터링&사브레 사연공모 이벤트」 12월 회차 — 경품: 사브레 252g 1BOX 10명 · 버터링 194g 1BOX 10명",
+      "deadline_or_schedule": "기간 2026-12-01~12-31(발표 2027년 1월 초 홈페이지 당첨자 발표 게시판)",
+      "benefit_or_price": "사브레 252g 1BOX 10명 · 버터링 194g 1BOX 10명",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://form.naver.com/response/3ZsjIwArV5r",
+      "verified_at": "2026-12-27",
       "feed_source": "local-quiz-notes"
     }
   ],

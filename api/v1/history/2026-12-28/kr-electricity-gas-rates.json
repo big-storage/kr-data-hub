@@ -1,0 +1,377 @@
+{
+  "dataset": "kr-electricity-gas-rates",
+  "title": "2026년 전기·도시가스·수도 요금 기준표",
+  "description": "한국전력 주택용 저압 누진요금표와 기후환경·연료비조정요금(2026년 4분기), 서울 도시가스 주택용·업무용 단가(2026-11-01), 서울 가정용 상수도·하수도·물이용부담금 요율을 정리했습니다.",
+  "updated_at": "2026-12-23T23:59:00+09:00",
+  "source_policy": "모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.",
+  "schema_version": "1.0",
+  "item_count": 23,
+  "items": [
+    {
+      "id": "eg-residential-low",
+      "title": "주택용 저압 누진요금표 (1~6월·9~12월) — 120.0 / 214.6 / 307.3원/kWh",
+      "category": "전기요금",
+      "region": "전국",
+      "summary": "200kWh 이하: 기본요금 910원·kWh당 120.0원, 201~400kWh: 기본요금 1,600원·214.6원, 400kWh 초과: 기본요금 7,300원·307.3원입니다. 기본요금은 사용량이 속한 단계 하나만 붙습니다.",
+      "deadline_or_schedule": "1~6월·9~12월",
+      "benefit_or_price": "1단계 120.0원/kWh~3단계 307.3원/kWh",
+      "conditions": "한국전력 주택용 저압(표준전압 100~380V)",
+      "source_url": "https://www.easylaw.go.kr/CSP/csp2/issueQa/getIssueQaDetail.do?issueqaSeq=407",
+      "verified_at": "2026-12-23",
+      "host": "한국전력 전기공급약관 별표1"
+    },
+    {
+      "id": "eg-residential-summer",
+      "title": "하계(7~8월) 누진 구간 확대 — 300 / 450kWh",
+      "category": "전기요금",
+      "region": "전국",
+      "summary": "7월 1일부터 8월 31일까지는 1단계 300kWh 이하, 2단계 301~450kWh, 3단계 450kWh 초과로 구간이 넓어집니다. 단가(120.0·214.6·307.3원)와 기본요금(910·1,600·7,300원)은 일반 기간과 같습니다.",
+      "deadline_or_schedule": "7월 1일~8월 31일",
+      "benefit_or_price": "구간 상한 300·450kWh",
+      "conditions": "하계 구간 적용",
+      "source_url": "https://www.easylaw.go.kr/CSP/csp2/issueQa/getIssueQaDetail.do?issueqaSeq=407",
+      "verified_at": "2026-12-23",
+      "host": "한국전력 전기공급약관 별표1"
+    },
+    {
+      "id": "eg-superuser",
+      "title": "슈퍼유저 요금 — 7~8월·12~2월 1,000kWh 초과분 736.2원/kWh",
+      "category": "전기요금",
+      "region": "전국",
+      "summary": "하계(7~8월)와 동계(12~2월)에 월 사용량 1,000kWh를 넘으면 초과분에 736.2원/kWh를 적용합니다. 초과분 앞의 사용량은 누진 단가 그대로입니다.",
+      "deadline_or_schedule": "7~8월·12~2월",
+      "benefit_or_price": "초과분 736.2원/kWh",
+      "conditions": "월 1,000kWh 초과 주택용 저압",
+      "source_url": "https://stoogoo.co.kr/kepco-electricity-rate-table/",
+      "verified_at": "2026-12-23",
+      "host": "한국전력 요금표"
+    },
+    {
+      "id": "eg-tier-calc",
+      "title": "누진제 계산 — 구간별로 나눠 합산",
+      "category": "전기요금",
+      "region": "전국",
+      "summary": "450kWh를 넘겨도 사용한 전력 전체에 3단계 단가가 붙는 것은 아닙니다. 500kWh를 쓰면 처음 300kWh는 1단계, 다음 150kWh는 2단계, 나머지 50kWh에만 3단계 단가가 적용됩니다.",
+      "deadline_or_schedule": "매월",
+      "benefit_or_price": "구간별 합산",
+      "conditions": "주택용 저압",
+      "source_url": "https://stoogoo.co.kr/kepco-electricity-rate-table/",
+      "verified_at": "2026-12-23",
+      "host": "스투구 머니랩 정리"
+    },
+    {
+      "id": "eg-climate",
+      "title": "기후환경요금 9.0원/kWh",
+      "category": "전기요금",
+      "region": "전국",
+      "summary": "신재생에너지 의무이행 7.7원 + 배출권거래 1.1원 + 석탄발전 감축 0.2원을 더한 9.0원/kWh가 2023년 1월부터 적용되고 있습니다.",
+      "deadline_or_schedule": "2023-01부터",
+      "benefit_or_price": "9.0원/kWh",
+      "conditions": "전기요금 구성 항목",
+      "source_url": "https://stoogoo.co.kr/kepco-electricity-rate-table/",
+      "verified_at": "2026-12-23",
+      "host": "한국전력 안내"
+    },
+    {
+      "id": "eg-fuel-2026q4",
+      "title": "2026년 4분기 연료비조정단가 +5.0원/kWh — 10~12월 동결",
+      "category": "전기요금",
+      "region": "전국",
+      "summary": "한국전력은 2026년 4분기 연료비조정단가를 직전 분기와 같은 kWh당 +5.0원으로 유지했습니다. 기본요금·전력량요금·기후환경요금도 바뀌지 않아 4분기 전기요금은 동결됐습니다.",
+      "deadline_or_schedule": "2026-10~2026-12",
+      "benefit_or_price": "+5.0원/kWh",
+      "conditions": "연료비조정단가 상한 적용(18분기 연속)",
+      "source_url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2759",
+      "verified_at": "2026-12-23",
+      "host": "한국전력 공지"
+    },
+    {
+      "id": "eg-fuel-2026q4-calc",
+      "title": "4분기 필요조정단가는 7.3원 → 상한 ±5원 적용해 5.0원",
+      "category": "전기요금",
+      "region": "전국",
+      "summary": "실적연료비 549.64원/kg에서 차감 후 기준연료비 494.63원/kg을 빼면 변동연료비 55.01원/kg, 변환계수 0.1335kg/kWh를 곱하면 필요조정단가 7.3원입니다. 상하한 ±5원 제한에 따라 5.0원으로 확정됐습니다.",
+      "deadline_or_schedule": "2026년 4분기",
+      "benefit_or_price": "7.3원 → 5.0원",
+      "conditions": "연료비조정단가 ±5원 상하한",
+      "source_url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2759",
+      "verified_at": "2026-12-23",
+      "host": "한국전력 공지"
+    },
+    {
+      "id": "eg-bill-components",
+      "title": "전기요금 구성 — 기본+전력량+기후환경+연료비조정, 부가세 10%·기금 2.7%",
+      "category": "전기요금",
+      "region": "전국",
+      "summary": "전기요금은 기본요금, 전력량요금, 기후환경요금, 연료비조정요금의 합계입니다. 여기에 부가가치세 10%와 전력산업기반기금 2.7%가 붙습니다.",
+      "deadline_or_schedule": "매월",
+      "benefit_or_price": "4개 항목 합산 + 세금·기금",
+      "conditions": "한국전력 기본공급약관 제67조",
+      "source_url": "https://www.easylaw.go.kr/CSP/csp2/issueQa/getIssueQaDetail.do?issueqaSeq=407",
+      "verified_at": "2026-12-23",
+      "host": "찾기 쉬운 생활법령정보"
+    },
+    {
+      "id": "eg-example-400",
+      "title": "예시 — 400kWh 83,530원, 401kWh 90,310원 (일반 기간·세금 포함)",
+      "category": "전기요금",
+      "region": "전국",
+      "summary": "400kWh에서 1kWh만 넘어도 기본요금이 1,600원에서 7,300원으로 뛰어 6,780원이 더 나옵니다. 3단계 문턱 직전이 가장 큰 절약 구간입니다. 기후환경 9.0원·연료비조정 +5.0원·부가세·기금을 반영한 추정 금액입니다.",
+      "deadline_or_schedule": "1~6월·9~12월",
+      "benefit_or_price": "400kWh 83,530원 / 401kWh 90,310원",
+      "conditions": "복지할인·단일계약 미반영",
+      "source_url": "https://stoogoo.co.kr/kepco-electricity-rate-table/",
+      "verified_at": "2026-12-23",
+      "host": "스투구 머니랩 계산"
+    },
+    {
+      "id": "eg-tier-alert",
+      "title": "누진 3단계 진입 전 실시간 알림 서비스 (2026-07 시행)",
+      "category": "전기요금",
+      "region": "전국",
+      "summary": "한국전력은 고객의 전기 사용량이 주택용 누진 3단계 진입 기준의 80%에 도달하면 실시간으로 알림을 보내는 서비스를 2026년 7월부터 시행했습니다.",
+      "deadline_or_schedule": "2026-07부터",
+      "benefit_or_price": "무료 알림",
+      "conditions": "한국전력 고객",
+      "source_url": "https://www.yna.co.kr/view/AKR20260721043100003",
+      "verified_at": "2026-12-23",
+      "host": "연합뉴스"
+    },
+    {
+      "id": "eg-gas-seoul",
+      "title": "서울 도시가스 주택용 22.5268원/MJ (2026-11-01 적용)",
+      "category": "도시가스",
+      "region": "서울",
+      "summary": "서울시 도시가스 주택용 소비자요금은 2026년 11월 1일 조정 후 22.5268원/MJ(도매 20.8495 + 소매 1.6773)로 변동이 없습니다. 기본요금은 주택용 월 1,250원/가구이고 부가세는 별도입니다.",
+      "deadline_or_schedule": "2026-11-01부터",
+      "benefit_or_price": "22.5268원/MJ + 기본요금 1,250원/월",
+      "conditions": "서울 공급사 공통 주택용 단가",
+      "source_url": "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200012",
+      "verified_at": "2026-12-23",
+      "host": "서울시 물가정보"
+    },
+    {
+      "id": "eg-gas-office",
+      "title": "서울 도시가스 업무용 30.4894원/MJ (+1.97%, 2026-11-01)",
+      "category": "도시가스",
+      "region": "서울",
+      "summary": "2026년 11월 1일 조정으로 업무용 요금이 29.8989원에서 30.4894원/MJ로 0.5905원(1.97%) 올랐습니다.",
+      "deadline_or_schedule": "2026-11-01부터",
+      "benefit_or_price": "30.4894원/MJ",
+      "conditions": "업무용",
+      "source_url": "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200012",
+      "verified_at": "2026-12-23",
+      "host": "서울시 물가정보"
+    },
+    {
+      "id": "eg-gas-season",
+      "title": "도시가스 계절 구분 — 동절기 12~3월·하절기 6~9월·기타월 4~5월·10~11월",
+      "category": "도시가스",
+      "region": "서울",
+      "summary": "서울시 도시가스 요금표의 계절 구분입니다. 업종별(일반용 영업1·영업2, 냉난방공조용 등)로 동절기·하절기·기타월 단가가 달라집니다.",
+      "deadline_or_schedule": "연중",
+      "benefit_or_price": "계절별 단가",
+      "conditions": "용도별 계절 구분",
+      "source_url": "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200012",
+      "verified_at": "2026-12-23",
+      "host": "서울시 물가정보"
+    },
+    {
+      "id": "eg-gas-calc",
+      "title": "도시가스 요금 계산 — 사용량×보정계수×평균열량×단가 + 기본료 + 부가세 10%",
+      "category": "도시가스",
+      "region": "서울",
+      "summary": "주택용 요금은 {(사용량 × 보정계수) × 평균열량 × 요금단가 + 기본료 + 교체비} + 부가세 10%입니다. 계량기 m³에 평균열량(약 43.1MJ/m³)을 곱해 MJ 단위로 정산합니다.",
+      "deadline_or_schedule": "매월",
+      "benefit_or_price": "1m³ ≈ 43.1MJ",
+      "conditions": "서울도시가스 계산식",
+      "source_url": "https://www.seoulgas.co.kr/front/payment/costCount",
+      "verified_at": "2026-12-23",
+      "host": "서울도시가스"
+    },
+    {
+      "id": "eg-gas-dual",
+      "title": "취사·난방 겸용은 516MJ까지 취사단가 적용",
+      "category": "도시가스",
+      "region": "서울",
+      "summary": "주택용 중 취사·난방 겸용 수요가는 516MJ까지는 취사 단가를 적용합니다. 서울은 취사·난방 단가가 22.5268원/MJ로 같습니다.",
+      "deadline_or_schedule": "매월",
+      "benefit_or_price": "516MJ까지 취사 단가",
+      "conditions": "취사·난방 겸용",
+      "source_url": "https://www.seoulgas.co.kr/front/payment/costCount",
+      "verified_at": "2026-12-23",
+      "host": "서울도시가스"
+    },
+    {
+      "id": "eg-gas-example",
+      "title": "예시 — 서울 주택용 100m³(4,310MJ) 108,174원 (부가세 포함)",
+      "category": "도시가스",
+      "region": "서울",
+      "summary": "100m³ × 43.1MJ = 4,310MJ × 22.5268원 = 97,090원에 기본요금 1,250원을 더한 98,340원의 110%가 108,174원입니다. 2026-11-30 요금표 기준 계산 예시입니다.",
+      "deadline_or_schedule": "2026년 요금표",
+      "benefit_or_price": "108,174원",
+      "conditions": "월 100m³ 사용 가정",
+      "source_url": "https://bal.pe.kr/tools/gasbill/",
+      "verified_at": "2026-12-23",
+      "host": "bal.pe.kr 도시가스 계산기"
+    },
+    {
+      "id": "eg-water-supply",
+      "title": "서울 가정용 상수도 580원/m³ — 구간 없음",
+      "category": "수도요금",
+      "region": "서울",
+      "summary": "서울시 가정용 상수도 사용요금은 2023년 1월 1일부터 1m³당 580원으로, 사용량과 관계없이 단일 요율입니다.",
+      "deadline_or_schedule": "2023-01-01부터",
+      "benefit_or_price": "580원/m³",
+      "conditions": "서울 가정용 상수도",
+      "source_url": "https://i121.seoul.go.kr/cs/cyber/front/cgcalc/NR_chargeTypeTariffInfo.do?_m=",
+      "verified_at": "2026-12-23",
+      "host": "서울아리수본부"
+    },
+    {
+      "id": "eg-water-sewer",
+      "title": "서울 가정용 하수도 480원/m³ (2026) → 560원 (2027)",
+      "category": "수도요금",
+      "region": "서울",
+      "summary": "서울시 가정용 하수도 사용료는 누진제가 폐지되고 2026년 480원/m³에서 2027년 560원, 2028년 630원, 2029년 700원, 2030년 770원으로 매년 오릅니다.",
+      "deadline_or_schedule": "2026년 480원 → 2027년 560원",
+      "benefit_or_price": "480원/m³(2026)",
+      "conditions": "서울 가정용 하수도",
+      "source_url": "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200014",
+      "verified_at": "2026-12-23",
+      "host": "서울시 물가정보"
+    },
+    {
+      "id": "eg-water-sewer-general",
+      "title": "서울 일반용 하수도 — 30m³ 이하 580원(2026) → 660원(2027)",
+      "category": "수도요금",
+      "region": "서울",
+      "summary": "일반용 하수도 사용료는 2026년 30m³ 이하 580원, 30~100m³ 1,550원, 100~1,000m³ 2,100원, 1,000m³ 초과 2,200원입니다. 2027년에는 각각 660·1,690·2,200·2,300원으로 오릅니다.",
+      "deadline_or_schedule": "2026~2030년 단계 인상",
+      "benefit_or_price": "30m³ 이하 580원(2026)",
+      "conditions": "서울 일반용 하수도",
+      "source_url": "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200014",
+      "verified_at": "2026-12-23",
+      "host": "서울시 물가정보"
+    },
+    {
+      "id": "eg-water-fund",
+      "title": "물이용부담금 170원/m³",
+      "category": "수도요금",
+      "region": "서울",
+      "summary": "물이용부담금은 업종과 관계없이 1m³당 170원이 부과되며 2011년 1월 1일 이후 사용분부터 적용되었습니다.",
+      "deadline_or_schedule": "2011-01-01부터",
+      "benefit_or_price": "170원/m³",
+      "conditions": "서울 전 업종",
+      "source_url": "https://i121.seoul.go.kr/cs/cyber/front/cgcalc/NR_chargeTypeTariffInfo.do?_m=",
+      "verified_at": "2026-12-23",
+      "host": "서울아리수본부"
+    },
+    {
+      "id": "eg-water-base",
+      "title": "계량기 구경별 기본요금 — 15mm 1,080원, 20mm 3,000원",
+      "category": "수도요금",
+      "region": "서울",
+      "summary": "수도요금에는 계량기 구경별 월 기본요금이 붙습니다. 15mm 1,080원, 20mm 3,000원, 25mm 5,200원, 32mm 9,400원, 40mm 16,000원, 50mm 25,000원입니다.",
+      "deadline_or_schedule": "매월",
+      "benefit_or_price": "15mm 1,080원~50mm 25,000원",
+      "conditions": "서울 수도계량기 구경별",
+      "source_url": "https://i121.seoul.go.kr/cs/cyber/front/cgcalc/NR_chargeTypeTariffInfo.do?_m=",
+      "verified_at": "2026-12-23",
+      "host": "서울아리수본부"
+    },
+    {
+      "id": "eg-water-example",
+      "title": "예시 — 서울 가정용 월 20m³ 25,680원",
+      "category": "수도요금",
+      "region": "서울",
+      "summary": "상수도 20×580=11,600원, 하수도 20×480=9,600원, 물이용부담금 20×170=3,400원, 15mm 기본요금 1,080원을 더하면 월 25,680원입니다. 2026년 요율 기준입니다.",
+      "deadline_or_schedule": "2026년 요율",
+      "benefit_or_price": "월 20m³ 25,680원",
+      "conditions": "15mm 계량기 가구",
+      "source_url": "https://i121.seoul.go.kr/cs/cyber/front/cgcalc/NR_chargeTypeTariffInfo.do?_m=",
+      "verified_at": "2026-12-23",
+      "host": "서울아리수본부 요율 계산"
+    },
+    {
+      "id": "eg-check",
+      "title": "요금 확인처 — 한전ON·서울도시가스·아리수·120",
+      "category": "확인 방법",
+      "region": "전국",
+      "summary": "실제 청구액은 한국전력(한전ON, 123), 서울도시가스(1588-5788), 서울아리수본부(121), 다산콜센터(120) 또는 각 고지서에서 확인합니다.",
+      "deadline_or_schedule": "상시",
+      "benefit_or_price": "공식 고지서 기준",
+      "conditions": "지역·계약종별 따라 다름",
+      "source_url": "https://www.easylaw.go.kr/CSP/csp2/issueQa/getIssueQaDetail.do?issueqaSeq=407",
+      "verified_at": "2026-12-23",
+      "host": "한국전력·서울시"
+    }
+  ],
+  "short_title": "전기·가스·수도 요금표",
+  "keywords": [
+    "전기요금표",
+    "주택용 누진제",
+    "슈퍼유저 요금",
+    "연료비조정단가",
+    "도시가스 요금",
+    "서울 수도요금",
+    "하수도 요금",
+    "기후환경요금"
+  ],
+  "sources": [
+    {
+      "name": "찾기 쉬운 생활법령정보 — 주택용 전기요금 누진제 (한국전력 기본공급약관 별표1)",
+      "url": "https://www.easylaw.go.kr/CSP/csp2/issueQa/getIssueQaDetail.do?issueqaSeq=407"
+    },
+    {
+      "name": "한국전력 — 2026년 4분기 연료비조정단가 산정내역 (2026-09-21)",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2759"
+    },
+    {
+      "name": "서울시 물가정보 — 서울시 도시가스 용도별 소비자요금 (2026-11-01 적용)",
+      "url": "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200012"
+    },
+    {
+      "name": "서울시 물가정보 — 하수도사용료 요율 (2026~2030)",
+      "url": "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200014"
+    },
+    {
+      "name": "서울아리수본부 — 요금업종별요율표",
+      "url": "https://i121.seoul.go.kr/cs/cyber/front/cgcalc/NR_chargeTypeTariffInfo.do?_m="
+    },
+    {
+      "name": "서울도시가스 — 요금계산 안내",
+      "url": "https://www.seoulgas.co.kr/front/payment/costCount"
+    },
+    {
+      "name": "연합뉴스 — 한전, 누진 3단계 진입 전 실시간 알림 (2026-07-21)",
+      "url": "https://www.yna.co.kr/view/AKR20260721043100003"
+    },
+    {
+      "name": "스투구 머니랩 — 한전 전기요금표 2026 (2026-10-26)",
+      "url": "https://stoogoo.co.kr/kepco-electricity-rate-table/"
+    },
+    {
+      "name": "bal.pe.kr — 도시가스 요금 지역별 계산기 (2026-11-30 요금표 확인)",
+      "url": "https://bal.pe.kr/tools/gasbill/"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "한국전력 주택용 전기요금은 2026년 4분기에 올랐나요?",
+      "a": "아니요. 2026년 4분기(10~12월) 연료비조정단가는 kWh당 +5.0원으로 동결됐고 기본요금·전력량요금·기후환경요금도 그대로입니다. 연료비조정단가 상한(+5원)이 18분기 연속 적용된 상태입니다."
+    },
+    {
+      "q": "여름철에는 누진 구간이 달라지나요?",
+      "a": "네. 7~8월 하계에는 1단계가 300kWh 이하, 2단계가 301~450kWh, 3단계가 450kWh 초과로 구간이 넓어집니다. 단가와 기본요금은 910원·1,600원·7,300원과 120.0원·214.6원·307.3원/kWh로 같습니다."
+    },
+    {
+      "q": "서울 도시가스 주택용 요금은 얼마인가요?",
+      "a": "2026년 11월 1일 적용 단가는 22.5268원/MJ이고 기본요금은 월 1,250원/가구입니다. 부가가치세 10%는 별도입니다. 사용량(m³)에 월간 평균열량(약 43.1MJ/m³)을 곱해 MJ로 환산한 뒤 단가를 적용합니다."
+    },
+    {
+      "q": "서울 수도요금은 2027년에 오르나요?",
+      "a": "상수도(가정용 580원/m³)는 그대로이고, 하수도 사용료만 가정용 기준 2026년 480원/m³에서 2027년 560원/m³으로 오릅니다. 2028년 630원, 2029년 700원, 2030년 770원으로 단계적으로 인상됩니다."
+    }
+  ]
+}

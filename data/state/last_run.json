@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-26T05:40:29+09:00",
-  "date": "2026-12-26",
+  "checked_at": "2026-12-27T05:39:22+09:00",
+  "date": "2026-12-27",
   "watch": [
     {
       "name": "소비자24 리콜뉴스 (파서: 새 리콜 공고 추출)",
@@ -77,8 +77,8 @@
     {
       "name": "하이원리조트 공식 (변화 감지용)",
       "url": "https://www.high1.com/",
-      "status": "ok",
-      "changed": true
+      "status": "error",
+      "error": "Remote end closed connection without response"
     },
     {
       "name": "큐넷 국가자격시험 (변화 감지용)",
@@ -148,13 +148,13 @@
     },
     {
       "name": "오늘 이벤트 노트",
-      "url": "/workspace/scheduled-actions/📋-오늘의-이벤트-리스트업/notes-2026-12-26.md",
+      "url": "/workspace/scheduled-actions/📋-오늘의-이벤트-리스트업/notes-2026-12-27.md",
       "status": "missing"
     }
   ],
   "added": {
     "consumer-recalls-safety": 0,
-    "public-events-quizzes": 4
+    "public-events-quizzes": 2
   },
   "errors": [],
   "parsed_local_items": 9,
@@ -165,7 +165,12 @@
   },
   "git": {
     "changed": true,
-    "commit": " create mode 100644 api/v1/history/2026-12-26/youth-welfare-grants.json",
-    "push": "fatal: unable to access 'https://github.com/big-storage/kr-data-hub.git/': The requested URL returned error: 403"
+    "commit": " create mode 100644 api/v1/history/2026-12-27/youth-welfare-grants.json",
+    "push": "ok"
+  },
+  "indexnow": {
+    "submitted": 12,
+    "status": 200,
+    "key_location": "https://big-storage.github.io/kr-data-hub/fe11122e05300700945754d9cac8f750.txt"
   }
 }
