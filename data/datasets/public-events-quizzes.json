@@ -3,7 +3,7 @@
   "title": "공공기관·지자체 무료 이벤트·퀴즈 마감 피드",
   "short_title": "이벤트·퀴즈",
   "description": "공공기관·지자체·지역방송이 진행 중인 퀴즈·설문·투표·댓글 이벤트의 마감일, 경품, 참여 조건과 확인된 정답을 정리한 피드입니다. 개인정보는 담지 않습니다.",
-  "updated_at": "2026-12-28T05:33:11+09:00",
+  "updated_at": "2026-12-29T05:34:31+09:00",
   "schema_version": "1.0",
   "keywords": [
     "공공기관 퀴즈",
@@ -837,7 +837,33 @@
       "source_url": "https://form.naver.com/response/3ZsjIwArV5r",
       "verified_at": "2026-12-27",
       "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-40243a4f",
+      "title": "한국콘텐츠진흥원(KOCCA) 「글로벌 게임산업 트렌드 Vol.79 만족도 조사」",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "한국콘텐츠진흥원(KOCCA) 「글로벌 게임산업 트렌드 Vol.79 만족도 조사」 — 경품: 배달의민족 2만원권 20명·KOCCA LED 키캡 키링 10명 추첨",
+      "deadline_or_schedule": "기간 2026.11.2~12.31 23:59:59",
+      "benefit_or_price": "배달의민족 2만원권 20명·KOCCA LED 키캡 키링 10명 추첨",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://kocca.kr/global/2026_9+10/survey.html",
+      "verified_at": "2026-12-28",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-16d86336",
+      "title": "광명시 「공공자전거(광명이) 이용실태 및 시민 만족도 조사」",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "광명시 「공공자전거(광명이) 이용실태 및 시민 만족도 조사」 — 경품: 모바일 커피 쿠폰 50명 추첨",
+      "deadline_or_schedule": "기간 12.24~12.31 23:30",
+      "benefit_or_price": "모바일 커피 쿠폰 50명 추첨",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://form.naver.com/response/CYkx3TaltTQ",
+      "verified_at": "2026-12-28",
+      "feed_source": "local-quiz-notes"
     }
   ],
-  "item_count": 57
+  "item_count": 59
 }

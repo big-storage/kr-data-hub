@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-27T05:39:22+09:00",
-  "date": "2026-12-27",
+  "checked_at": "2026-12-28T05:33:11+09:00",
+  "date": "2026-12-28",
   "watch": [
     {
       "name": "소비자24 리콜뉴스 (파서: 새 리콜 공고 추출)",
@@ -77,8 +77,8 @@
     {
       "name": "하이원리조트 공식 (변화 감지용)",
       "url": "https://www.high1.com/",
-      "status": "error",
-      "error": "Remote end closed connection without response"
+      "status": "ok",
+      "changed": true
     },
     {
       "name": "큐넷 국가자격시험 (변화 감지용)",
@@ -148,7 +148,7 @@
     },
     {
       "name": "오늘 이벤트 노트",
-      "url": "/workspace/scheduled-actions/📋-오늘의-이벤트-리스트업/notes-2026-12-27.md",
+      "url": "/workspace/scheduled-actions/📋-오늘의-이벤트-리스트업/notes-2026-12-28.md",
       "status": "missing"
     }
   ],
@@ -157,7 +157,7 @@
     "public-events-quizzes": 2
   },
   "errors": [],
-  "parsed_local_items": 9,
+  "parsed_local_items": 5,
   "build": {
     "returncode": 0,
     "stdout": "ems  updated=2026-12-22T22:30:00+09:00\n  kr-tax-calendar-2027          28 items  updated=2026-12-23T23:59:00+09:00\n  kr-minimum-wage-2027          19 items  updated=2026-12-23T23:59:00+09:00\n  kr-social-insurance-rates     22 items  updated=2026-12-23T23:59:00+09:00\n  kr-electricity-gas-rates      23 items  updated=2026-12-23T23:59:00+09:00\n  kr-parcel-postal-rates        23 items  updated=2026-12-23T23:59:00+09:00\n  kr-national-recreation-forests  23 items  updated=2026-12-23T23:59:00+09:00\n  kr-passport-guide             25 items  updated=2026-12-23T23:59:00+09:00\n  kr-traffic-fines              28 items  updated=2026-12-23T23:59:00+09:00\n  kr-car-inspection             19 items  updated=2026-12-23T23:59:00+09:00\n  kr-waste-disposal-guide       24 items  updated=2026-12-23T23:59:00+09:00",
@@ -165,12 +165,7 @@
   },
   "git": {
     "changed": true,
-    "commit": " create mode 100644 api/v1/history/2026-12-27/youth-welfare-grants.json",
-    "push": "ok"
-  },
-  "indexnow": {
-    "submitted": 12,
-    "status": 200,
-    "key_location": "https://big-storage.github.io/kr-data-hub/fe11122e05300700945754d9cac8f750.txt"
+    "commit": " create mode 100644 api/v1/history/2026-12-28/youth-welfare-grants.json",
+    "push": "fatal: unable to access 'https://github.com/big-storage/kr-data-hub.git/': The requested URL returned error: 403"
   }
 }
