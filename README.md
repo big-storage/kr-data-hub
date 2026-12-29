@@ -67,14 +67,14 @@ curl -s "https://kr-global-data-hub-api3.p.rapidapi.com/v1/datasets/ai-api-prici
 |---:|---|---|---:|---|
 | 1 | `childbirth-benefits` | 전국 지자체 출산·육아 지원금·혜택 DB | 18 | 2026-12-22 |
 | 2 | `mart-discounts-holidays` | 코스트코·대형마트 할인 & 점포별 의무휴업일 DB | 17 | 2026-12-22 |
-| 3 | `public-events-quizzes` | 공공기관·지자체 무료 이벤트·퀴즈 마감 피드 | 59 | 2026-12-29 |
+| 3 | `public-events-quizzes` | 공공기관·지자체 무료 이벤트·퀴즈 마감 피드 | 63 | 2026-12-30 |
 | 4 | `housing-subscriptions` | 청약·공공임대·신혼부부 주택 공고 요약 DB | 14 | 2026-12-22 |
 | 5 | `youth-welfare-grants` | 청년·직장인·소상공인 정부 지원금·정책자금 DB | 13 | 2026-12-22 |
 | 6 | `hospital-night-pharmacy` | 달빛어린이병원(야간·휴일 진료) & 휴일지킴이 약국 안내 DB | 30 | 2026-12-22 |
 | 7 | `popup-festivals` | 전국 팝업스토어·겨울 축제·무료 전시 일정 DB | 25 | 2026-12-22 |
 | 8 | `telecom-card-promos` | 알뜰폰 가성비 요금제 & 카드·생활 프로모션 요약 DB | 32 | 2026-12-22 |
 | 9 | `school-daycare-calendar` | 어린이집·유치원·초중고 입소·입학·방학 주요 일정 DB | 15 | 2026-12-22 |
-| 10 | `consumer-recalls-safety` | 식약처·소비자원 제품 리콜·위해정보 요약 DB | 27 | 2026-12-25 |
+| 10 | `consumer-recalls-safety` | 식약처·소비자원 제품 리콜·위해정보 요약 DB | 28 | 2026-12-30 |
 | 11 | `yearend-tax-guide-kr` | 2026년 귀속 연말정산·세액공제 한도·일정 DB | 18 | 2026-12-22 |
 | 12 | `kr-rail-highway-info` | 2027 설 연휴 KTX·SRT 예매 & 고속도로 통행료·요금 DB | 19 | 2026-12-22 |
 | 13 | `kr-holidays-2027` | 2027년 공휴일·대체공휴일·황금연휴 캘린더 DB | 23 | 2026-12-22 |
@@ -96,7 +96,7 @@ curl -s "https://kr-global-data-hub-api3.p.rapidapi.com/v1/datasets/ai-api-prici
 | 29 | `kr-car-inspection` | 자동차 정기검사·종합검사 주기·수수료·과태료 (2026) | 19 | 2026-12-23 |
 | 30 | `kr-waste-disposal-guide` | 서울 생활폐기물·대형폐기물 배출·수수료 안내 | 24 | 2026-12-23 |
 
-**합계: 30종 · 695건** (빌드 2026-12-29T05:35:19+09:00)
+**합계: 30종 · 700건** (빌드 2026-12-30T05:39:35+09:00)
 <!-- DATASETS-TABLE:END -->
 
 ## 원칙

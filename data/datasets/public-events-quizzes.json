@@ -3,7 +3,7 @@
   "title": "공공기관·지자체 무료 이벤트·퀴즈 마감 피드",
   "short_title": "이벤트·퀴즈",
   "description": "공공기관·지자체·지역방송이 진행 중인 퀴즈·설문·투표·댓글 이벤트의 마감일, 경품, 참여 조건과 확인된 정답을 정리한 피드입니다. 개인정보는 담지 않습니다.",
-  "updated_at": "2026-12-29T05:34:31+09:00",
+  "updated_at": "2026-12-30T05:38:34+09:00",
   "schema_version": "1.0",
   "keywords": [
     "공공기관 퀴즈",
@@ -863,7 +863,59 @@
       "source_url": "https://form.naver.com/response/CYkx3TaltTQ",
       "verified_at": "2026-12-28",
       "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-1ee42aef",
+      "title": "건설근로자공제회 「겨울철 낱말 퀴즈 이벤트」",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "건설근로자공제회 「겨울철 낱말 퀴즈 이벤트」 — 경품: 메가커피 상품권(추첨)",
+      "deadline_or_schedule": "기간 12.23~12.29(화) · 발표 12.30(수)",
+      "benefit_or_price": "메가커피 상품권(추첨)",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://docs.google.com/forms/d/e/1FAIpQLSdtogpS8OlCVRXD0tSkSKhraArBs2tgusnXUhfwzDNZXR9e_Q/viewform",
+      "verified_at": "2026-12-29",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-4bc07d20",
+      "title": "국민통합위원회 웹진 2026년 12월호 「마음을 잇다」 발행 기념 퀴즈",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "국민통합위원회 웹진 2026년 12월호 「마음을 잇다」 발행 기념 퀴즈 — 경품: 네이버페이 1만원 교환권 50명 · 편의점 모바일 5,000원 상품권 100명",
+      "deadline_or_schedule": "기간 12.24~12.30 23:59 · 발표 12.31",
+      "benefit_or_price": "네이버페이 1만원 교환권 50명 · 편의점 모바일 5,000원 상품권 100명",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform",
+      "verified_at": "2026-12-29",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-01534d75",
+      "title": "군산시 「2026년 군산시 공식 홍보채널 이용 만족도 조사」",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "군산시 「2026년 군산시 공식 홍보채널 이용 만족도 조사」 — 경품: CJ상품권 1만원권 100명",
+      "deadline_or_schedule": "기간 12.14 11:45~12.31 23:30 · 발표 2027-01-08 홈페이지",
+      "benefit_or_price": "CJ상품권 1만원권 100명",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://form.naver.com/response/K2yehtXILkv",
+      "verified_at": "2026-12-29",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-94e87719",
+      "title": "대구광역시 「금주의 퀴즈」 제385회",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "대구광역시 「금주의 퀴즈」 제385회 — 경품: 모바일 상품권",
+      "deadline_or_schedule": "기간 12.28~2027-01-03 · 발표 01-04(월)",
+      "benefit_or_price": "모바일 상품권",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=385",
+      "verified_at": "2026-12-29",
+      "feed_source": "local-quiz-notes"
     }
   ],
-  "item_count": 59
+  "item_count": 63
 }

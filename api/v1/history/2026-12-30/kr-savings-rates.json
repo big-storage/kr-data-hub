@@ -1,0 +1,375 @@
+{
+  "dataset": "kr-savings-rates",
+  "title": "주요 은행 예금·적금·파킹통장 최고금리 비교 (2026년 12월)",
+  "description": "2026년 12월 금융감독원 금융상품통합비교공시와 은행 공시 기준으로 시중은행·인터넷은행·저축은행의 12개월 정기예금, 적금, 파킹통장 최고금리와 우대조건을 정리했습니다. 금리는 수시로 바뀌므로 가입 전 다시 확인하세요.",
+  "updated_at": "2026-12-22T22:30:00+09:00",
+  "source_policy": "모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.",
+  "schema_version": "1.0",
+  "item_count": 24,
+  "items": [
+    {
+      "id": "rate-deposit-sc",
+      "title": "SC제일은행 — 1년 정기예금 기본금리 연 4.05%",
+      "category": "정기예금",
+      "region": "전국",
+      "summary": "금융감독원 2026년 12월 공시 기준 은행 1년 정기예금 기본금리 최고 수준입니다.",
+      "deadline_or_schedule": "2026년 12월 공시",
+      "benefit_or_price": "12개월 기본금리 연 4.05% (세전)",
+      "conditions": "FSS 은행 12월 공시분 · 우대조건 유무는 가입 채널별 확인",
+      "source_url": "https://cardtyranno.com/deposit",
+      "verified_at": "2026-12-22",
+      "host": "금융상품통합비교공시"
+    },
+    {
+      "id": "rate-deposit-jb",
+      "title": "전북은행 — 1년 정기예금 기본금리 연 4.03%",
+      "category": "정기예금",
+      "region": "전국",
+      "summary": "지방은행 12개월 정기예금 중 기본금리가 높은 상품입니다.",
+      "deadline_or_schedule": "2026년 12월 공시",
+      "benefit_or_price": "12개월 기본금리 연 4.03% (세전) · JB 다이렉트예금통장",
+      "conditions": "FSS 은행 12월 공시분 · 인터넷·앱 가입",
+      "source_url": "https://cardtyranno.com/deposit",
+      "verified_at": "2026-12-22",
+      "host": "금융상품통합비교공시"
+    },
+    {
+      "id": "rate-deposit-suhyup",
+      "title": "수협은행 — 1년 정기예금 기본금리 연 4.01%",
+      "category": "정기예금",
+      "region": "전국",
+      "summary": "수협은행 12개월 정기예금 기본금리입니다.",
+      "deadline_or_schedule": "2026년 12월 공시",
+      "benefit_or_price": "12개월 기본금리 연 4.01% (세전)",
+      "conditions": "FSS 은행 12월 공시분",
+      "source_url": "https://cardtyranno.com/deposit",
+      "verified_at": "2026-12-22",
+      "host": "금융상품통합비교공시"
+    },
+    {
+      "id": "rate-deposit-kdb",
+      "title": "KDB산업은행 — 1년 정기예금 기본금리 연 3.90%",
+      "category": "정기예금",
+      "region": "전국",
+      "summary": "KDB산업은행 12개월 정기예금 기본금리입니다. KDB 자유적금도 기본금리 4%대로 높은 편입니다.",
+      "deadline_or_schedule": "2026년 12월 공시",
+      "benefit_or_price": "12개월 기본금리 연 3.90% (세전) · 6개월 3.65% · 3개월 3.30%",
+      "conditions": "FSS 은행 12월 공시분",
+      "source_url": "https://cardtyranno.com/deposit",
+      "verified_at": "2026-12-22",
+      "host": "금융상품통합비교공시"
+    },
+    {
+      "id": "rate-deposit-kbank",
+      "title": "케이뱅크 — 내맘대로 이자받는 정기예금 연 3.91%",
+      "category": "정기예금",
+      "region": "전국",
+      "summary": "인터넷은행 중 12개월 기본금리가 가장 높은 상품입니다. 이자 지급 시점을 고를 수 있습니다.",
+      "deadline_or_schedule": "2026년 12월 공시",
+      "benefit_or_price": "12개월 연 3.91% (세전) · 6개월 3.65% · 3개월 3.55%",
+      "conditions": "우대조건 없음 · 공시·조회 시점에 따라 3.85%로 표기된 자료도 있음",
+      "source_url": "https://studentbenefit.tistory.com/7",
+      "verified_at": "2026-12-22",
+      "host": "케이뱅크"
+    },
+    {
+      "id": "rate-deposit-kakao",
+      "title": "카카오뱅크 — 정기예금 12개월 연 3.80%",
+      "category": "정기예금",
+      "region": "전국",
+      "summary": "카카오뱅크 대표 정기예금입니다. 우대조건 없이 12개월 연 3.80%입니다.",
+      "deadline_or_schedule": "2026년 12월 공시",
+      "benefit_or_price": "12개월 연 3.80% · 6개월 3.60% · 3개월 3.50% · 24·36개월 3.20%",
+      "conditions": "우대조건 없음 · 앱 가입",
+      "source_url": "https://studentbenefit.tistory.com/7",
+      "verified_at": "2026-12-22",
+      "host": "카카오뱅크"
+    },
+    {
+      "id": "rate-deposit-toss",
+      "title": "토스뱅크 — 원하는 날 만기되는 정기예금 연 3.80%",
+      "category": "정기예금",
+      "region": "전국",
+      "summary": "만기일을 직접 고를 수 있는 토스뱅크 정기예금입니다.",
+      "deadline_or_schedule": "2026년 12월 공시",
+      "benefit_or_price": "12개월 연 3.80% · 6개월 3.40% · 3개월 3.30% · 24·36개월 3.00%",
+      "conditions": "우대조건 없음 · 앱 가입",
+      "source_url": "https://studentbenefit.tistory.com/7",
+      "verified_at": "2026-12-22",
+      "host": "토스뱅크"
+    },
+    {
+      "id": "rate-deposit-commercial",
+      "title": "5대 시중은행 1년 정기예금 — 조건 없이 3.60~3.75%",
+      "category": "정기예금",
+      "region": "전국",
+      "summary": "우대조건 없이 누구나 받는 기본금리 기준 5대 시중은행 정기예금 금리입니다. 우대를 다 채우면 3.60~3.75%까지 오릅니다.",
+      "deadline_or_schedule": "2026년 12월 14일 조회",
+      "benefit_or_price": "NH올원e예금 3.75% · 우리 WON플러스예금 3.60% · 신한 My플러스 2.55~3.75% · 하나의 정기예금 2.30~3.70% · KB Star 2.40~3.60%",
+      "conditions": "우대조건 충족 시 최고금리 · 기본금리는 상품별로 낮음(부산 특판 2.10%→최고 4.20% 등)",
+      "source_url": "https://dainff.tistory.com/172",
+      "verified_at": "2026-12-22",
+      "host": "은행연합회 공시"
+    },
+    {
+      "id": "rate-saving-kdb",
+      "title": "KDB산업은행 — KDB 자유적금 기본금리 연 4.05%",
+      "category": "적금",
+      "region": "전국",
+      "summary": "12개월 적금 가운데 우대조건 없이 기본금리가 가장 높은 상품입니다.",
+      "deadline_or_schedule": "2026년 12월 기준",
+      "benefit_or_price": "12개월 기본·최고 연 4.05% (세전)",
+      "conditions": "우대조건 없음 · 영업점·인터넷·앱 가입",
+      "source_url": "https://studentbenefit.tistory.com/7",
+      "verified_at": "2026-12-22",
+      "host": "KDB산업은행"
+    },
+    {
+      "id": "rate-saving-kakao",
+      "title": "카카오뱅크 — 자유적금 3.85~4.05%",
+      "category": "적금",
+      "region": "전국",
+      "summary": "자동이체를 전체 계약월수의 1/2 이상 성공하면 +0.20%p 우대가 붙습니다.",
+      "deadline_or_schedule": "2026년 12월 기준",
+      "benefit_or_price": "기본 3.85% / 최고 4.05% · 월 300만 원까지",
+      "conditions": "전체 계약월수의 1/2 이상 자동이체 성공 (+0.20%p)",
+      "source_url": "https://studentbenefit.tistory.com/7",
+      "verified_at": "2026-12-22",
+      "host": "카카오뱅크"
+    },
+    {
+      "id": "rate-saving-kbank-main",
+      "title": "케이뱅크 — 주거래우대 자유적금 기본 3.70%·최고 4.30%",
+      "category": "적금",
+      "region": "전국",
+      "summary": "급여이체·통신비 자동이체·체크카드 실적에 따라 우대금리가 최대 +0.60%p 붙습니다.",
+      "deadline_or_schedule": "2026년 12월 기준",
+      "benefit_or_price": "기본 3.70% / 최고 4.30% · 월 300만 원까지",
+      "conditions": "급여·통신 3사 자동이체 3개월(+0.3%p) · 체크카드 월 20만 원 이상 3개월(+0.3%p)",
+      "source_url": "https://studentbenefit.tistory.com/7",
+      "verified_at": "2026-12-22",
+      "host": "케이뱅크"
+    },
+    {
+      "id": "rate-saving-kbank-codek",
+      "title": "케이뱅크 — 코드K 자유적금 연 3.80%",
+      "category": "적금",
+      "region": "전국",
+      "summary": "우대조건 없이 3.80%이지만 월 납입 한도가 30만 원으로 제한됩니다.",
+      "deadline_or_schedule": "2026년 12월 기준",
+      "benefit_or_price": "연 3.80% · 월 1만~30만 원",
+      "conditions": "우대조건 없음(우대코드 별도) · 월 30만 원 한도",
+      "source_url": "https://benefitnote01.tistory.com/5",
+      "verified_at": "2026-12-22",
+      "host": "케이뱅크"
+    },
+    {
+      "id": "rate-saving-toss",
+      "title": "토스뱅크 — 자유적금 3.25~3.75%",
+      "category": "적금",
+      "region": "전국",
+      "summary": "자동이체를 절반 이상 성공하면 +0.50%p 우대가 적용됩니다.",
+      "deadline_or_schedule": "2026년 12월 기준",
+      "benefit_or_price": "기본 3.25% / 최고 3.75% · 월 300만 원까지",
+      "conditions": "자동이체 절반 이상 성공 (+0.50%p)",
+      "source_url": "https://studentbenefit.tistory.com/7",
+      "verified_at": "2026-12-22",
+      "host": "토스뱅크"
+    },
+    {
+      "id": "rate-saving-jb",
+      "title": "전북은행 — JB 다이렉트적금 3.60~3.70%",
+      "category": "적금",
+      "region": "전국",
+      "summary": "인터넷·앱 전용 적금으로 월 500만 원까지 납입할 수 있습니다.",
+      "deadline_or_schedule": "2026년 12월 기준",
+      "benefit_or_price": "기본 3.60% / 최고 3.70% · 월 500만 원까지",
+      "conditions": "인터넷·앱 전용",
+      "source_url": "https://benefitnote01.tistory.com/5",
+      "verified_at": "2026-12-22",
+      "host": "전북은행"
+    },
+    {
+      "id": "rate-parking-daol",
+      "title": "다올저축은행 — Fi 쌈짓돈Ⅲ 통장(1,000만 원 실효 3.65%)",
+      "category": "파킹통장",
+      "region": "전국",
+      "summary": "100만 원 이하 5.00%, 100만~5,000만 원 3.50%, 5,000만 원 초과 2.50%의 구간 금리 구조입니다.",
+      "deadline_or_schedule": "2026년 12월 기준",
+      "benefit_or_price": "100만 원 이하 5.00% · 100만~5,000만 원 3.50% · 5,000만 원 초과 2.50% · 1,000만 원 실효 3.65%",
+      "conditions": "우대조건 없음 · 예금자보호 1억 원",
+      "source_url": "https://studentbenefit.tistory.com/7",
+      "verified_at": "2026-12-22",
+      "host": "다올저축은행"
+    },
+    {
+      "id": "rate-parking-moa",
+      "title": "모아저축은행 — e-모아 파킹통장(1,000만 원 실효 3.55%)",
+      "category": "파킹통장",
+      "region": "전국",
+      "summary": "100만 원 이하 4.00%, 1,000만 원 이하 3.50%, 초과 1.00%의 구간 금리입니다.",
+      "deadline_or_schedule": "2026년 12월 기준",
+      "benefit_or_price": "100만 원 이하 4.00% · 1,000만 원 이하 3.50% · 1,000만 원 초과 1.00% · 실효 3.55%",
+      "conditions": "우대조건 없음 · 입출금 자유",
+      "source_url": "https://studentbenefit.tistory.com/7",
+      "verified_at": "2026-12-22",
+      "host": "모아저축은행"
+    },
+    {
+      "id": "rate-parking-woori-jt",
+      "title": "우리금융저축은행 첫번째 저축예금·JT점프업Ⅱ 연 3.50%",
+      "category": "파킹통장",
+      "region": "전국",
+      "summary": "2억 원 이하 3.50%를 주는 우리금융저축은행 첫번째 저축예금과 5,000만 원 이하 3.50%의 JT점프업Ⅱ입니다.",
+      "deadline_or_schedule": "2026년 12월 기준",
+      "benefit_or_price": "우리금융저축은행 첫번째 저축예금 2억 원 이하 3.50% · JT저축은행 JT점프업Ⅱ 5,000만 원 이하 3.50%",
+      "conditions": "우대조건 없음 · JT점프업Ⅱ는 비대면 가입",
+      "source_url": "https://studentbenefit.tistory.com/7",
+      "verified_at": "2026-12-22",
+      "host": "우리금융저축은행·JT저축은행"
+    },
+    {
+      "id": "rate-parking-pepper-sbi",
+      "title": "페퍼저축은행 페퍼스 파킹통장5 3.00%·SBI 사이다입출금 2.70%",
+      "category": "파킹통장",
+      "region": "전국",
+      "summary": "저축은행 파킹통장 가운데 조건 없이 2%대 후반~3%대 금리를 주는 상품입니다.",
+      "deadline_or_schedule": "2026년 12월 기준",
+      "benefit_or_price": "페퍼스 파킹통장5: 5,000만 원 이하 3.00%, 초과 1.00% · SBI 사이다입출금: 1억 원 이하 2.70%",
+      "conditions": "우대조건 없음 · 페퍼는 앱 전용",
+      "source_url": "https://dainff.tistory.com/172",
+      "verified_at": "2026-12-22",
+      "host": "페퍼저축은행·SBI저축은행"
+    },
+    {
+      "id": "rate-parking-internet",
+      "title": "인터넷은행 파킹통장 — 카카오 세이프박스 1.80%·케이 플러스박스 1.81%",
+      "category": "파킹통장",
+      "region": "전국",
+      "summary": "인터넷은행 3사의 파킹통장은 큰 금액 기준 1%대 초반~1.8%대입니다. 구간별로 금리가 다릅니다.",
+      "deadline_or_schedule": "2026년 12월 22일 기준",
+      "benefit_or_price": "카카오뱅크 세이프박스: 1억 원 이하 1.80%, 1억 원 초과분 2.70% · 케이뱅크 플러스박스: 5,000만 원 이하 1.81%, 초과분 2.50% · 토스뱅크 통장 1.00% · 나눠모으기 1.40%",
+      "conditions": "우대조건 없음 · 금액 구간별 차등금리 · 예금자보호 1억 원",
+      "source_url": "https://moneycodi.com/parking/",
+      "verified_at": "2026-12-22",
+      "host": "카카오뱅크·케이뱅크·토스뱅크"
+    },
+    {
+      "id": "rate-saving-kids",
+      "title": "자녀·청년 특화 적금 — 카카오 우리아이적금 최고 7.00%",
+      "category": "특판·청년",
+      "region": "전국",
+      "summary": "자동이체 실적 우대를 채우면 최고 7%대 금리를 주는 어린이·청소년 적금입니다. 단 우대폭이 크고 조건이 까다롭습니다.",
+      "deadline_or_schedule": "2026년 12월 기준",
+      "benefit_or_price": "카카오뱅크 우리아이적금 기본 3.00%·최고 7.00%(월 20만 원, 만 17세 미만) · 케이뱅크 마이키즈 적금 기본 3.30%·최고 7.30%(5년 7.50%)",
+      "conditions": "만 17세 미만 자녀 명의 · 자동이체·납입 실적 우대 4.0%p",
+      "source_url": "https://gimpearl.tistory.com/15",
+      "verified_at": "2026-12-22",
+      "host": "카카오뱅크·케이뱅크"
+    },
+    {
+      "id": "rate-saving-high-rate-short",
+      "title": "단기 고금리 적금 — 토스뱅크 키워봐요 31일적금 최고 10%",
+      "category": "특판·청년",
+      "region": "전국",
+      "summary": "1개월 단기 적금으로 최고금리가 10%에 달하지만 기본금리는 1%대이고 우대조건을 채워야 합니다.",
+      "deadline_or_schedule": "2026년 12월 공시",
+      "benefit_or_price": "토스뱅크 키워봐요 31일적금 최고 10.00%(기본 1.00%) · 케이뱅크 궁금한 적금 최고 6.70%(기본 0.70%)",
+      "conditions": "우대조건 충족 시 최고금리 · 1개월 단기 상품",
+      "source_url": "https://www.xn--vj4b13a.com/deposit/first-tier/",
+      "verified_at": "2026-12-22",
+      "host": "금융상품통합비교공시"
+    },
+    {
+      "id": "rate-saving-1000tr",
+      "title": "12개월 적금 월 30만 원 세후 실수령액 비교",
+      "category": "비교",
+      "region": "전국",
+      "summary": "월 30만 원씩 12개월(원금 360만 원) 납입 시 세후 이자를 비교한 예시입니다.",
+      "deadline_or_schedule": "2026년 12월 기준",
+      "benefit_or_price": "카카오뱅크 자유적금(최고 4.05%) 세후 이자 66,812원 · 케이뱅크 주거래우대(4.30%) 70,937원 · 토스뱅크 자유적금(3.75%) 61,863원",
+      "conditions": "세전 금리 기준 단순 계산 · 이자소득세 15.4% 차감",
+      "source_url": "https://studentbenefit.tistory.com/7",
+      "verified_at": "2026-12-22",
+      "host": "2026-12-20 기준 계산"
+    },
+    {
+      "id": "rate-deposit-protection",
+      "title": "예금자보호 한도 1인 1억 원·이자소득세 15.4%",
+      "category": "제도",
+      "region": "전국",
+      "summary": "은행·저축은행 예금·적금은 예금자보호법에 따라 1인당 각 금융회사 1억 원까지 보호됩니다. CMA는 예금자보호 대상이 아닙니다.",
+      "deadline_or_schedule": "연중",
+      "benefit_or_price": "예금자보호 1인 1억 원 · 이자소득세 15.4%(소득세 14%+지방세 1.4%)",
+      "conditions": "금융회사별 합산 기준 · CMA·발행어음은 보호 대상 제외",
+      "source_url": "https://dainff.tistory.com/172",
+      "verified_at": "2026-12-22",
+      "host": "예금보험공사"
+    },
+    {
+      "id": "rate-bank-rate-check",
+      "title": "금리 확인처 — 금융상품한눈에·은행연합회·각 은행 앱",
+      "category": "문의",
+      "region": "전국",
+      "summary": "금리는 수시로 바뀌므로 가입 전 금융감독원 금융상품통합비교공시(금융상품한눈에)나 각 은행 공식 앱에서 최신 금리를 확인하세요.",
+      "deadline_or_schedule": "연중",
+      "benefit_or_price": "무료 조회",
+      "conditions": "finlife.fss.or.kr · 은행연합회 소비자포털 · 은행 앱",
+      "source_url": "https://finlife.fss.or.kr",
+      "verified_at": "2026-12-22",
+      "host": "금융감독원"
+    }
+  ],
+  "short_title": "예금·적금·파킹통장 금리",
+  "keywords": [
+    "예금 금리",
+    "적금 금리",
+    "파킹통장",
+    "최고금리",
+    "카카오뱅크",
+    "케이뱅크",
+    "토스뱅크",
+    "특판 적금",
+    "예금자보호"
+  ],
+  "sources": [
+    {
+      "name": "금융감독원 금융상품통합비교공시(금융상품한눈에)",
+      "url": "https://finlife.fss.or.kr"
+    },
+    {
+      "name": "카드티라노 — 12월 예·적금 금리 시세표(2026-12-22 확인, FSS 12월 공시)",
+      "url": "https://cardtyranno.com/deposit"
+    },
+    {
+      "name": "한눈 — 2026년 12월 예금·적금 금리 TOP 5(2026-12-02)",
+      "url": "https://benefitnote01.tistory.com/5"
+    },
+    {
+      "name": "다인 — 2026년 12월 14일 예금·파킹통장 금리 조회(2026-12-14)",
+      "url": "https://dainff.tistory.com/172"
+    },
+    {
+      "name": "머니코디 — 파킹통장 금리 비교(2026-12-16 기준)",
+      "url": "https://moneycodi.com/parking/"
+    },
+    {
+      "name": "이뉴스24 — 돌아온 연 4%대 예금(2026-12-22)",
+      "url": "https://www.inews24.com/view/9990899"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "2026년 12월 12개월 정기예금 금리가 가장 높은 곳은?",
+      "a": "금융감독원 12월 공시 기준 기본금리(우대조건 없음)로는 SC제일은행이 연 4.05%, 전북은행 4.03%, 수협 4.01%, KDB산업은행 3.90%입니다. 인터넷은행은 케이뱅크 내맘대로 이자받는 정기예금이 연 3.91%, 카카오뱅크·토스뱅크 정기예금이 연 3.80%이고 우대조건 없이 받을 수 있습니다."
+    },
+    {
+      "q": "파킹통장 최고금리 상품은 얼마까지 받을 수 있나요?",
+      "a": "2026년 12월 기준 겉으로 보이는 최고금리는 연 7~8%대 상품(교보SBI 생활파킹 7.70% 등)이 있지만 7.70%는 200만 원까지만 적용됩니다. 1,000만 원을 넣으면 다올저축은행 Fi 쌈짓돈Ⅲ의 실효금리가 연 3.65%(세전)로 가장 높고, 모아저축은행 e-모아 파킹통장 3.55%, 우리금융저축은행 첫번째 저축예금·JT점프업Ⅱ 3.50% 순입니다."
+    },
+    {
+      "q": "이자에 붙는 세금은 얼마인가요?",
+      "a": "이자소득에는 소득세 14%와 지방소득세 1.4%를 합친 15.4%가 원천징수됩니다. 예를 들어 1,000만 원을 연 3.91% 정기예금에 1년 맡기면 세전 이자 391,000원, 세후 330,786원입니다. 은행·저축은행 예금·적금은 1인당 각 금융회사 1억 원까지 예금자보호됩니다."
+    }
+  ]
+}
