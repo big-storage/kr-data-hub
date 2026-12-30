@@ -2,10 +2,10 @@
   "dataset": "public-events-quizzes",
   "title": "공공기관·지자체 무료 이벤트·퀴즈 마감 피드",
   "description": "공공기관·지자체·지역방송이 진행 중인 퀴즈·설문·투표·댓글 이벤트의 마감일, 경품, 참여 조건과 확인된 정답을 정리한 피드입니다. 개인정보는 담지 않습니다.",
-  "updated_at": "2026-12-30T05:38:34+09:00",
+  "updated_at": "2026-12-31T05:36:54+09:00",
   "source_policy": "모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.",
   "schema_version": "1.0",
-  "item_count": 63,
+  "item_count": 67,
   "items": [
     {
       "id": "kepco-quiz-2nd",
@@ -863,6 +863,58 @@
       "conditions": "참여 조건·정답은 공지 원문 확인",
       "source_url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=385",
       "verified_at": "2026-12-29",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-0150e9eb",
+      "title": "제주관광공사 「연구조사 보고서에 대한 만족도 조사」",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "제주관광공사 「연구조사 보고서에 대한 만족도 조사」 — 경품: 네이버페이 1만원 300명",
+      "deadline_or_schedule": "기간 12.21~12.31 · 발표 2027-01-05",
+      "benefit_or_price": "네이버페이 1만원 300명",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://docs.google.com/forms/d/e/1FAIpQLSeHKSbxKjcdCf2s5UIxBi5b5FTiA30epXVzxa7X8l-MZTXGSg/viewform",
+      "verified_at": "2026-12-30",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-83ac24a3",
+      "title": "천안흥타령관 「캐릭터 이름을 지어줄래?」",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "천안흥타령관 「캐릭터 이름을 지어줄래?」 — 경품: 배달 2만원권 2명·토스트 5천원권 20명",
+      "deadline_or_schedule": "기간 ~12/31 23:30",
+      "benefit_or_price": "배달 2만원권 2명·토스트 5천원권 20명",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://form.naver.com/response/8CLfitHlb5c",
+      "verified_at": "2026-12-30",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-6f889061",
+      "title": "오토닉스 「50년의 이야기, 매주 50개의 선물! (12월 5주차)」",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "오토닉스 「50년의 이야기, 매주 50개의 선물! (12월 5주차)」 — 경품: 매주 50명(올리브영 상품권)",
+      "deadline_or_schedule": "기간 ~12/31 23:59",
+      "benefit_or_price": "매주 50명(올리브영 상품권)",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://form.naver.com/response/BocBL0FDMR4",
+      "verified_at": "2026-12-30",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-837919a4",
+      "title": "KIGAM 「e-소식지 《지질자원사람》 및 공식 SNS 채널 만족도조사」",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "KIGAM 「e-소식지 《지질자원사람》 및 공식 SNS 채널 만족도조사」 — 경품: 네이버페이 모바일 기프티콘 1만원권 30명",
+      "deadline_or_schedule": "기간 12.17~2027-01-07(폼 1/8 00:00) · 발표 01-14",
+      "benefit_or_price": "네이버페이 모바일 기프티콘 1만원권 30명",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://form.naver.com/response/FJ79E5yC8NY",
+      "verified_at": "2026-12-30",
       "feed_source": "local-quiz-notes"
     }
   ],
