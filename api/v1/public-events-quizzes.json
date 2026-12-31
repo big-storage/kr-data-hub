@@ -2,10 +2,10 @@
   "dataset": "public-events-quizzes",
   "title": "공공기관·지자체 무료 이벤트·퀴즈 마감 피드",
   "description": "공공기관·지자체·지역방송이 진행 중인 퀴즈·설문·투표·댓글 이벤트의 마감일, 경품, 참여 조건과 확인된 정답을 정리한 피드입니다. 개인정보는 담지 않습니다.",
-  "updated_at": "2026-12-31T05:36:54+09:00",
+  "updated_at": "2027-01-01T05:36:29+09:00",
   "source_policy": "모든 항목은 공개된 공식·공공 출처에서 확인한 사실만 담습니다. 지어낸 수치나 예시 데이터는 넣지 않으며, 항목마다 source_url 과 verified_at(확인일)을 기록합니다. 개인정보는 포함하지 않습니다. 신청·이용 전에는 원문에서 최신 조건을 다시 확인하세요.",
   "schema_version": "1.0",
-  "item_count": 67,
+  "item_count": 70,
   "items": [
     {
       "id": "kepco-quiz-2nd",
@@ -915,6 +915,45 @@
       "conditions": "참여 조건·정답은 공지 원문 확인",
       "source_url": "https://form.naver.com/response/FJ79E5yC8NY",
       "verified_at": "2026-12-30",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-0424ee7d",
+      "title": "강원경찰청 「2027년 강원경찰 치안정책 설문조사」",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "강원경찰청 「2027년 강원경찰 치안정책 설문조사」 — 경품: 핸드드립 커피 세트·핸드크림 세트 150명",
+      "deadline_or_schedule": "기간 12.15 20:15~12/31 23:30",
+      "benefit_or_price": "핸드드립 커피 세트·핸드크림 세트 150명",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://form.naver.com/response/H69l5mOb43U",
+      "verified_at": "2026-12-31",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-f21b14fa",
+      "title": "제1회 골프저널 골프 기어 어워즈 설문조사",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "제1회 골프저널 골프 기어 어워즈 설문조사 — 경품: 4인 라운드권·가누다 베개·다이아윙스 골프공 등 30명",
+      "deadline_or_schedule": "기간 12.4 15:10~12/31 23:00",
+      "benefit_or_price": "4인 라운드권·가누다 베개·다이아윙스 골프공 등 30명",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://form.naver.com/response/52EcnES4V0x",
+      "verified_at": "2026-12-31",
+      "feed_source": "local-quiz-notes"
+    },
+    {
+      "id": "quiznote-02ac1785",
+      "title": "교육부 「행복한 교육 겨울호 이벤트」",
+      "category": "퀴즈/설문",
+      "region": "전국",
+      "summary": "교육부 「행복한 교육 겨울호 이벤트」 — 경품: 모바일 상품권",
+      "deadline_or_schedule": "기간 ~12/31",
+      "benefit_or_price": "모바일 상품권",
+      "conditions": "참여 조건·정답은 공지 원문 확인",
+      "source_url": "https://happyedu.moe.go.kr/happy/happyEventPopup.do?nttId=44319",
+      "verified_at": "2026-12-31",
       "feed_source": "local-quiz-notes"
     }
   ],
