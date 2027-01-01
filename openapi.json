@@ -13,7 +13,7 @@
       "name": "출처 표기 시 인용·가공 가능",
       "identifier": "CC-BY-4.0"
     },
-    "x-generated-at": "2027-01-01T05:37:29+09:00"
+    "x-generated-at": "2027-01-02T05:43:57+09:00"
   },
   "servers": [
     {
@@ -229,7 +229,7 @@
         ],
         "responses": {
           "200": {
-            "description": "70건 스냅샷 (2027-01-01T05:36:29+09:00)",
+            "description": "72건 스냅샷 (2027-01-02T05:40:46+09:00)",
             "content": {
               "application/json": {
                 "schema": {
@@ -239,8 +239,8 @@
             }
           }
         },
-        "x-item-count": 70,
-        "x-updated-at": "2027-01-01T05:36:29+09:00"
+        "x-item-count": 72,
+        "x-updated-at": "2027-01-02T05:40:46+09:00"
       }
     },
     "/api/v1/housing-subscriptions.json": {
